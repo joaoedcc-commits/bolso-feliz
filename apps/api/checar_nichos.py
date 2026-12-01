@@ -1,0 +1,65 @@
+"""Confere o rodizio de nichos: quantos candidatos e quantos produtos aprovados
+nos filtros cada nicho traz agora. Nao envia nada no WhatsApp.
+
+  python checar_nichos.py
+
+Grava o relatorio em data/nichos.txt (o workflow faz commit dele).
+"""
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from modules.config import load_env  # noqa: E402
+
+load_env()
+from modules.pipeline.pipeline import _filters, collect_candidates  # noqa: E402
+from modules.scoring.scorer import rank  # noqa: E402
+from modules.settings import load_settings  # noqa: E402
+from modules.shopee.client import ShopeeClient  # noqa: E402
+import rodizio  # noqa: E402
+
+
+def main():
+    cfg = load_settings()
+    shopee = ShopeeClient()
+    cap = float(cfg.get("desconto_maximo", 60))
+    linhas, vazios = [], []
+
+    for nome in rodizio.ORDEM:
+        c = dict(cfg)
+        c["palavras_de_busca"] = rodizio.NICHOS[nome]
+        try:
+            cands = collect_candidates(c, shopee)
+        except Exception as e:
+            linhas.append(f"{nome}: ERRO {e}")
+            vazios.append(nome)
+            continue
+        cands = [p for p in cands if float(p.get("priceDiscountRate") or 0) <= cap]
+        aprovados = rank(cands, _filters(cfg), cfg.get("pesos"), top=8)
+        if not aprovados:
+            vazios.append(nome)
+        linhas.append(f"{nome}: candidatos={len(cands)} aprovados={len(aprovados)}")
+        for p in aprovados[:3]:
+            linhas.append(
+                "    - {} | R$ {} | com {:.0f}% | nota {} | {} vendas".format(
+                    str(p.get("productName"))[:55], p.get("price"),
+                    float(p.get("commissionRate") or 0) * 100,
+                    p.get("ratingStar"), p.get("sales"),
+                )
+            )
+
+    resumo = [
+        f"nichos: {len(rodizio.ORDEM)} | com produto aprovado: {len(rodizio.ORDEM) - len(vazios)}",
+        ("sem produto: " + ", ".join(vazios)) if vazios else "todos os nichos com produto",
+        "",
+    ]
+    texto = "\n".join(resumo + linhas)
+    print(texto)
+    (ROOT / "data").mkdir(exist_ok=True)
+    (ROOT / "data" / "nichos.txt").write_text(texto + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

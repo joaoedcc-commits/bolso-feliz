@@ -14,26 +14,56 @@ NICHOS = {
         "utensílios cozinha", "potes cozinha", "escorredor",
         "tábua de corte", "jogo de facas",
     ],
+    "eletrodomesticos": [
+        "air fryer", "fritadeira elétrica", "liquidificador",
+        "cafeteira", "sanduicheira", "mixer",
+        "batedeira", "chaleira elétrica",
+    ],
     "decoracao": [
         "decoração casa", "decoração sala", "quadro decorativo",
         "luminária decorativa", "vaso decorativo", "almofada decorativa",
         "tapete sala", "cortina",
     ],
+    "moveis": [
+        "móveis", "rack", "mesa de jantar", "cadeira",
+        "estante", "cômoda", "escrivaninha", "guarda-roupa",
+    ],
     "skincare": [
         "skincare", "creme facial", "produtos de beleza",
         "sérum facial", "protetor solar",
+    ],
+    "cama_mesa_banho": [
+        "jogo de lençol", "edredom", "toalha de banho",
+        "jogo de cama", "travesseiro", "manta",
     ],
     "maquiagem": [
         "maquiagem", "batom", "paleta de sombras",
         "delineador", "kit maquiagem",
     ],
+    "organizacao": [
+        "organizador de armário", "caixa organizadora", "cabide",
+        "sapateira", "prateleira", "organizador de gaveta",
+    ],
     "acessorios": [
         "produtos para mulheres", "bolsa feminina", "perfume feminino",
         "relógio feminino", "óculos de sol", "brinco",
     ],
+    "iluminacao": [
+        "luminária", "lâmpada led", "abajur",
+        "fita led", "lustre", "refletor led",
+    ],
+    "jardim": [
+        "vaso de planta", "jardim vertical", "mangueira de jardim",
+        "ferramentas de jardim", "suporte de plantas", "regador",
+    ],
 }
 
-ORDEM = ["cozinha", "decoracao", "skincare", "maquiagem", "acessorios"]
+# Casa e beleza alternadas, para nao sair dois nichos parecidos seguidos.
+ORDEM = [
+    "cozinha", "eletrodomesticos", "decoracao", "moveis",
+    "skincare", "cama_mesa_banho", "maquiagem", "organizacao",
+    "acessorios", "iluminacao", "jardim",
+]
 
 
 def main():
