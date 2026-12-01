@@ -1,0 +1,47 @@
+nichos: 11 | com produto aprovado: 11
+todos os nichos com produto
+
+cozinha: candidatos=149 aprovados=8
+    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 4302 vendas
+    - Escorredor de Louças em Aço Carbono para Cozinha Organi | R$ 91.9 | com 14% | nota 4.8 | 1643 vendas
+    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 7503 vendas
+eletrodomesticos: candidatos=132 aprovados=8
+    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 67.55 | com 21% | nota 4.9 | 864 vendas
+    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 99.99 | com 13% | nota 4.9 | 2087 vendas
+    - Sanduicheira Elétrica e Grill Família 2 em 1 - Inox ant | R$ 67.7 | com 14% | nota 4.9 | 1514 vendas
+decoracao: candidatos=180 aprovados=8
+    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 79 | com 14% | nota 4.9 | 2970 vendas
+    - 3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pont | R$ 42.99 | com 15% | nota 4.9 | 7304 vendas
+    - Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestime | R$ 79.8 | com 13% | nota 4.9 | 4923 vendas
+moveis: candidatos=164 aprovados=8
+    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 76.34 | com 18% | nota 4.9 | 11901 vendas
+    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 74.29 | com 12% | nota 4.9 | 11177 vendas
+    - Varal De Chão Com Abas Dobrável Aço Secalux 12kg Varal  | R$ 59.9 | com 16% | nota 4.6 | 5720 vendas
+skincare: candidatos=32 aprovados=8
+    - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 71.16 | com 16% | nota 4.9 | 12009 vendas
+    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 14310 vendas
+    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 3872 vendas
+cama_mesa_banho: candidatos=113 aprovados=8
+    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 47.9 | com 22% | nota 4.9 | 3456 vendas
+    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 3319 vendas
+    - Cobertor de Microfibra Manta Casal Antialérgico Estampa | R$ 47.9 | com 21% | nota 4.9 | 1719 vendas
+maquiagem: candidatos=63 aprovados=8
+    - Paleta de Sombras Dear Diary linha Blow - Ruby Rose | R$ 54.98 | com 22% | nota 4.9 | 338 vendas
+    - Paleta de Sombras Coleção Fantasy - Playboy Beauty | R$ 28.9 | com 16% | nota 4.9 | 635 vendas
+    - Paleta de Maquiagem LOVÉ RAIN com Sombras Coloridas, To | R$ 44.99 | com 14% | nota 4.9 | 703 vendas
+organizacao: candidatos=80 aprovados=8
+    - Kit 16/25 Organizador Acrílico Gaveta Geladeira Porta M | R$ 57.2 | com 19% | nota 4.8 | 1947 vendas
+    - Penteadeira Suspensa com Gaveta Multifuncional Organiza | R$ 61.99 | com 14% | nota 4.7 | 1882 vendas
+    - Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M,  | R$ 19.9 | com 16% | nota 4.9 | 3588 vendas
+acessorios: candidatos=178 aprovados=8
+    - Perfume Grace Midnight Feminino Frasco Antigo Hinode 10 | R$ 84.95 | com 27% | nota 4.9 | 2701 vendas
+    - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 8298 vendas
+    - Kit Body Splash Dolce + Florata Red 200ml Feminino – 2  | R$ 45.85 | com 21% | nota 4.6 | 1275 vendas
+iluminacao: candidatos=151 aprovados=8
+    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 12379 vendas
+    - Kit 2 unidades Abajur La Finesse Cupula - Luminária Par | R$ 56.8 | com 25% | nota 4.9 | 962 vendas
+    - Kit 2 Abajur Clássico de Cabeceira MDF Madeira Luminári | R$ 49.8 | com 25% | nota 4.8 | 925 vendas
+jardim: candidatos=61 aprovados=8
+    - Mangueira de Jardim Trançada Reforçada 7/16 Verde com E | R$ 18.8 | com 16% | nota 4.8 | 1913 vendas
+    - Mangueira Mágica 30M Flexível 7 funções Jato Irrigação  | R$ 38.99 | com 14% | nota 4.7 | 1195 vendas
+    - Kit 3 em1 Bico Esguicho De Alta Pressão Para Torneira M | R$ 16.99 | com 15% | nota 4.7 | 2085 vendas
