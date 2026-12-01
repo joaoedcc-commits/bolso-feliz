@@ -40,7 +40,7 @@ def main():
         aprovados = rank(cands, _filters(cfg), cfg.get("pesos"), top=8)
         if not aprovados:
             vazios.append(nome)
-        linhas.append(f"{nome}: candidatos={len(cands)} aprovados={len(aprovados)}")
+        linhas.append(f"{nome}: candidatos={len(cands)} aprovados={len(aprovados)} | busca: {', '.join(rodizio.NICHOS[nome][:3])}")
         for p in aprovados[:3]:
             linhas.append(
                 "    - {} | R$ {} | com {:.0f}% | nota {} | {} vendas".format(
