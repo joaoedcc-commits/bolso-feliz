@@ -4,6 +4,10 @@ name: Checar nichos
 # Nao envia nada no WhatsApp; so grava o relatorio em data/nichos.txt.
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "apps/api/checar_nichos.py"
+      - ".github/workflows/checar-nichos.yml"
 
 permissions:
   contents: write
