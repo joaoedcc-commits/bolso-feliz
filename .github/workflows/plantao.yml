@@ -46,6 +46,22 @@ jobs:
           unzip -q app.zip
           test -f apps/api/bolsofeliz.py
 
+      - name: Importar historico do PC
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from datetime import datetime, timedelta
+          ids = [l.strip() for l in open("data/ja_enviados.txt", encoding="utf-8") if l.strip()]
+          db = sqlite3.connect("data/bolsofeliz.db")
+          have = {r[0] for r in db.execute("select item_id from posts where item_id is not null")}
+          novos = [i for i in ids if i not in have]
+          quando = (datetime.now() - timedelta(days=1)).isoformat(timespec="seconds")
+          for i in novos:
+              db.execute("INSERT INTO posts(created_at,item_id,status) VALUES(?,?,'enviado')", (quando, i))
+          db.commit()
+          print("importados", len(novos))
+          PY
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
