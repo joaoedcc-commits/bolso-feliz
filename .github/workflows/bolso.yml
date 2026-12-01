@@ -7,12 +7,13 @@ on:
   workflow_dispatch:
     inputs:
       comando:
-        description: "ciclo = publica se for a hora; testar = so monta uma mensagem e mostra"
+        description: "ciclo = publica se for a hora; testar = so monta e mostra; enviar-um = manda 1 agora"
         type: choice
         default: ciclo
         options:
           - ciclo
           - testar
+          - enviar-um
 
 permissions:
   contents: write
