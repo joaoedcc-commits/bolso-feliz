@@ -25,8 +25,8 @@ NICHOS = {
         "tapete sala", "cortina",
     ],
     "moveis": [
-        "móveis", "rack", "mesa de jantar", "cadeira",
-        "estante", "cômoda", "escrivaninha", "guarda-roupa",
+        "rack para sala", "mesa de jantar", "cadeira de jantar",
+        "estante", "cômoda", "escrivaninha", "guarda-roupa", "sofá",
     ],
     "skincare": [
         "skincare", "creme facial", "produtos de beleza",
