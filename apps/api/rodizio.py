@@ -21,12 +21,15 @@ NICHOS = {
     ],
     "skincare": [
         "skincare", "creme facial", "produtos de beleza",
+        "sérum facial", "protetor solar",
     ],
     "maquiagem": [
         "maquiagem", "batom", "paleta de sombras",
+        "delineador", "kit maquiagem",
     ],
     "acessorios": [
         "produtos para mulheres", "bolsa feminina", "perfume feminino",
+        "relógio feminino", "óculos de sol", "brinco",
     ],
 }
 
