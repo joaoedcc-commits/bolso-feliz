@@ -63,24 +63,50 @@ NICHOS = {
     ],
 }
 
-# Casa e beleza alternadas, para nao sair dois nichos parecidos seguidos.
-ORDEM = [
-    "cozinha", "eletrodomesticos", "natal", "moveis",
-    "skincare", "cama_mesa_banho", "maquiagem", "organizacao",
-    "acessorios", "iluminacao", "jardim", "decoracao",
+# Nichos com prioridade aparecem duas vezes na fila (o dobro de chance).
+PRIORIDADE = ["eletrodomesticos", "natal", "cozinha", "decoracao"]
+
+# Nichos sem prioridade: entram entre os de prioridade, um a um.
+OUTROS = [
+    "moveis", "skincare", "cama_mesa_banho", "maquiagem",
+    "organizacao", "acessorios", "iluminacao", "jardim",
 ]
+
+# Ordem unica (para relatorios e para saber quais nichos existem).
+ORDEM = PRIORIDADE + OUTROS
+
+
+def _sequencia() -> list[str]:
+    """Intercala prioridade e os demais: P, O, P, O... Assim dois nichos
+    iguais nunca saem seguidos e a prioridade leva o dobro de rodadas."""
+    fila, i, j = [], 0, 0
+    while j < len(OUTROS):
+        fila.append(PRIORIDADE[i % len(PRIORIDADE)])
+        i += 1
+        fila.append(OUTROS[j])
+        j += 1
+    fila += [PRIORIDADE[k % len(PRIORIDADE)] for k in range(i, len(PRIORIDADE) * 2)]
+    return fila
+
+
+SEQUENCIA = _sequencia()
 
 
 def main():
     estado = ROOT / "data" / "last_keyword.txt"
+    posicao = ROOT / "data" / "posicao_rodizio.txt"
     try:
         anterior = estado.read_text(encoding="utf-8").strip()
     except FileNotFoundError:
         anterior = ""
-    if anterior in ORDEM:
-        proximo = ORDEM[(ORDEM.index(anterior) + 1) % len(ORDEM)]
-    else:
-        proximo = ORDEM[0]
+    try:
+        pos = int(posicao.read_text(encoding="utf-8").strip())
+    except (FileNotFoundError, ValueError):
+        # primeira vez: continua de onde o rodizio antigo parou, se der
+        pos = SEQUENCIA.index(anterior) if anterior in SEQUENCIA else -1
+
+    pos = (pos + 1) % len(SEQUENCIA)
+    proximo = SEQUENCIA[pos]
 
     cfg_path = ROOT / "settings.json"
     cfg = json.loads(cfg_path.read_text(encoding="utf-8-sig"))
@@ -89,7 +115,8 @@ def main():
 
     estado.parent.mkdir(parents=True, exist_ok=True)
     estado.write_text(proximo, encoding="utf-8")
-    print(f"nicho do ciclo: {proximo}")
+    posicao.write_text(str(pos), encoding="utf-8")
+    print(f"nicho do ciclo: {proximo} ({pos + 1}/{len(SEQUENCIA)})")
 
 
 if __name__ == "__main__":
