@@ -1,47 +1,51 @@
-nichos: 11 | com produto aprovado: 11
+nichos: 12 | com produto aprovado: 12
 todos os nichos com produto
 
-cozinha: candidatos=142 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 4302 vendas
-    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 40 | com 16% | nota 4.8 | 5446 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 7503 vendas
-eletrodomesticos: candidatos=197 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 67.55 | com 21% | nota 4.9 | 864 vendas
-    - Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Re | R$ 62.99 | com 22% | nota 4.6 | 1235 vendas
-    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 99.99 | com 13% | nota 4.9 | 2087 vendas
-decoracao: candidatos=92 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - Quadro Decorativo Placa Decorativa 1 Peça 90x60Cm Perso | R$ 49.99 | com 21% | nota 4.8 | 1485 vendas
-    - Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banhei | R$ 10.69 | com 16% | nota 4.9 | 15762 vendas
-    - Lencol Queen 400 Fios Micropercal Cama Casal Solteiro T | R$ 25.79 | com 12% | nota 4.9 | 13271 vendas
-moveis: candidatos=141 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Trocador Plastificado Impermeável Anatômico Americano d | R$ 57.61 | com 14% | nota 5 | 3501 vendas
-    - Mesa Maleta Portátil Reforçada Alça Festa Trabalho Expo | R$ 139.99 | com 11% | nota 4.8 | 4201 vendas
-    - Conjunto de Mesinha Lateral Redonda Sala Pe Madeira Ret | R$ 61.95 | com 14% | nota 4.8 | 1882 vendas
-skincare: candidatos=97 aprovados=8 | busca: skincare, creme facial, produtos de beleza
-    - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 71.16 | com 16% | nota 4.9 | 12009 vendas
-    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 14310 vendas
-    - Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 4 | R$ 41.49 | com 27% | nota 4.9 | 11655 vendas
-cama_mesa_banho: candidatos=105 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Cobertor de Microfibra Manta Casal Antialérgico Estampa | R$ 47.9 | com 21% | nota 4.9 | 1719 vendas
-    - Jogo De Toalhas 4 Peças - Banho e Rosto Algodão Antipil | R$ 115.67 | com 16% | nota 4.9 | 2983 vendas
-    - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 69.9 | com 17% | nota 4.8 | 5623 vendas
-maquiagem: candidatos=96 aprovados=8 | busca: maquiagem, batom, paleta de sombras
-    - Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidrat | R$ 22.99 | com 24% | nota 4.9 | 1243 vendas
-    - Óleo Labial Rico SACE LADY Batom Ocheal Water-Light Dud | R$ 58.99 | com 11% | nota 4.8 | 4104 vendas
-    - Paleta de Sombras Dear Diary linha Blow - Ruby Rose | R$ 54.98 | com 22% | nota 4.9 | 338 vendas
-organizacao: candidatos=54 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
-    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 47.9 | com 20% | nota 4.7 | 1983 vendas
-    - 1/2/3 Suporte De Shampoo Preto Organizador Alta qualida | R$ 15.8 | com 16% | nota 4.8 | 5369 vendas
-    - Prateleira Industrial Decorativa Tipo Rústica 40cm ou 6 | R$ 13.99 | com 16% | nota 4.7 | 3735 vendas
-acessorios: candidatos=55 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - Óculos de sol feminino oval retrô, padrão tartaruga, es | R$ 17.99 | com 22% | nota 4.9 | 2402 vendas
-    - Óculos de Sol masculino e feminina3 | R$ 37.99 | com 17% | nota 4.9 | 1176 vendas
-    - TOMI MITO Bolsa Transversal Feminina Vintage Couro PU C | R$ 62.36 | com 13% | nota 4.9 | 944 vendas
-iluminacao: candidatos=56 aprovados=8 | busca: luminária, lâmpada led, abajur
-    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 12379 vendas
-    - Kit 2-8 Refletor LED 400W Holofote Externo IP67 Bivolt  | R$ 67.77 | com 16% | nota 4.8 | 1284 vendas
-    - Refletor LED 600W Holofote Super Potente à Prova d'Água | R$ 61.99 | com 16% | nota 4.8 | 768 vendas
-jardim: candidatos=61 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Mangueira de Jardim Trançada Reforçada 7/16 Verde com E | R$ 18.8 | com 16% | nota 4.8 | 1913 vendas
-    - Mangueira Mágica 30M Flexível 7 funções Jato Irrigação  | R$ 38.99 | com 14% | nota 4.7 | 1195 vendas
-    - Kit 3 em1 Bico Esguicho De Alta Pressão Para Torneira M | R$ 16.99 | com 15% | nota 4.7 | 2085 vendas
+cozinha: candidatos=86 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 4257 vendas
+    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 42 | com 16% | nota 4.8 | 5469 vendas
+    - Escorredor de Louças em Aço Carbono para Cozinha Organi | R$ 91.9 | com 14% | nota 4.8 | 1663 vendas
+eletrodomesticos: candidatos=105 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Re | R$ 61.98 | com 22% | nota 4.6 | 1331 vendas
+    - Sanduicheira Elétrica e Grill Família 2 em 1 - Inox ant | R$ 69.89 | com 14% | nota 4.9 | 1492 vendas
+    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 2109 vendas
+natal: candidatos=85 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
+    - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 5070 vendas
+    - Papai Noel Decorativo em Tecido 30cm Decoração de Natal | R$ 59.9 | com 16% | nota 4.9 | 3135 vendas
+    - Cascata Led Pisca Pisca Cortina Luz RGB Amarela Decoraç | R$ 31.99 | com 18% | nota 4.9 | 8859 vendas
+moveis: candidatos=112 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Trocador Plastificado Impermeável Anatômico Americano d | R$ 57.61 | com 14% | nota 5 | 3590 vendas
+    - Mesa Maleta Portátil Reforçada Alça Festa Trabalho Expo | R$ 139.99 | com 11% | nota 4.8 | 4437 vendas
+    - Conjunto de Mesinha Lateral Redonda Sala Pe Madeira Ret | R$ 62.9 | com 14% | nota 4.8 | 1904 vendas
+skincare: candidatos=89 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 111 | com 29% | nota 5 | 14938 vendas
+    - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 71.16 | com 16% | nota 4.9 | 11945 vendas
+    - Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 4 | R$ 41.49 | com 27% | nota 4.9 | 12561 vendas
+cama_mesa_banho: candidatos=46 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 69.9 | com 17% | nota 4.8 | 5817 vendas
+    - Jogo de Lençol Casal Queen King Solteiro 200 Fios Algod | R$ 55.61 | com 16% | nota 4.8 | 2513 vendas
+    - Jogo de Lençol Solteiro 2 Peças 200 Fios Infantil Cama  | R$ 39.99 | com 26% | nota 4.9 | 2460 vendas
+maquiagem: candidatos=113 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+    - Delineador Duplo Carimbo SACE LADY Olhos Esquerdo Direi | R$ 66.99 | com 16% | nota 4.8 | 979 vendas
+    - BB Cream Foundation/Concealer with Mushroom-Shaped Spon | R$ 31.99 | com 15% | nota 4.9 | 10354 vendas
+    - Kit Máscara de Cílios Marrom + Delineador ChocoEyes 2 P | R$ 32.99 | com 26% | nota 4.8 | 1062 vendas
+organizacao: candidatos=80 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+    - Kit 2 Sacos e Caixas Organizadoras 94L Cinza Janela Tra | R$ 33.51 | com 18% | nota 4.9 | 4707 vendas
+    - Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | R$ 38.8 | com 16% | nota 4.9 | 2274 vendas
+    - Cesto De Roupa Grande 40x70/30x50CM Caixa Cesto Dobráve | R$ 13.99 | com 18% | nota 4.9 | 7410 vendas
+acessorios: candidatos=66 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - Óculos de sol feminino oval retrô, padrão tartaruga, es | R$ 17.99 | com 22% | nota 4.9 | 2490 vendas
+    - Óculos de Sol masculino e feminina3 | R$ 37.99 | com 17% | nota 4.9 | 1225 vendas
+    - Guarda Chuva de sol Caso Óculos Da Cápsula ultra light  | R$ 23 | com 14% | nota 4.8 | 6590 vendas
+iluminacao: candidatos=90 aprovados=8 | busca: luminária, lâmpada led, abajur
+    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 13086 vendas
+    - Kit 5/6/10 Luminária Solar 100 Leds Sem Fio à Prova D'  | R$ 89.9 | com 18% | nota 4.8 | 2220 vendas
+    - 1/2/3 Unidades Luminárias Solares Impermeáveis Prova De | R$ 22.99 | com 26% | nota 4.8 | 5647 vendas
+jardim: candidatos=154 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 992 vendas
+    - Muro Inglês Jardim Vertical 2m x 1m Hera Artificial Dec | R$ 53.9 | com 21% | nota 4.8 | 467 vendas
+    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 99.9 | com 16% | nota 4.9 | 3394 vendas
+decoracao: candidatos=98 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 79.99 | com 14% | nota 4.9 | 2941 vendas
+    - 3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pont | R$ 42.99 | com 15% | nota 4.9 | 7539 vendas
+    - Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestime | R$ 79.8 | com 13% | nota 4.9 | 4607 vendas
