@@ -85,6 +85,11 @@ jobs:
           git config user.email "bolso-feliz-bot@users.noreply.github.com"
           FIM=$((SECONDS + 19800))
           while [ $SECONDS -lt $FIM ]; do
+            # pega mudancas de codigo feitas no main sem esperar o proximo plantao
+            if ! git pull --rebase --autostash -q; then
+              git rebase --abort 2>/dev/null || true
+              echo "pull do codigo falhou nesta rodada, seguindo com o que esta aqui"
+            fi
             python apps/api/rodizio.py || echo "rodizio falhou, seguindo"
             python apps/api/bolsofeliz.py ciclo || echo "ciclo falhou, seguindo"
             git add -f data/bolsofeliz.db 2>/dev/null || true
