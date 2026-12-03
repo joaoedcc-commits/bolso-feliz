@@ -56,13 +56,18 @@ NICHOS = {
         "vaso de planta", "jardim vertical", "mangueira de jardim",
         "ferramentas de jardim", "suporte de plantas", "regador",
     ],
+    "natal": [
+        "decoração de natal", "árvore de natal", "pisca pisca led",
+        "guirlanda de natal", "enfeite de natal", "luzes de natal",
+        "papai noel", "presépio",
+    ],
 }
 
 # Casa e beleza alternadas, para nao sair dois nichos parecidos seguidos.
 ORDEM = [
-    "cozinha", "eletrodomesticos", "decoracao", "moveis",
+    "cozinha", "eletrodomesticos", "natal", "moveis",
     "skincare", "cama_mesa_banho", "maquiagem", "organizacao",
-    "acessorios", "iluminacao", "jardim",
+    "acessorios", "iluminacao", "jardim", "decoracao",
 ]
 
 
