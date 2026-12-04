@@ -18,6 +18,7 @@ from modules.pipeline.pipeline import _filters, collect_candidates  # noqa: E402
 from modules.scoring.scorer import rank  # noqa: E402
 from modules.settings import load_settings  # noqa: E402
 from modules.shopee.client import ShopeeClient  # noqa: E402
+from modules.whatsapp.imagem import baixar  # noqa: E402
 import rodizio  # noqa: E402
 
 
@@ -49,6 +50,12 @@ def main():
                     p.get("ratingStar"), p.get("sales"),
                 )
             )
+        if aprovados:
+            try:
+                b64, tipo = baixar(aprovados[0].get("imageUrl") or "")
+                linhas.append(f"    foto: OK {tipo} {len(b64) * 3 // 4 // 1024} KB")
+            except Exception as e:
+                linhas.append(f"    foto: FALHOU ({str(e)[:70]})")
 
     resumo = [
         f"nichos: {len(rodizio.ORDEM)} | com produto aprovado: {len(rodizio.ORDEM) - len(vazios)}",

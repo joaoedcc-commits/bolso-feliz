@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - "app.zip"
       - "apps/api/checar_nichos.py"
       - "apps/api/rodizio.py"
       - ".github/workflows/checar-nichos.yml"
