@@ -2,6 +2,8 @@ periodo: ultimos 30 dias
 
 conversoes: 42
 
-  ----: 42 conversoes | R$ 316.12 de comissao
+  sem_marca: 42 conversoes | R$ 316.12 de comissao
 
-multiplicador do rodizio: ----=1.0
+  42 conversoes vieram de link sem subId (antes do link curto com o nicho); nao entram no peso
+
+sem conversoes no periodo: o rodizio segue igual (todos com peso 1)
