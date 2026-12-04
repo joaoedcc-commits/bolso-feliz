@@ -1,0 +1,63 @@
+name: Visitas e conversoes por nicho
+
+# Le o relatorio de conversoes da Shopee (subId = nicho) e ajusta o peso do
+# rodizio em data/nichos_peso.json. Nao envia nada no WhatsApp.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 */6 * * *"
+  push:
+    paths:
+      - "app.zip"
+      - "apps/api/checar_visitas.py"
+      - ".github/workflows/visitas.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitas
+  cancel-in-progress: false
+
+jobs:
+  visitas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: America/Sao_Paulo
+      SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+      SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
+      SHOPEE_ENDPOINT: https://open-api.affiliate.shopee.com.br/graphql
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descompactar codigo
+        run: |
+          unzip -q app.zip
+          test -f apps/api/checar_visitas.py
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: apps/api/requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r apps/api/requirements.txt
+
+      - name: Ler o relatorio
+        working-directory: apps/api
+        run: python checar_visitas.py
+
+      - name: Guardar o resultado no repositorio
+        run: |
+          git config user.name "bolso-feliz-bot"
+          git config user.email "bot@bolsofeliz.local"
+          git add data/visitas.txt data/nichos_peso.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "sem mudanca"; exit 0; }
+          git commit -m "resultado dos nichos $(date -u +%FT%TZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash -q && git push -q && { echo "resultado publicado"; exit 0; }
+            sleep 5
+          done
+          echo "nao consegui publicar o resultado"; exit 1

@@ -24,6 +24,7 @@ jobs:
       UAZAPI_INSTANCE_TOKEN: ${{ secrets.UAZAPI_INSTANCE_TOKEN }}
       WHATSAPP_INSTANCE: bolsofeliz
       WHATSAPP_GROUP_ID: ${{ secrets.WHATSAPP_GROUP_ID }}
+      USAR_LINK_CURTO: "1"   # link curto com subId = nicho, para medir o resultado
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       GROQ_MODEL: llama-3.3-70b-versatile
     steps:
@@ -98,6 +99,7 @@ jobs:
             git add -f data/bolsofeliz.db 2>/dev/null || true
             git add -f data/last_keyword.txt 2>/dev/null || true
             git add -f data/posicao_rodizio.txt 2>/dev/null || true
+            git add -f data/pagina_busca.txt 2>/dev/null || true
             if ! git diff --cached --quiet; then
               git commit -m "historico $(date -u +%Y-%m-%dT%H:%M:%SZ)" || true
               # rebase antes do push: se outro commit entrou no main, o push direto falhava em silencio

@@ -76,25 +76,50 @@ OUTROS = [
 ORDEM = PRIORIDADE + OUTROS
 
 
-def _sequencia() -> list[str]:
-    """Intercala prioridade e os demais: P, O, P, O... Assim dois nichos
-    iguais nunca saem seguidos e a prioridade leva o dobro de rodadas."""
-    fila, i, j = [], 0, 0
-    while j < len(OUTROS):
-        fila.append(PRIORIDADE[i % len(PRIORIDADE)])
-        i += 1
-        fila.append(OUTROS[j])
-        j += 1
-    fila += [PRIORIDADE[k % len(PRIORIDADE)] for k in range(i, len(PRIORIDADE) * 2)]
-    return fila
+PESO_ARQUIVO = "nichos_peso.json"
 
 
-SEQUENCIA = _sequencia()
+def _pesos() -> dict:
+    """Rodadas de cada nicho = base (2 para prioridade) x multiplicador medido.
+
+    O multiplicador vem de data/nichos_peso.json, escrito pelo checar_visitas.py
+    a partir do relatorio da Shopee: o nicho que mais converte ganha mais rodadas.
+    Sem o arquivo, tudo fica como antes.
+    """
+    try:
+        extra = json.loads((ROOT / "data" / PESO_ARQUIVO).read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        extra = {}
+    pesos = {}
+    for nicho in ORDEM:
+        base = 2 if nicho in PRIORIDADE else 1
+        try:
+            mult = float(extra.get(nicho, 1))
+        except (TypeError, ValueError):
+            mult = 1
+        pesos[nicho] = max(1, min(8, round(base * max(0.5, mult))))
+    return pesos
+
+
+def _sequencia(pesos: dict) -> list:
+    """Distribui as rodadas sem dois nichos iguais seguidos."""
+    fila = []
+    for nicho, peso in pesos.items():
+        fila += [nicho] * int(peso)
+    saida, anterior = [], None
+    while fila:
+        fila.sort(key=lambda n: -fila.count(n))  # mais pesado primeiro
+        escolha = next((n for n in fila if n != anterior), fila[0])
+        saida.append(escolha)
+        fila.remove(escolha)
+        anterior = escolha
+    return saida
 
 
 def main():
     estado = ROOT / "data" / "last_keyword.txt"
     posicao = ROOT / "data" / "posicao_rodizio.txt"
+    sequencia = _sequencia(_pesos())
     try:
         anterior = estado.read_text(encoding="utf-8").strip()
     except FileNotFoundError:
@@ -103,10 +128,10 @@ def main():
         pos = int(posicao.read_text(encoding="utf-8").strip())
     except (FileNotFoundError, ValueError):
         # primeira vez: continua de onde o rodizio antigo parou, se der
-        pos = SEQUENCIA.index(anterior) if anterior in SEQUENCIA else -1
+        pos = sequencia.index(anterior) if anterior in sequencia else -1
 
-    pos = (pos + 1) % len(SEQUENCIA)
-    proximo = SEQUENCIA[pos]
+    pos = (pos + 1) % len(sequencia)
+    proximo = sequencia[pos]
 
     cfg_path = ROOT / "settings.json"
     cfg = json.loads(cfg_path.read_text(encoding="utf-8-sig"))
@@ -116,7 +141,7 @@ def main():
     estado.parent.mkdir(parents=True, exist_ok=True)
     estado.write_text(proximo, encoding="utf-8")
     posicao.write_text(str(pos), encoding="utf-8")
-    print(f"nicho do ciclo: {proximo} ({pos + 1}/{len(SEQUENCIA)})")
+    print(f"nicho do ciclo: {proximo} ({pos + 1}/{len(sequencia)})")
 
 
 if __name__ == "__main__":

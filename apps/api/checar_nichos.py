@@ -31,6 +31,7 @@ def main():
     for nome in rodizio.ORDEM:
         c = dict(cfg)
         c["palavras_de_busca"] = rodizio.NICHOS[nome]
+        c["paginas_por_busca"] = 1  # checagem leve: 12 nichos x 8 palavras ja e muita chamada
         try:
             cands = collect_candidates(c, shopee)
         except Exception as e:
