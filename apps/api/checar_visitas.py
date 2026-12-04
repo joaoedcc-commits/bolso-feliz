@@ -21,6 +21,7 @@ from modules.config import load_env  # noqa: E402
 
 load_env()
 from modules.shopee.client import ShopeeClient  # noqa: E402
+import rodizio  # noqa: E402
 
 DIAS = 30
 LIMITE = 200
@@ -52,7 +53,10 @@ def main():
     nodes = dados.get("nodes") or []
     contagem, comissao = {}, {}
     for n in nodes:
-        nicho = (n.get("utmContent") or "").strip() or "sem_marca"
+        # "----" e o que a Shopee devolve quando o link nao tem subId
+        nicho = (n.get("utmContent") or "").strip()
+        if nicho not in rodizio.ORDEM:
+            nicho = "sem_marca"
         contagem[nicho] = contagem.get(nicho, 0) + 1
         try:
             comissao[nicho] = comissao.get(nicho, 0.0) + float(n.get("totalCommission") or 0)
@@ -65,11 +69,15 @@ def main():
     for nicho, qtd in sorted(contagem.items(), key=lambda kv: -kv[1]):
         linhas.append(f"  {nicho}: {qtd} conversoes | R$ {comissao.get(nicho, 0):.2f} de comissao")
 
-    if total:
-        media = total / max(1, len(contagem))
-        for nicho, qtd in contagem.items():
-            if nicho == "sem_marca":
-                continue
+    if contagem.get("sem_marca"):
+        linhas.append("")
+        linhas.append(f"  {contagem['sem_marca']} conversoes vieram de link sem subId "
+                      "(antes do link curto com o nicho); nao entram no peso")
+
+    com_nicho = {k: v for k, v in contagem.items() if k != "sem_marca"}
+    if com_nicho:
+        media = sum(com_nicho.values()) / len(com_nicho)
+        for nicho, qtd in com_nicho.items():
             # 1.0 = media; o dobro da media leva o dobro de rodadas
             pesos[nicho] = round(max(0.5, min(4.0, qtd / media)), 2)
         linhas.append("")
