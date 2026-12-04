@@ -1,55 +1,63 @@
-nichos: 12 | com produto aprovado: 10
-sem produto: iluminacao, jardim
+nichos: 12 | com produto aprovado: 12
+todos os nichos com produto
 
-eletrodomesticos: candidatos=101 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+eletrodomesticos: candidatos=107 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
     - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 67.55 | com 21% | nota 4.9 | 721 vendas
-    - Chaleira Elétrica Inox 2 Litros Jarra Térmica Desligame | R$ 46.9 | com 16% | nota 4.9 | 868 vendas
-    - Chaleira Elétrica Térmica Moderno 1.5 L preta e branca  | R$ 47.9 | com 13% | nota 4.9 | 2750 vendas
+    - Sanduicheira Elétrica e Grill Família 2 em 1 - Inox ant | R$ 69.89 | com 14% | nota 4.9 | 1476 vendas
+    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 2101 vendas
     foto: OK image/jpeg 785 KB
-natal: candidatos=99 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
-    - Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho at | R$ 109.9 | com 10% | nota 5 | 6394 vendas
+natal: candidatos=139 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
+    - Capas de Porta Natalinas Estampa de Papai Noel e Decora | R$ 34.49 | com 21% | nota 4.9 | 2384 vendas
     - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 5121 vendas
-    - Cascata Led Pisca Pisca Cortina Luz RGB Amarela Decoraç | R$ 31.99 | com 18% | nota 4.9 | 9121 vendas
-    foto: OK image/jpeg 346 KB
-cozinha: candidatos=55 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 4247 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 7358 vendas
-    - Panela de Pressão 4,5L Com Visor Fechamento Interno Ant | R$ 124.64 | com 12% | nota 4.9 | 2290 vendas
-    foto: OK image/jpeg 93 KB
-decoracao: candidatos=76 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - Papai Noel Decorativo em Tecido 30cm Decoração de Natal | R$ 59.9 | com 16% | nota 4.9 | 3135 vendas
+    foto: OK image/jpeg 1737 KB
+cozinha: candidatos=82 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 42 | com 16% | nota 4.8 | 5500 vendas
+    - Escorredor de Louças em Aço Carbono para Cozinha Organi | R$ 91.9 | com 14% | nota 4.8 | 1705 vendas
+    - Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozi | R$ 79.9 | com 10% | nota 4.9 | 6392 vendas
+    foto: OK image/jpeg 40 KB
+decoracao: candidatos=114 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
     - Kit Peseira para Cama com 2 Capas de Almofada Tricô Lux | R$ 69.9 | com 27% | nota 4.9 | 1734 vendas
     - Tapete Geométrico de Sala Tamanho Grande Vários Tamanho | R$ 57.32 | com 16% | nota 4.8 | 6389 vendas
     - Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0, | R$ 36.9 | com 16% | nota 4.8 | 6452 vendas
     foto: OK image/jpeg 251 KB
-moveis: candidatos=102 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+moveis: candidatos=111 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
     - Trocador Plastificado Impermeável Anatômico Americano d | R$ 57.61 | com 14% | nota 5 | 3638 vendas
     - Mesa Maleta Portátil Reforçada Alça Festa Trabalho Expo | R$ 139.99 | com 11% | nota 4.8 | 4494 vendas
     - kit com 2 Mesas de Cabeceira MAX com porta celular – Co | R$ 125.39 | com 11% | nota 4.9 | 2252 vendas
     foto: OK image/jpeg 216 KB
-skincare: candidatos=96 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+skincare: candidatos=65 aprovados=8 | busca: skincare, creme facial, produtos de beleza
     - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 71.16 | com 16% | nota 4.9 | 11980 vendas
     - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 15095 vendas
     - Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 4 | R$ 41.49 | com 27% | nota 4.9 | 12902 vendas
     foto: OK image/jpeg 515 KB
-cama_mesa_banho: candidatos=69 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+cama_mesa_banho: candidatos=119 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
     - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 3179 vendas
     - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 51.9 | com 22% | nota 4.9 | 3474 vendas
-    - Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen,  | R$ 33.9 | com 16% | nota 4.9 | 3926 vendas
+    - Toalha de Banho Super Macia 520g Grossa Alta Absorção T | R$ 39.9 | com 21% | nota 4.9 | 2346 vendas
     foto: OK image/jpeg 97 KB
-maquiagem: candidatos=32 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+maquiagem: candidatos=86 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+    - Delineador Duplo Carimbo SACE LADY Olhos Esquerdo Direi | R$ 66.99 | com 16% | nota 4.8 | 1057 vendas
     - Óleo Labial Rico SACE LADY Batom Ocheal Water-Light Dud | R$ 58.99 | com 11% | nota 4.8 | 4386 vendas
-    -  Conjunto de 3 Batons de Longa Duração: Não Transfere,  | R$ 27.67 | com 26% | nota 4.8 | 1202 vendas
-    - CMaaDu Batom Fosco De 18 Cores À Prova D'água De Longa  | R$ 10.7 | com 16% | nota 4.8 | 1011 vendas
-    foto: OK image/jpeg 1066 KB
-organizacao: candidatos=82 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
-    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1944 vendas
-    - Kit 16/25 Organizador Acrílico Gaveta Geladeira Porta M | R$ 57.2 | com 19% | nota 4.8 | 2071 vendas
-    - Penteadeira Suspensa com Gaveta Multifuncional Organiza | R$ 59.9 | com 14% | nota 4.7 | 1939 vendas
-    foto: OK image/jpeg 906 KB
-acessorios: candidatos=49 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - TENIS MASCULINO E FEMININO ACADEMIA CAMINHADA TREINO AD | R$ 45.8 | com 13% | nota 4.8 | 994 vendas
-    - Trio de Argolas Prata 925 Lisa Cravejada Ponto de Luz K | R$ 18.99 | com 19% | nota 4.9 | 2730 vendas
-    - 2 peças de relógios de moda feminina com pulseira de si | R$ 15.45 | com 12% | nota 4.9 | 1964 vendas
-    foto: OK image/jpeg 302 KB
-iluminacao: candidatos=0 aprovados=0 | busca: luminária, lâmpada led, abajur
-jardim: candidatos=0 aprovados=0 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit Máscara de Cílios Marrom + Delineador ChocoEyes 2 P | R$ 32.99 | com 26% | nota 4.8 | 1063 vendas
+    foto: OK image/jpeg 343 KB
+organizacao: candidatos=25 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+    - Kit 2 Sacos e Caixas Organizadoras 94L Cinza Janela Tra | R$ 33.51 | com 18% | nota 4.9 | 4818 vendas
+    - Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | R$ 38.8 | com 16% | nota 4.9 | 2293 vendas
+    - Cesto De Roupa Grande 40x70/30x50CM Caixa Cesto Dobráve | R$ 13.99 | com 18% | nota 4.9 | 7377 vendas
+    foto: OK image/jpeg 362 KB
+acessorios: candidatos=147 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 24.9 | com 31% | nota 4.8 | 9588 vendas
+    - Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Femini | R$ 28.9 | com 26% | nota 4.8 | 2790 vendas
+    - Kit Body Splash Dolce + Florata Red 200ml Feminino – 2  | R$ 45.9 | com 21% | nota 4.6 | 1236 vendas
+    foto: OK image/jpeg 462 KB
+iluminacao: candidatos=147 aprovados=8 | busca: luminária, lâmpada led, abajur
+    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 13487 vendas
+    - Kit 5/6/10 Luminária Solar 100 Leds Sem Fio à Prova D'  | R$ 89.9 | com 18% | nota 4.8 | 2237 vendas
+    - 1/2/3 Unidades Luminárias Solares Impermeáveis Prova De | R$ 22.99 | com 26% | nota 4.8 | 5601 vendas
+    foto: OK image/jpeg 375 KB
+jardim: candidatos=35 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Suporte Para Plantas Multicamadas De Metal De Chão Com  | R$ 139.9 | com 9% | nota 4.9 | 283 vendas
+    - Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculen | R$ 28.9 | com 16% | nota 4.8 | 1890 vendas
+    - Suporte Com Rodinhas Para Vaso De Plantas, Botijão de G | R$ 24.9 | com 11% | nota 4.8 | 3179 vendas
+    foto: OK image/jpeg 264 KB
