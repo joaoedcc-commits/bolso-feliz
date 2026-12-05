@@ -2,10 +2,10 @@ periodo: ultimos 30 dias
 
 conversoes: 42
 
-  sem_marca: 42 conversoes | R$ 316.12 de comissao
+  sem_marca: 42 conversoes | R$ 300.91 de comissao
 
   42 conversoes vieram de link sem subId (antes do link curto com o nicho); nao entram no peso
 
-posts enviados no periodo: 2
+posts enviados no periodo: 40
 
 sem conversoes com subId no periodo: o rodizio segue igual (pesos de base)
