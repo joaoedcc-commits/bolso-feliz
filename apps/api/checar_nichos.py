@@ -33,9 +33,13 @@ def main():
         c["palavras_de_busca"] = rodizio.NICHOS[nome]
         c["paginas_por_busca"] = 1  # checagem leve: 12 nichos x 8 palavras ja e muita chamada
         try:
-            cands = collect_candidates(c, shopee)
+            cands, falhas = collect_candidates(c, shopee)
         except Exception as e:
             linhas.append(f"{nome}: ERRO {e}")
+            vazios.append(nome)
+            continue
+        if falhas and not cands:
+            linhas.append(f"{nome}: ERRO busca falhou ({falhas[0]})")
             vazios.append(nome)
             continue
         cands = [p for p in cands if float(p.get("priceDiscountRate") or 0) <= cap]
