@@ -1,3 +1,4 @@
 2026-12-05T13:54:05 | x1 desde 2026-12-05T13:54:05 | envio sem resposta no WhatsApp (eletrodomesticos): pode nao estar saindo
 2026-12-05T15:14:02 | x1 desde 2026-12-05T15:14:02 | envio sem resposta no WhatsApp (natal): pode nao estar saindo
 2026-12-05T20:18:54 | x3 desde 2026-12-05T16:02:26 | link curto falhou (cama_mesa_banho): error [11001]: Params Error : invalid sub id
+2026-12-05T20:45:14 | x1 desde 2026-12-05T20:45:14 | busca falhou em 6 consulta(s): vaso de planta p1: error [10000]: System Error
