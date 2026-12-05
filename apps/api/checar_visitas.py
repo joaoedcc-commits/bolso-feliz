@@ -27,9 +27,9 @@ import rodizio  # noqa: E402
 
 DIAS = 30
 LIMITE = 200
-# conversoes com subId necessarias para o peso valer por inteiro; com menos, o
-# ajuste fica perto de 1 para nao mudar o rodizio com pouca amostra
-AMOSTRA_MINIMA = 20
+# posts de um nicho necessarios para o peso dele valer por inteiro; com menos, o
+# ajuste fica perto de 1 para uma venda sorteada nao virar 4x
+AMOSTRA_POSTS = 20
 
 
 def _consulta(inicio: int, fim: int) -> str:
@@ -66,19 +66,23 @@ def multiplicadores(contagem: dict, envios: dict, ordem: list) -> dict:
     Fica entre 0,5 e 4. Todos os nichos da ordem entram no resultado, inclusive
     os que nao converteram (0,5): antes o nicho zerado saia do arquivo e voltava
     ao peso base, podendo pesar mais que um nicho mediano.
+
+    A amostra e encolhida por nicho, nao pelo total: com posts/(posts+20), um
+    nicho com 2 posts e 1 venda nao vira 4x por causa de uma venda sorteada,
+    enquanto um nicho com 47 posts e 1 venda nao desaba. Nicho sem post no
+    periodo fica com peso 1 (sem evidencia), nao com o peso de quem vendeu mal.
     """
     total_conv = sum(int(v) for v in contagem.values())
     total_env = sum(int(v) for v in envios.values())
     if not total_conv or not total_env:
         return {}
     media = total_conv / total_env
-    padrao = total_env / max(1, len(ordem))
-    fator = min(1.0, total_conv / AMOSTRA_MINIMA)
     pesos = {}
     for nicho in ordem:
-        posts = int(envios.get(nicho) or 0) or padrao
-        taxa = int(contagem.get(nicho) or 0) / max(1, posts)
+        posts = int(envios.get(nicho) or 0)
+        taxa = int(contagem.get(nicho) or 0) / posts if posts else 0.0
         bruto = max(0.5, min(4.0, taxa / media))
+        fator = posts / (posts + AMOSTRA_POSTS) if posts else 0.0
         pesos[nicho] = round(1 + (bruto - 1) * fator, 2)
     return pesos
 

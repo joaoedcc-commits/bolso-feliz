@@ -100,5 +100,12 @@ jobs:
             echo "sem mudancas no historico"
           else
             git commit -m "historico $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push || true
+            # rebase antes do push: com outro commit no main o push direto falhava
+            # em silencio e o historico (e a trava de repeticao) se perdia
+            if git pull --rebase --autostash -q; then
+              git push -q || echo "push do historico falhou nesta rodada"
+            else
+              git rebase --abort 2>/dev/null || true
+              echo "pull do historico falhou nesta rodada"
+            fi
           fi
