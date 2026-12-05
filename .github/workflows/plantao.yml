@@ -100,6 +100,7 @@ jobs:
             git add -f data/last_keyword.txt 2>/dev/null || true
             git add -f data/posicao_rodizio.txt 2>/dev/null || true
             git add -f data/pagina_busca.txt 2>/dev/null || true
+            git add -f data/alertas.txt 2>/dev/null || true
             if ! git diff --cached --quiet; then
               git commit -m "historico $(date -u +%Y-%m-%dT%H:%M:%SZ)" || true
               # rebase antes do push: se outro commit entrou no main, o push direto falhava em silencio
