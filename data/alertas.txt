@@ -4,3 +4,4 @@
 2026-12-05T20:45:14 | x1 desde 2026-12-05T20:45:14 | busca falhou em 6 consulta(s): vaso de planta p1: error [10000]: System Error
 2026-12-06T09:56:51 | x1 desde 2026-12-06T09:56:51 | envio sem resposta no WhatsApp (cama_mesa_banho): pode nao estar saindo
 2026-12-06T10:12:32 | x1 desde 2026-12-06T10:12:32 | busca falhou em 6 consulta(s): produtos para mulheres p1: error [10000]: System Error
+2026-12-06T13:47:05 | x1 desde 2026-12-06T13:47:05 | envio sem resposta no WhatsApp (decoracao): pode nao estar saindo
