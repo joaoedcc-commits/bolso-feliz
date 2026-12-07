@@ -17,7 +17,7 @@ conversoes: 44
 
 posts enviados no periodo: 167
 
-cliques do painel (2026-11-30 a 2026-12-06, resumo de 2026-12-07T11:30): 103 no total, 19 com subId
+cliques do painel (2026-11-30 a 2026-12-06, resumo de 2026-12-07T11:33): 103 no total, 19 com subId
   natal=6, jardim=5, cozinha=4, acessorios=3, iluminacao=1
   84 cliques de link sem subId nao entram no peso
 
