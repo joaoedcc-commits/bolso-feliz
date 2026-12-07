@@ -1,11 +1,22 @@
 periodo: ultimos 30 dias
 
-conversoes: 43
+conversoes: 44
 
-  sem_marca: 43 conversoes | R$ 316.03 de comissao
+  sem_marca: 30 conversoes | R$ 208.41 de comissao
+  organizacao: 4 conversoes | R$ 6.19 de comissao | 4 deduzida(s) pelo nome do produto
+  moveis: 2 conversoes | R$ 39.48 de comissao | 2 deduzida(s) pelo nome do produto
+  eletrodomesticos: 2 conversoes | R$ 2.68 de comissao | 2 deduzida(s) pelo nome do produto
+  cozinha: 1 conversoes | R$ 9.40 de comissao
+  skincare: 1 conversoes | R$ 15.12 de comissao | 1 deduzida(s) pelo nome do produto
+  maquiagem: 1 conversoes | R$ 2.37 de comissao | 1 deduzida(s) pelo nome do produto
+  decoracao: 1 conversoes | R$ 2.24 de comissao | 1 deduzida(s) pelo nome do produto
+  natal: 1 conversoes | R$ 15.57 de comissao | 1 deduzida(s) pelo nome do produto
+  iluminacao: 1 conversoes | R$ 23.97 de comissao | 1 deduzida(s) pelo nome do produto
 
-  43 conversoes vieram de link sem subId (antes do link curto com o nicho); nao entram no peso
+  30 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 151
+posts enviados no periodo: 164
 
-sem conversoes com subId no periodo: o rodizio segue igual (pesos de base)
+multiplicador do rodizio (conversao por post): organizacao=2.09, moveis=1.55, eletrodomesticos=1.17, maquiagem=1.06, iluminacao=1.06, skincare=0.96, acessorios=0.86, jardim=0.84, cama_mesa_banho=0.83, decoracao=0.81, natal=0.76, cozinha=0.72
+
+cliques: a API de afiliados nao expoe cliques (so conversoes); o peso usa conversao por post
