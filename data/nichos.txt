@@ -1,59 +1,63 @@
-nichos: 12 | com produto aprovado: 11
-sem produto: maquiagem
+nichos: 12 | com produto aprovado: 12
+todos os nichos com produto
 
-eletrodomesticos: candidatos=42 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - 3L Picador De Alimentos Moedor De Carne Mixer Elétrica  | R$ 69 | com 11% | nota 4.8 | 5104 vendas
-    - 3L Picador De Alimentos COM ALÇA 110V/220V Moedor De Ca | R$ 69.98 | com 12% | nota 4.9 | 2752 vendas
-    - Caneca Térmica Copo Magnética Misturador De Bebidas Mix | R$ 30.98 | com 13% | nota 4.8 | 2115 vendas
-    foto: OK image/jpeg 824 KB
-natal: candidatos=86 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
-    - Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho at | R$ 109.9 | com 10% | nota 5 | 6697 vendas
-    - Capas de Porta Natalinas Estampa de Papai Noel e Decora | R$ 34.49 | com 21% | nota 4.9 | 2599 vendas
-    - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 5205 vendas
-    foto: OK image/jpeg 346 KB
-cozinha: candidatos=115 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 4159 vendas
-    - Escorredor de Louças em Aço Carbono para Cozinha Organi | R$ 91.9 | com 14% | nota 4.8 | 1746 vendas
+eletrodomesticos: candidatos=106 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 67.55 | com 21% | nota 4.9 | 582 vendas
+    - Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Re | R$ 61.98 | com 22% | nota 4.6 | 1495 vendas
     - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 7149 vendas
+    foto: OK image/jpeg 785 KB
+natal: candidatos=135 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
+    - Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho at | R$ 109.9 | com 10% | nota 5 | 6697 vendas
+    - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 5205 vendas
+    - Laço Veludo Grande Estruturado Para Arvore de Natal Ver | R$ 79.99 | com 14% | nota 4.9 | 4590 vendas
+    foto: OK image/jpeg 346 KB
+cozinha: candidatos=172 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 4159 vendas
+    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 42 | com 16% | nota 4.8 | 5289 vendas
+    - Escorredor de Louças em Aço Carbono para Cozinha Organi | R$ 91.9 | com 14% | nota 4.8 | 1746 vendas
     foto: OK image/jpeg 93 KB
-decoracao: candidatos=76 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+decoracao: candidatos=129 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
     - Kit Peseira para Cama com 2 Capas de Almofada Tricô Lux | R$ 69.89 | com 27% | nota 4.9 | 1803 vendas
-    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 808 vendas
-    - Kit 4 Capas De Almofada Suede Drapeada 40x40 Decorativa | R$ 40.9 | com 16% | nota 4.9 | 2416 vendas
+    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 76.72 | com 14% | nota 4.9 | 2834 vendas
+    - Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestime | R$ 79.8 | com 13% | nota 4.9 | 3723 vendas
     foto: OK image/jpeg 251 KB
-moveis: candidatos=76 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Trocador Plastificado Impermeável Anatômico Americano d | R$ 52.37 | com 14% | nota 5 | 3713 vendas
-    - Trocador Anatômico Comoda Várias Cores Bebe Enxovais -  | R$ 52.37 | com 14% | nota 4.9 | 966 vendas
-    - Trocador Anatomico Para Comoda Diversas Cores - Trocado | R$ 52.37 | com 14% | nota 4.9 | 876 vendas
-    foto: OK image/jpeg 216 KB
-skincare: candidatos=90 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+moveis: candidatos=201 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 76.34 | com 18% | nota 4.9 | 10541 vendas
+    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 78.49 | com 12% | nota 4.9 | 13133 vendas
+    - Varal De Chão Com Abas Dobrável Aço Secalux 12kg Varal  | R$ 59.9 | com 16% | nota 4.6 | 5258 vendas
+    foto: OK image/jpeg 86 KB
+skincare: candidatos=120 aprovados=8 | busca: skincare, creme facial, produtos de beleza
     - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 71.16 | com 16% | nota 4.9 | 12065 vendas
-    - Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidr | R$ 39.9 | com 26% | nota 4.8 | 3710 vendas
     - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 14332 vendas
+    - Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 4 | R$ 41.49 | com 27% | nota 4.9 | 13471 vendas
     foto: OK image/jpeg 515 KB
-cama_mesa_banho: candidatos=103 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+cama_mesa_banho: candidatos=82 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
     - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 3066 vendas
     - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 51.9 | com 22% | nota 4.9 | 3540 vendas
-    - Cobertor de Microfibra Manta Casal Antialérgico Estampa | R$ 47.9 | com 21% | nota 4.9 | 1771 vendas
+    - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 69.9 | com 17% | nota 4.8 | 6185 vendas
     foto: OK image/jpeg 97 KB
-maquiagem: ERRO busca falhou (maquiagem p1: error [10000]: System Error)
-organizacao: candidatos=61 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+maquiagem: candidatos=87 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+    - Delineador Duplo Carimbo SACE LADY Olhos Esquerdo Direi | R$ 66.99 | com 16% | nota 4.8 | 1240 vendas
+    - Óleo Labial Rico SACE LADY Batom Ocheal Water-Light Dud | R$ 58.99 | com 11% | nota 4.8 | 4312 vendas
+    - Kit Máscara de Cílios Marrom + Delineador ChocoEyes 2 P | R$ 32.99 | com 26% | nota 4.8 | 1032 vendas
+    foto: OK image/jpeg 343 KB
+organizacao: candidatos=114 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
     - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1798 vendas
+    - Kit 16/25 Organizador Acrílico Gaveta Geladeira Porta M | R$ 57.2 | com 19% | nota 4.8 | 2208 vendas
     - Kit Acessórios Banheiro Cabide Toalheiros Papeleira 4 P | R$ 57.7 | com 16% | nota 4.9 | 2251 vendas
-    - Cabideiro de Chão 9 Ganchos Mancebo Desmontável Organiz | R$ 24.99 | com 16% | nota 4.7 | 2037 vendas
     foto: OK image/jpeg 906 KB
-acessorios: candidatos=121 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+acessorios: candidatos=59 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
     - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 24.9 | com 31% | nota 4.8 | 11052 vendas
     - Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Femini | R$ 28.9 | com 26% | nota 4.8 | 2912 vendas
     - Kit Body Splash Dolce + Florata Red 200ml Feminino – 2  | R$ 45.85 | com 21% | nota 4.6 | 1234 vendas
     foto: OK image/jpeg 462 KB
-iluminacao: candidatos=84 aprovados=8 | busca: luminária, lâmpada led, abajur
-    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 14160 vendas
-    - Kit 5/6/10 Luminária Solar 100 Leds Sem Fio à Prova D'  | R$ 89.9 | com 18% | nota 4.8 | 2249 vendas
-    - 1/2/3 Unidades Luminárias Solares Impermeáveis Prova De | R$ 22.99 | com 26% | nota 4.8 | 5398 vendas
-    foto: OK image/jpeg 375 KB
-jardim: candidatos=27 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Mangueira Jardim Trançada Reforçada 5 10 15 20 25 30 50 | R$ 20.94 | com 14% | nota 4.7 | 2449 vendas
-    - Kit 3 em1 Bico Esguicho De Alta Pressão Para Torneira M | R$ 16.99 | com 15% | nota 4.7 | 2087 vendas
-    - Mangueira de Jardim 50 Metros Lisa Reforçada 5 a 50m 15 | R$ 20.55 | com 14% | nota 4.7 | 1296 vendas
-    foto: OK image/jpeg 1128 KB
+iluminacao: candidatos=56 aprovados=8 | busca: luminária, lâmpada led, abajur
+    - Kit 2-8 Refletor LED 400W Holofote Externo IP67 Bivolt  | R$ 67.77 | com 16% | nota 4.8 | 1288 vendas
+    - Refletor LED 600W Holofote Super Potente à Prova d'Água | R$ 61.37 | com 16% | nota 4.8 | 773 vendas
+    - KIT 1 a 4 Refletor LED 500W Holofote Super Potente à Pr | R$ 37.77 | com 17% | nota 4.8 | 2637 vendas
+    foto: OK image/jpeg 182 KB
+jardim: candidatos=142 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 808 vendas
+    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 99.9 | com 16% | nota 4.9 | 3496 vendas
+    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.9 | com 16% | nota 4.9 | 4105 vendas
+    foto: OK image/jpeg 404 KB
