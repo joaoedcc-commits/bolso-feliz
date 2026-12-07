@@ -97,7 +97,9 @@ def _pesos() -> dict:
             mult = float(extra.get(nicho, 1))
         except (TypeError, ValueError):
             mult = 1
-        pesos[nicho] = max(1, min(8, round(base * max(0.5, mult))))
+        # o multiplicador so soma rodadas: nicho prioritario nao perde a
+        # prioridade por ter saido mais vezes (a taxa por post cai com isso)
+        pesos[nicho] = max(1, min(8, round(base * max(1.0, mult))))
     return pesos
 
 
