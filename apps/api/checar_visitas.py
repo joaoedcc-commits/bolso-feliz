@@ -1,8 +1,14 @@
 """Mede o resultado de cada nicho no relatorio da Shopee e ajusta o rodizio.
 
-O que a API entrega: conversoes (pedidos) por subId, nao cliques. O subId do
-link e o nome do nicho (ver pipeline.py), entao da para ver de qual nicho veio
-cada conversao. O nicho que mais converte ganha mais rodadas no rodizio.
+O que a API de afiliados entrega: conversoes (pedidos). Cliques nao existem no
+schema da API (conferido na conta: so conversionReport/validatedReport e as
+ofertas), por isso o peso usa conversao por post.
+
+O subId do link curto e o nome do nicho sem "_" (a Shopee recusa underline com
+"invalid sub id"), entao da para ver de qual nicho veio cada conversao. A
+Shopee devolve o subId com separadores vazios ("cozinha----"): o parse corta
+nisso. Quando a conversao vem de link antigo sem subId, o nicho e deduzido pelo
+nome do produto.
 
   python checar_visitas.py
 
@@ -10,9 +16,11 @@ Grava data/visitas.txt (relatorio) e data/nichos_peso.json (multiplicadores).
 Nao envia nada no WhatsApp.
 """
 import json
+import re
 import sqlite3
 import sys
 import time
+import unicodedata
 from datetime import datetime
 from pathlib import Path
 
@@ -31,11 +39,52 @@ LIMITE = 200
 # ajuste fica perto de 1 para uma venda sorteada nao virar 4x
 AMOSTRA_POSTS = 20
 
+# a Shopee so aceita letras e numeros no subId; o mesmo corte feito no pipeline
+NICHO_POR_SUB = {"".join(c for c in n if c.isalnum()): n for n in rodizio.ORDEM}
+
 
 def _consulta(inicio: int, fim: int) -> str:
     return f"""query {{ conversionReport(purchaseTimeStart: {inicio}, purchaseTimeEnd: {fim}, limit: {LIMITE}) {{
-        nodes {{ conversionId purchaseTime utmContent totalCommission }}
+        nodes {{ conversionId purchaseTime utmContent totalCommission
+                 orders {{ items {{ itemName }} }} }}
         pageInfo {{ hasNextPage }} }} }}"""
+
+
+def _sem_acento(texto: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFKD", str(texto or ""))
+                   if not unicodedata.combining(c)).lower()
+
+
+def _nicho_por_nome(nomes: list) -> str | None:
+    """Deduz o nicho pelo nome do produto, para venda de link antigo sem subId.
+
+    Usa as palavras de busca de cada nicho (rodizio.NICHOS). E o caso do
+    protetor solar vendido em 05/12: o link era de antes do subId e a venda
+    ficava como "sem marca", sem dar peso ao skincare.
+    """
+    pontos = {}
+    for nome in nomes:
+        texto = _sem_acento(nome)
+        for nicho in rodizio.ORDEM:
+            if any(_sem_acento(kw) in texto for kw in rodizio.NICHOS[nicho]):
+                pontos[nicho] = pontos.get(nicho, 0) + 1
+                break
+    return max(pontos, key=pontos.get) if pontos else None
+
+
+def nicho_da_conversao(utm: str, nomes: list) -> tuple[str, str]:
+    """Devolve (nicho, origem), com origem 'subId' ou 'nome'.
+
+    O utmContent chega como "cozinha----" (subId + 4 separadores vazios).
+    """
+    token = re.split(r"-{2,}", (utm or "").strip())[0].strip("- ").strip()
+    nicho = NICHO_POR_SUB.get(token) or (token if token in rodizio.ORDEM else None)
+    if nicho:
+        return nicho, "subId"
+    deduzido = _nicho_por_nome(nomes)
+    if deduzido:
+        return deduzido, "nome"
+    return "sem_marca", "sem_marca"
 
 
 def _envios_por_nicho(inicio: str) -> dict:
@@ -105,13 +154,14 @@ def main():
         return
 
     nodes = dados.get("nodes") or []
-    contagem, comissao = {}, {}
+    contagem, comissao, origem = {}, {}, {}
     for n in nodes:
-        # "----" e o que a Shopee devolve quando o link nao tem subId
-        nicho = (n.get("utmContent") or "").strip()
-        if nicho not in rodizio.ORDEM:
-            nicho = "sem_marca"
+        nomes = [i.get("itemName") for o in (n.get("orders") or [])
+                 for i in (o.get("items") or [])]
+        nicho, de_onde = nicho_da_conversao(n.get("utmContent"), nomes)
         contagem[nicho] = contagem.get(nicho, 0) + 1
+        if de_onde == "nome":
+            origem[nicho] = origem.get(nicho, 0) + 1
         try:
             comissao[nicho] = comissao.get(nicho, 0.0) + float(n.get("totalCommission") or 0)
         except (TypeError, ValueError):
@@ -121,12 +171,15 @@ def main():
     linhas.append(f"conversoes: {total}")
     linhas.append("")
     for nicho, qtd in sorted(contagem.items(), key=lambda kv: -kv[1]):
-        linhas.append(f"  {nicho}: {qtd} conversoes | R$ {comissao.get(nicho, 0):.2f} de comissao")
+        det = f"  {nicho}: {qtd} conversoes | R$ {comissao.get(nicho, 0):.2f} de comissao"
+        if origem.get(nicho):
+            det += f" | {origem[nicho]} deduzida(s) pelo nome do produto"
+        linhas.append(det)
 
     if contagem.get("sem_marca"):
         linhas.append("")
         linhas.append(f"  {contagem['sem_marca']} conversoes vieram de link sem subId "
-                      "(antes do link curto com o nicho); nao entram no peso")
+                      "e produto nao reconhecido; nao entram no peso")
 
     com_nicho = {k: v for k, v in contagem.items() if k != "sem_marca"}
     envios = _envios_por_nicho(datetime.fromtimestamp(inicio).isoformat(timespec="seconds"))
@@ -141,11 +194,15 @@ def main():
             f"{k}={v}" for k, v in sorted(pesos.items(), key=lambda kv: -kv[1])))
     elif com_nicho:
         linhas.append("")
-        linhas.append("ha conversoes com subId, mas nenhum post do periodo tem o nicho "
+        linhas.append("ha conversoes com nicho, mas nenhum post do periodo tem o nicho "
                       "registrado: rodizio segue nos pesos de base ate juntar posts com nicho")
     else:
         linhas.append("")
-        linhas.append("sem conversoes com subId no periodo: o rodizio segue igual (pesos de base)")
+        linhas.append("sem conversoes com nicho no periodo: o rodizio segue igual (pesos de base)")
+
+    linhas.append("")
+    linhas.append("cliques: a API de afiliados nao expoe cliques (so conversoes); "
+                  "o peso usa conversao por post")
 
     (ROOT / "data" / "visitas.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
     (ROOT / "data" / "nichos_peso.json").write_text(
