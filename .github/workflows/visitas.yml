@@ -10,6 +10,7 @@ on:
     paths:
       - "app.zip"
       - "apps/api/checar_visitas.py"
+      - "data/cliques.json"
       - ".github/workflows/visitas.yml"
 
 permissions:
