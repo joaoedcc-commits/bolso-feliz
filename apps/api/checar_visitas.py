@@ -38,6 +38,12 @@ LIMITE = 200
 # posts de um nicho necessarios para o peso dele valer por inteiro; com menos, o
 # ajuste fica perto de 1 para uma venda sorteada nao virar 4x
 AMOSTRA_POSTS = 20
+# o resumo de cliques (data/cliques.json) so vale por 7 dias; mais velho que
+# isso, o rodizio volta a usar venda por post
+DIAS_CLIQUES = 7
+CLIQUES = ROOT / "data" / "cliques.json"
+# encolhimento do peso por clique: 3 cliques num nicho nao pesam como 30
+CLIQUES_SUAVIZA = 5
 
 # a Shopee so aceita letras e numeros no subId; o mesmo corte feito no pipeline
 NICHO_POR_SUB = {"".join(c for c in n if c.isalnum()): n for n in rodizio.ORDEM}
@@ -136,6 +142,44 @@ def multiplicadores(contagem: dict, envios: dict, ordem: list) -> dict:
     return pesos
 
 
+def multiplicadores_cliques(cliques: dict, envios: dict, ordem: list) -> dict:
+    """Multiplicador por clique por post: interesse medido, nao volume bruto.
+
+    Clique por post compara nichos que saem mais vezes com os que saem menos.
+    A amostra e encolhida por posts e por cliques: 3 cliques num nicho nao
+    pesam como 30. Nicho sem clique nenhum fica no peso base (1), para nao
+    derrubar quem tem venda mas ainda nao teve clique atribuido.
+    """
+    total_cliques = sum(int(v) for v in cliques.values())
+    total_posts = sum(int(v) for v in envios.values())
+    if not total_cliques or not total_posts:
+        return {}
+    media = total_cliques / total_posts
+    pesos = {}
+    for nicho in ordem:
+        posts = int(envios.get(nicho) or 0)
+        n = int(cliques.get(nicho) or 0)
+        taxa = n / posts if posts else 0.0
+        bruto = max(0.5, min(4.0, taxa / media))
+        fator = (posts / (posts + AMOSTRA_POSTS)) * (n / (n + CLIQUES_SUAVIZA))
+        pesos[nicho] = round(1 + (bruto - 1) * fator, 2)
+    return pesos
+
+
+def cliques_recentes() -> dict | None:
+    """Resumo de cliques do painel, se o arquivo existir e for dos ultimos dias."""
+    try:
+        dados = json.loads(CLIQUES.read_text(encoding="utf-8"))
+        quando = datetime.fromisoformat(str(dados.get("atualizado") or ""))
+    except (FileNotFoundError, ValueError):
+        return None
+    if (datetime.now() - quando).days > DIAS_CLIQUES:
+        return None
+    if not dados.get("por_nicho"):
+        return None
+    return dados
+
+
 def main():
     cliente = ShopeeClient()
     fim = int(time.time())
@@ -187,22 +231,41 @@ def main():
         linhas.append("")
         linhas.append(f"posts enviados no periodo: {sum(envios.values())}")
 
-    pesos = multiplicadores(com_nicho, envios, rodizio.ORDEM)
+    pesos = {}
+    fonte = ""
+    cliques = cliques_recentes()
+    if cliques:
+        por = {k: int(v) for k, v in cliques["por_nicho"].items()}
+        periodo = " a ".join(cliques.get("periodo") or [])
+        linhas.append("")
+        linhas.append(f"cliques do painel ({periodo}, resumo de "
+                      f"{str(cliques.get('atualizado') or '')[:16]}): "
+                      f"{cliques.get('total')} no total, {cliques.get('atribuidos')} com subId")
+        linhas.append("  " + ", ".join(f"{k}={v}" for k, v in por.items()))
+        if cliques.get("sem_subid"):
+            linhas.append(f"  {cliques['sem_subid']} cliques de link sem subId nao entram no peso")
+        pesos = multiplicadores_cliques(por, envios, rodizio.ORDEM)
+        fonte = "clique por post"
+    else:
+        pesos = multiplicadores(com_nicho, envios, rodizio.ORDEM)
+        fonte = "conversao por post"
+
     if pesos:
         linhas.append("")
-        linhas.append("multiplicador do rodizio (conversao por post): " + ", ".join(
+        linhas.append(f"multiplicador do rodizio ({fonte}): " + ", ".join(
             f"{k}={v}" for k, v in sorted(pesos.items(), key=lambda kv: -kv[1])))
     elif com_nicho:
         linhas.append("")
-        linhas.append("ha conversoes com nicho, mas nenhum post do periodo tem o nicho "
+        linhas.append("ha resultado por nicho, mas nenhum post do periodo tem o nicho "
                       "registrado: rodizio segue nos pesos de base ate juntar posts com nicho")
     else:
         linhas.append("")
         linhas.append("sem conversoes com nicho no periodo: o rodizio segue igual (pesos de base)")
 
-    linhas.append("")
-    linhas.append("cliques: a API de afiliados nao expoe cliques (so conversoes); "
-                  "o peso usa conversao por post")
+    if not cliques:
+        linhas.append("")
+        linhas.append(f"sem resumo de cliques recente (data/cliques.json ate {DIAS_CLIQUES} dias): "
+                      "o peso usa conversao por post")
 
     (ROOT / "data" / "visitas.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
     (ROOT / "data" / "nichos_peso.json").write_text(

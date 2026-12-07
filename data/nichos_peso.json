@@ -1,14 +1,14 @@
 {
-  "eletrodomesticos": 1.17,
-  "natal": 0.76,
-  "cozinha": 0.72,
-  "decoracao": 0.81,
-  "moveis": 1.55,
-  "skincare": 0.96,
-  "cama_mesa_banho": 0.83,
-  "maquiagem": 1.06,
-  "organizacao": 2.09,
-  "acessorios": 0.86,
-  "iluminacao": 1.06,
-  "jardim": 0.84
+  "eletrodomesticos": 1.0,
+  "natal": 1.39,
+  "cozinha": 1.08,
+  "decoracao": 1.0,
+  "moveis": 1.0,
+  "skincare": 1.0,
+  "cama_mesa_banho": 1.0,
+  "maquiagem": 1.0,
+  "organizacao": 1.0,
+  "acessorios": 1.24,
+  "iluminacao": 0.99,
+  "jardim": 1.47
 }

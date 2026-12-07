@@ -83,38 +83,53 @@ def _pesos() -> dict:
     """Rodadas de cada nicho = base (2 para prioridade) x multiplicador medido.
 
     O multiplicador vem de data/nichos_peso.json, escrito pelo checar_visitas.py
-    a partir do relatorio da Shopee: o nicho que mais converte ganha mais rodadas.
-    Sem o arquivo, tudo fica como antes.
+    a partir dos cliques (ou, sem cliques recentes, das conversoes) da Shopee.
+    O multiplicador so soma rodadas: nicho prioritario nao perde a prioridade
+    por ter saido mais vezes.
+
+    Como cada rodada e um numero inteiro, a sobra do arredondamento vai para
+    quem tem a maior fracao: um nicho com 1,47x nao perde o ganho por causa do
+    round().
     """
     try:
         extra = json.loads((ROOT / "data" / PESO_ARQUIVO).read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
         extra = {}
-    pesos = {}
+    bruto = {}
     for nicho in ORDEM:
         base = 2 if nicho in PRIORIDADE else 1
         try:
             mult = float(extra.get(nicho, 1))
         except (TypeError, ValueError):
             mult = 1
-        # o multiplicador so soma rodadas: nicho prioritario nao perde a
-        # prioridade por ter saido mais vezes (a taxa por post cai com isso)
-        pesos[nicho] = max(1, min(8, round(base * max(1.0, mult))))
+        bruto[nicho] = min(8.0, base * max(1.0, mult))
+    pesos = {n: max(1, int(v)) for n, v in bruto.items()}
+    alvo = max(len(ORDEM), round(sum(bruto.values())))
+    sobra = alvo - sum(pesos.values())
+    fracao = sorted(ORDEM, key=lambda n: -(bruto[n] - int(bruto[n])))
+    for nicho in fracao[:max(0, sobra)]:
+        pesos[nicho] = min(8, pesos[nicho] + 1)
     return pesos
 
 
 def _sequencia(pesos: dict) -> list:
-    """Distribui as rodadas sem dois nichos iguais seguidos."""
+    """Distribui as rodadas sem dois nichos iguais seguidos.
+
+    Entre nichos com a mesma contagem, entra primeiro o que ficou mais tempo
+    sem sair: assim as duas rodadas de um nicho nao caem lado a lado no fim.
+    """
     fila = []
     for nicho, peso in pesos.items():
         fila += [nicho] * int(peso)
-    saida, anterior = [], None
+    saida, anterior, ultimo = [], None, {}
     while fila:
-        fila.sort(key=lambda n: -fila.count(n))  # mais pesado primeiro
+        # mais pesado primeiro; no empate, quem saiu ha mais tempo
+        fila.sort(key=lambda n: (-fila.count(n), ultimo.get(n, -1)))
         escolha = next((n for n in fila if n != anterior), fila[0])
         saida.append(escolha)
         fila.remove(escolha)
         anterior = escolha
+        ultimo[escolha] = len(saida)
     return saida
 
 
