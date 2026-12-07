@@ -1,59 +1,63 @@
-nichos: 12 | com produto aprovado: 11
-sem produto: jardim
+nichos: 12 | com produto aprovado: 12
+todos os nichos com produto
 
-eletrodomesticos: candidatos=62 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Kit 2 Formas de Silicone Quadrada 20x20cm Assadeira Air | R$ 29.89 | com 16% | nota 4.8 | 2402 vendas
-    - Batedor Misturador Mixer Elétrico portátil Recarregável | R$ 16.99 | com 10% | nota 4.8 | 9292 vendas
-    - Batedeira Elétrica de Mão 260W 7 Velocidades para Bolos | R$ 52.88 | com 14% | nota 4.7 | 686 vendas
-    foto: OK image/jpeg 751 KB
-natal: candidatos=62 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
-    - Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho at | R$ 109.9 | com 10% | nota 5 | 6522 vendas
-    - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 5174 vendas
-    - Cascata Led Pisca Pisca Cortina Luz RGB Amarela Decoraç | R$ 31.99 | com 18% | nota 4.8 | 9451 vendas
-    foto: OK image/jpeg 346 KB
-cozinha: candidatos=64 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 42 | com 16% | nota 4.8 | 5504 vendas
-    - Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozi | R$ 79.4 | com 10% | nota 4.9 | 6456 vendas
-    - Kit Potes Herméticos Organizador de Mantimentos Transpa | R$ 39.9 | com 16% | nota 4.9 | 2086 vendas
+eletrodomesticos: candidatos=58 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Kit 50 a 300 Formas Descartável Para Airfryer Antiadere | R$ 11.99 | com 16% | nota 4.8 | 8793 vendas
+    - Kit 2 Formas de Silicone Quadrada 20x20cm Assadeira Air | R$ 29.89 | com 16% | nota 4.8 | 2493 vendas
+    - KIT Forma De Silicone Para Air Fryer Forno Microondas F | R$ 11 | com 17% | nota 4.7 | 3813 vendas
+    foto: OK image/jpeg 192 KB
+natal: candidatos=60 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
+    - Capas de Porta Natalinas Estampa de Papai Noel e Decora | R$ 34.49 | com 21% | nota 4.9 | 2599 vendas
+    - Papai Noel Decorativo em Tecido 30cm Decoração de Natal | R$ 59.9 | com 16% | nota 4.9 | 2952 vendas
+    - Cascata Led Pisca Pisca Cortina Luz RGB Amarela Decoraç | R$ 31.99 | com 18% | nota 4.8 | 10132 vendas
+    foto: OK image/jpeg 1737 KB
+cozinha: candidatos=67 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 42 | com 16% | nota 4.8 | 5289 vendas
+    - Escorredor de Louças em Aço Carbono para Cozinha Organi | R$ 91.9 | com 14% | nota 4.8 | 1746 vendas
+    - Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozi | R$ 79.4 | com 10% | nota 4.9 | 6508 vendas
     foto: OK image/jpeg 40 KB
-decoracao: candidatos=62 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0, | R$ 36.9 | com 16% | nota 4.8 | 6605 vendas
-    - Tapete Geométrico de Sala Tamanho Grande Vários Tamanho | R$ 59 | com 16% | nota 4.8 | 6433 vendas
-    - Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banhei | R$ 10.69 | com 16% | nota 4.9 | 17406 vendas
-    foto: OK image/jpeg 464 KB
-moveis: candidatos=163 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Trocador Plastificado Impermeável Anatômico Americano d | R$ 52.37 | com 14% | nota 5 | 3675 vendas
-    - kit com 2 Mesas de Cabeceira MAX com porta celular – Co | R$ 125.39 | com 11% | nota 4.9 | 2331 vendas
-    - Conjunto de Mesinha Lateral Redonda Sala Pe Madeira Ret | R$ 61.9 | com 14% | nota 4.8 | 1950 vendas
-    foto: OK image/jpeg 216 KB
-skincare: candidatos=64 aprovados=8 | busca: skincare, creme facial, produtos de beleza
-    - Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 4 | R$ 41.49 | com 27% | nota 4.9 | 13163 vendas
-    - Principia Kit Peles Sensíveis c/ Gel de Limpeza Gl-02 + | R$ 105.68 | com 20% | nota 5 | 2430 vendas
-    - Principia Kit Completo Peles Sensíveis c/ Gel de Limpez | R$ 105.68 | com 20% | nota 4.9 | 3340 vendas
-    foto: OK image/jpeg 178 KB
-cama_mesa_banho: candidatos=32 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen,  | R$ 33.9 | com 16% | nota 4.9 | 3977 vendas
-    - Jogo de Lençol Casal Queen King Solteiro 200 Fios Algod | R$ 55.61 | com 16% | nota 4.8 | 2549 vendas
-    - Jogo de Lençol Solteiro 2 Peças 200 Fios Infantil Cama  | R$ 38.69 | com 26% | nota 4.9 | 2434 vendas
-    foto: OK image/jpeg 353 KB
-maquiagem: candidatos=25 aprovados=8 | busca: maquiagem, batom, paleta de sombras
-    - BB Cream Foundation/Concealer with Mushroom-Shaped Spon | R$ 31.99 | com 15% | nota 4.9 | 10684 vendas
-    - BB CreamBase/Corretivo com Esponja com Formato de Cogum | R$ 31.66 | com 15% | nota 4.9 | 12292 vendas
-    - Extrato de Henna Pronto para Uso Desing Sobrancelha Hen | R$ 22.95 | com 16% | nota 4.9 | 4909 vendas
-    foto: OK image/jpeg 154 KB
-organizacao: candidatos=55 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
-    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1912 vendas
-    - 1/2/3 Suporte De Shampoo Preto Organizador Alta qualida | R$ 14.27 | com 16% | nota 4.8 | 5490 vendas
-    - Expositor de Perfumes Cosméticos 3 Andares Multiuso Org | R$ 29.99 | com 11% | nota 5 | 3002 vendas
+decoracao: candidatos=91 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 76.72 | com 14% | nota 4.9 | 2834 vendas
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 808 vendas
+    - Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestime | R$ 79.8 | com 13% | nota 4.9 | 3723 vendas
+    foto: OK image/jpeg 670 KB
+moveis: candidatos=129 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 76.34 | com 18% | nota 4.9 | 10541 vendas
+    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 78.49 | com 12% | nota 4.9 | 13133 vendas
+    - Varal De Chão Com Abas Dobrável Aço Secalux 12kg Varal  | R$ 59.9 | com 16% | nota 4.6 | 5258 vendas
+    foto: OK image/jpeg 86 KB
+skincare: candidatos=30 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+    - Revlon Professional Kit Uniq One All in One Leave-in (2 | R$ 136 | com 13% | nota 5 | 2250 vendas
+    - Kit Capilar Rhenuks Babosa Aloe Vera 4 Produtos Fortale | R$ 29.99 | com 21% | nota 4.9 | 1245 vendas
+    - KIT CRONOGRAMA CAPILAR PROFISSIONAL - 5 PRODUTOS DE 500 | R$ 149.9 | com 20% | nota 4.9 | 963 vendas
+    foto: OK image/jpeg 180 KB
+cama_mesa_banho: candidatos=118 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 3066 vendas
+    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 51.9 | com 22% | nota 4.9 | 3540 vendas
+    - Toalha de Banho Super Macia 520g Grossa Alta Absorção T | R$ 39.9 | com 21% | nota 4.9 | 2400 vendas
+    foto: OK image/jpeg 97 KB
+maquiagem: candidatos=37 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+    - Paleta de Maquiagem LOVÉ RAIN com Sombras Coloridas, To | R$ 47.99 | com 14% | nota 4.9 | 761 vendas
+    - Paleta Ruby Rose Honor Glass Glam Selection Blush Ilumi | R$ 20.69 | com 27% | nota 4.9 | 2114 vendas
+    - Paleta Sombras Lové Rain Glass Mirror Shade 18 Cores Al | R$ 32.66 | com 15% | nota 5 | 481 vendas
+    foto: OK image/jpeg 371 KB
+organizacao: candidatos=120 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1798 vendas
+    - Kit 16/25 Organizador Acrílico Gaveta Geladeira Porta M | R$ 57.2 | com 19% | nota 4.8 | 2208 vendas
+    - Kit 2 Sacos e Caixas Organizadoras 94L Cinza Janela Tra | R$ 33.51 | com 18% | nota 4.9 | 5063 vendas
     foto: OK image/jpeg 906 KB
-acessorios: candidatos=112 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - TOMI MITO Bolsa Transversal Feminina Vintage Couro PU C | R$ 62.36 | com 13% | nota 4.9 | 746 vendas
-    - TENIS MASCULINO E FEMININO ACADEMIA CAMINHADA TREINO AD | R$ 45.8 | com 13% | nota 4.8 | 996 vendas
-    - Mochila Feminina De Grande Capacidade À Prova D’água –  | R$ 50.99 | com 12% | nota 4.8 | 1884 vendas
-    foto: OK image/jpeg 278 KB
-iluminacao: candidatos=112 aprovados=8 | busca: luminária, lâmpada led, abajur
-    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 13754 vendas
-    - Kit 5/6/10 Luminária Solar 100 Leds Sem Fio à Prova D'  | R$ 89.9 | com 18% | nota 4.8 | 2240 vendas
-    - Ventilador de Teto com Luminária Controle Remoto LED 6  | R$ 54.9 | com 15% | nota 4.8 | 6069 vendas
+acessorios: candidatos=148 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 24.9 | com 31% | nota 4.8 | 11052 vendas
+    - Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Femini | R$ 28.9 | com 26% | nota 4.8 | 2912 vendas
+    - Kit Body Splash Dolce + Florata Red 200ml Feminino – 2  | R$ 45.85 | com 21% | nota 4.6 | 1234 vendas
+    foto: OK image/jpeg 462 KB
+iluminacao: candidatos=56 aprovados=8 | busca: luminária, lâmpada led, abajur
+    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 14160 vendas
+    - Kit 2-8 Refletor LED 400W Holofote Externo IP67 Bivolt  | R$ 67.77 | com 16% | nota 4.8 | 1288 vendas
+    - Refletor LED 600W Holofote Super Potente à Prova d'Água | R$ 61.37 | com 16% | nota 4.8 | 773 vendas
     foto: OK image/jpeg 375 KB
-jardim: ERRO busca falhou (vaso de planta p1: error [10000]: System Error)
+jardim: candidatos=88 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 808 vendas
+    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 99.9 | com 16% | nota 4.9 | 3496 vendas
+    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.9 | com 16% | nota 4.9 | 4105 vendas
+    foto: OK image/jpeg 404 KB
