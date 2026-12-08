@@ -1,21 +1,22 @@
 {
-  "total": 245,
-  "atribuidos": 19,
-  "sem_subid": 226,
+  "total": 379,
+  "atribuidos": 22,
+  "sem_subid": 357,
   "por_nicho": {
-    "natal": 6,
+    "natal": 7,
+    "cozinha": 6,
     "jardim": 5,
-    "cozinha": 4,
     "acessorios": 3,
     "iluminacao": 1
   },
   "periodo": [
-    "2026-11-23",
+    "2026-11-19",
     "2026-12-06"
   ],
-  "atualizado": "2026-12-08T09:37:12",
+  "atualizado": "2026-12-08T09:45:02",
   "arquivos": [
     "cliques_1.csv",
-    "cliques_2.csv"
+    "cliques_2.csv",
+    "cliques_3.csv"
   ]
 }
