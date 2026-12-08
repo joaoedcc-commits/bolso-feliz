@@ -1,7 +1,7 @@
 {
   "eletrodomesticos": 1.0,
   "natal": 1.42,
-  "cozinha": 1.12,
+  "cozinha": 1.11,
   "decoracao": 1.0,
   "moveis": 1.0,
   "skincare": 1.0,
@@ -10,5 +10,5 @@
   "organizacao": 1.0,
   "acessorios": 1.32,
   "iluminacao": 0.99,
-  "jardim": 1.62
+  "jardim": 1.64
 }
