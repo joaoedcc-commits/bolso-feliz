@@ -10,11 +10,15 @@ Colunas do relatorio (em portugues, com BOM):
 O Sub_id vem como "cozinha----" (subId + separadores vazios). Clique em link
 antigo, sem subId, aparece como "----" e nao da para atribuir a nicho.
 
+Desde 09/12/2026 o link curto leva dois subIds: nicho e ID do anuncio. O
+Sub_id chega como "cozinha-1234567890----", entao o mesmo arquivo tambem diz
+quais produtos tiveram mais clique (por itemId; o nome sai do nosso banco).
+
   python importar_cliques.py PASTA
   python importar_cliques.py arquivo1.csv arquivo2.csv
 
 Grava data/cliques.json, que o checar_visitas.py usa para pesar o rodizio.
-Grava so o resumo (contagem por nicho), nunca os IDs dos cliques.
+Grava so o resumo (contagem por nicho e por item), nunca os IDs dos cliques.
 """
 import csv
 import json
@@ -47,11 +51,29 @@ def _coluna(campos: list, *pedacos: str) -> str | None:
     return None
 
 
+def partes_do_sub(valor: str) -> list:
+    """Pedacos preenchidos do Sub_id, na ordem: [nicho, item, ...].
+
+    A Shopee junta os subIds com "-" e deixa os separadores vazios no fim
+    ("cozinha----"), por isso os pedacos vazios saem fora.
+    """
+    return [p.strip() for p in re.split(r"[-_]", (valor or "").strip()) if p.strip()]
+
+
 def nicho_do_sub(valor: str) -> str | None:
-    token = re.split(r"-{2,}", (valor or "").strip())[0].strip("- ").strip()
-    if not token:
+    partes = partes_do_sub(valor)
+    if not partes:
         return None
+    token = partes[0]
     return NICHO_POR_SUB.get(token) or (token if token in rodizio.ORDEM else None)
+
+
+def item_do_sub(valor: str) -> str | None:
+    """ID do anuncio, quando o link levou o item no segundo subId."""
+    partes = partes_do_sub(valor)
+    if len(partes) > 1 and partes[1].isdigit():
+        return partes[1]
+    return None
 
 
 def _arquivos(caminhos: list) -> list:
@@ -69,7 +91,7 @@ def resumir(caminhos: list) -> dict:
     arquivos = _arquivos(caminhos)
     if not arquivos:
         raise SystemExit("nenhum CSV encontrado nos caminhos informados")
-    por_nicho, sem_sub, total = Counter(), 0, 0
+    por_nicho, por_item, sem_sub, total = Counter(), Counter(), 0, 0
     vistos, dias, lidos = set(), [], []
     for caminho in arquivos:
         with caminho.open(encoding="utf-8-sig", newline="") as f:
@@ -94,6 +116,9 @@ def resumir(caminhos: list) -> dict:
                     por_nicho[nicho] += 1
                 else:
                     sem_sub += 1
+                item = item_do_sub(linha.get(col_sub, ""))
+                if item:
+                    por_item[item] += 1
                 if col_data and linha.get(col_data):
                     dias.append(str(linha[col_data])[:10])
     return {
@@ -101,6 +126,7 @@ def resumir(caminhos: list) -> dict:
         "atribuidos": sum(por_nicho.values()),
         "sem_subid": sem_sub,
         "por_nicho": dict(por_nicho.most_common()),
+        "por_item": dict(por_item.most_common()),
         "periodo": [min(dias), max(dias)] if dias else [],
         "atualizado": datetime.now().isoformat(timespec="seconds"),
         "arquivos": lidos,

@@ -78,12 +78,23 @@ def _nicho_por_nome(nomes: list) -> str | None:
     return max(pontos, key=pontos.get) if pontos else None
 
 
+def partes_do_sub(valor: str) -> list:
+    """Pedacos preenchidos do Sub_id, na ordem: [nicho, item, ...].
+
+    A Shopee junta os subIds com "-" e deixa os separadores vazios no fim
+    ("cozinha----"), por isso os pedacos vazios saem fora.
+    """
+    return [p.strip() for p in re.split(r"[-_]", (valor or "").strip()) if p.strip()]
+
+
 def nicho_da_conversao(utm: str, nomes: list) -> tuple[str, str]:
     """Devolve (nicho, origem), com origem 'subId' ou 'nome'.
 
-    O utmContent chega como "cozinha----" (subId + 4 separadores vazios).
+    O utmContent chega como "cozinha----" (subId + 4 separadores vazios) ou, nos
+    links novos, "cozinha-1234567890----" (nicho + ID do anuncio).
     """
-    token = re.split(r"-{2,}", (utm or "").strip())[0].strip("- ").strip()
+    partes = partes_do_sub(utm)
+    token = partes[0] if partes else ""
     nicho = NICHO_POR_SUB.get(token) or (token if token in rodizio.ORDEM else None)
     if nicho:
         return nicho, "subId"
@@ -111,6 +122,31 @@ def _envios_por_nicho(inicio: str) -> dict:
         finally:
             db.close()
         return {str(n): int(c) for n, c in linhas}
+    except sqlite3.Error:
+        return {}
+
+
+def _nomes_por_item() -> dict:
+    """Nome do anuncio por itemId, lido do nosso banco (posts ja enviados).
+
+    O relatorio de cliques so traz o itemId no subId; o nome sai daqui para o
+    relatorio dizer qual produto teve o clique.
+    """
+    try:
+        arquivo = ROOT / "data" / "bolsofeliz.db"
+        if not arquivo.exists():
+            return {}
+        db = sqlite3.connect(str(arquivo))
+        try:
+            linhas = db.execute(
+                "SELECT item_id, name FROM posts WHERE item_id IS NOT NULL "
+                "AND name IS NOT NULL ORDER BY created_at DESC").fetchall()
+        finally:
+            db.close()
+        nomes = {}
+        for item, nome in linhas:
+            nomes.setdefault(str(item), str(nome))
+        return nomes
     except sqlite3.Error:
         return {}
 
@@ -244,6 +280,13 @@ def main():
         linhas.append("  " + ", ".join(f"{k}={v}" for k, v in por.items()))
         if cliques.get("sem_subid"):
             linhas.append(f"  {cliques['sem_subid']} cliques de link sem subId nao entram no peso")
+        por_item = {str(k): int(v) for k, v in (cliques.get("por_item") or {}).items()}
+        if por_item:
+            nomes = _nomes_por_item()
+            linhas.append("")
+            linhas.append("produtos com mais cliques:")
+            for item, qtd in sorted(por_item.items(), key=lambda kv: -kv[1])[:10]:
+                linhas.append(f"  {qtd:>3}x  {nomes.get(item) or 'item ' + item}")
         pesos = multiplicadores_cliques(por, envios, rodizio.ORDEM)
         fonte = "clique por post"
     else:

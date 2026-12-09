@@ -9,11 +9,12 @@
     "acessorios": 3,
     "iluminacao": 1
   },
+  "por_item": {},
   "periodo": [
     "2026-11-19",
     "2026-12-06"
   ],
-  "atualizado": "2026-12-08T09:45:02",
+  "atualizado": "2026-12-09T17:36:29",
   "arquivos": [
     "cliques_1.csv",
     "cliques_2.csv",
