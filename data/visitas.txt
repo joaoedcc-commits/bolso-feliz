@@ -15,10 +15,10 @@ conversoes: 45
 
   30 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 281
+posts enviados no periodo: 320
 
 cliques do painel (2026-11-19 a 2026-12-06, resumo de 2026-12-08T09:45): 379 no total, 22 com subId
   natal=7, cozinha=6, jardim=5, acessorios=3, iluminacao=1
   357 cliques de link sem subId nao entram no peso
 
-multiplicador do rodizio (clique por post): jardim=1.6, natal=1.46, cozinha=1.3, acessorios=1.29, eletrodomesticos=1.0, decoracao=1.0, moveis=1.0, skincare=1.0, cama_mesa_banho=1.0, maquiagem=1.0, organizacao=1.0, iluminacao=0.98
+multiplicador do rodizio (clique por post): jardim=1.69, natal=1.48, acessorios=1.31, cozinha=1.29, eletrodomesticos=1.0, decoracao=1.0, moveis=1.0, skincare=1.0, cama_mesa_banho=1.0, maquiagem=1.0, organizacao=1.0, iluminacao=0.98
