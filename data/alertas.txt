@@ -2,7 +2,7 @@
 2026-12-10T09:40:40 | x4 desde 2026-12-05T15:14:02 | envio sem resposta no WhatsApp (natal): pode nao estar saindo
 2026-12-07T09:39:57 | x10 desde 2026-12-05T16:02:26 | link curto falhou (cama_mesa_banho): error [11001]: Params Error : invalid sub id
 2026-12-09T10:27:37 | x3 desde 2026-12-05T20:45:14 | busca falhou em 6 consulta(s): vaso de planta p1: error [10000]: System Error
-2026-12-09T20:10:19 | x2 desde 2026-12-06T09:56:51 | envio sem resposta no WhatsApp (cama_mesa_banho): pode nao estar saindo
+2026-12-10T19:28:41 | x3 desde 2026-12-06T09:56:51 | envio sem resposta no WhatsApp (cama_mesa_banho): pode nao estar saindo
 2026-12-10T12:44:16 | x4 desde 2026-12-06T10:12:32 | busca falhou em 6 consulta(s): produtos para mulheres p1: error [10000]: System Error
 2026-12-08T19:49:20 | x4 desde 2026-12-06T13:47:05 | envio sem resposta no WhatsApp (decoracao): pode nao estar saindo
 2026-12-08T20:27:56 | x2 desde 2026-12-06T14:36:32 | envio sem resposta no WhatsApp (iluminacao): pode nao estar saindo
