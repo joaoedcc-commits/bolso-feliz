@@ -14,3 +14,4 @@
 2026-12-09T09:13:51 | x1 desde 2026-12-09T09:13:51 | envio sem resposta no WhatsApp (jardim): pode nao estar saindo
 2026-12-10T10:51:11 | x2 desde 2026-12-09T15:10:59 | busca falhou em 5 consulta(s): maquiagem p1: error [10000]: System Error
 2026-12-09T15:22:40 | x1 desde 2026-12-09T15:22:40 | envio sem resposta no WhatsApp (acessorios): pode nao estar saindo
+2026-12-10T12:39:12 | x1 desde 2026-12-10T12:39:12 | envio sem resposta no WhatsApp (organizacao): pode nao estar saindo
