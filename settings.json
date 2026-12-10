@@ -2,7 +2,7 @@
     "modo":  "automatico",
     "janela_inicio":  "09:00",
     "janela_fim":  "22:00",
-    "mensagens_por_hora":  7,
+    "mensagens_por_hora":  9,
     "variacao_minutos":  2,
     "tolerancia_minutos":  30,
     "intervalo_minimo_minutos":  3,
