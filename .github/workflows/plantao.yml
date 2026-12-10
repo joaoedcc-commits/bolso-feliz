@@ -91,6 +91,12 @@ jobs:
               git rebase --abort 2>/dev/null || true
               echo "pull do codigo falhou nesta rodada, seguindo com o que esta aqui"
             fi
+            # o settings.json e reescrito pelo rodizio a cada ciclo; se um commit
+            # no main mexer no arquivo, o pull com autostash pode deixa-lo vazio e
+            # todo ciclo seguinte falha calado (sem post, sem commit). Restaura.
+            if ! python -c "import json;json.load(open('settings.json',encoding='utf-8-sig'))" 2>/dev/null; then
+              git checkout -- settings.json 2>/dev/null && echo "settings.json estava invalido: restaurado do main"
+            fi
             # codigo novo publicado no main passa a valer ja nesta rodada
             unzip -qo app.zip || echo "unzip falhou, seguindo com o codigo que esta aqui"
             pip install -q -r apps/api/requirements.txt || echo "pip falhou, seguindo"
