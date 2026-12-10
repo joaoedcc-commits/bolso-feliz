@@ -1,9 +1,9 @@
 periodo: ultimos 30 dias
 
-conversoes: 45
+conversoes: 46
 
   sem_marca: 30 conversoes | R$ 208.41 de comissao
-  organizacao: 4 conversoes | R$ 6.19 de comissao | 4 deduzida(s) pelo nome do produto
+  organizacao: 5 conversoes | R$ 26.41 de comissao | 4 deduzida(s) pelo nome do produto
   decoracao: 2 conversoes | R$ 7.82 de comissao | 1 deduzida(s) pelo nome do produto
   moveis: 2 conversoes | R$ 39.48 de comissao | 2 deduzida(s) pelo nome do produto
   eletrodomesticos: 2 conversoes | R$ 2.68 de comissao | 2 deduzida(s) pelo nome do produto
@@ -15,10 +15,10 @@ conversoes: 45
 
   30 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 403
+posts enviados no periodo: 426
 
-cliques do painel (2026-11-19 a 2026-12-06, resumo de 2026-12-09T17:36): 379 no total, 22 com subId
-  natal=7, cozinha=6, jardim=5, acessorios=3, iluminacao=1
-  357 cliques de link sem subId nao entram no peso
+cliques do painel (2026-11-19 a 2026-12-09, resumo de 2026-12-10T12:58): 389 no total, 29 com subId
+  cozinha=7, natal=7, jardim=5, acessorios=3, moveis=2, eletrodomesticos=2, organizacao=1, decoracao=1, iluminacao=1
+  360 cliques de link sem subId nao entram no peso
 
-multiplicador do rodizio (clique por post): jardim=1.74, natal=1.48, acessorios=1.38, cozinha=1.27, eletrodomesticos=1.0, decoracao=1.0, moveis=1.0, skincare=1.0, cama_mesa_banho=1.0, maquiagem=1.0, organizacao=1.0, iluminacao=0.98
+multiplicador do rodizio (clique por post): jardim=1.47, natal=1.28, acessorios=1.26, cozinha=1.2, moveis=1.07, skincare=1.0, cama_mesa_banho=1.0, maquiagem=1.0, organizacao=0.96, iluminacao=0.96, decoracao=0.94, eletrodomesticos=0.92
