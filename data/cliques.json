@@ -1,20 +1,24 @@
 {
-  "total": 379,
-  "atribuidos": 22,
-  "sem_subid": 357,
+  "total": 389,
+  "atribuidos": 29,
+  "sem_subid": 360,
   "por_nicho": {
+    "cozinha": 7,
     "natal": 7,
-    "cozinha": 6,
     "jardim": 5,
     "acessorios": 3,
+    "moveis": 2,
+    "eletrodomesticos": 2,
+    "organizacao": 1,
+    "decoracao": 1,
     "iluminacao": 1
   },
   "por_item": {},
   "periodo": [
     "2026-11-19",
-    "2026-12-06"
+    "2026-12-09"
   ],
-  "atualizado": "2026-12-09T17:36:29",
+  "atualizado": "2026-12-10T12:58:39",
   "arquivos": [
     "cliques_1.csv",
     "cliques_2.csv",
