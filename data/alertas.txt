@@ -12,7 +12,7 @@
 2026-12-07T17:21:41 | x1 desde 2026-12-07T17:21:41 | envio sem resposta no WhatsApp (maquiagem): pode nao estar saindo
 2026-12-08T10:12:55 | x1 desde 2026-12-08T10:12:55 | envio sem resposta no WhatsApp (moveis): pode nao estar saindo
 2026-12-10T18:16:26 | x3 desde 2026-12-09T09:13:51 | envio sem resposta no WhatsApp (jardim): pode nao estar saindo
-2026-12-10T16:16:18 | x3 desde 2026-12-09T15:10:59 | busca falhou em 5 consulta(s): maquiagem p1: error [10000]: System Error
+2026-12-12T12:18:17 | x4 desde 2026-12-09T15:10:59 | busca falhou em 5 consulta(s): maquiagem p1: error [10000]: System Error
 2026-12-11T20:57:19 | x2 desde 2026-12-09T15:22:40 | envio sem resposta no WhatsApp (acessorios): pode nao estar saindo
 2026-12-10T12:39:12 | x1 desde 2026-12-10T12:39:12 | envio sem resposta no WhatsApp (organizacao): pode nao estar saindo
 2026-12-11T09:03:26 | x1 desde 2026-12-11T09:03:26 | busca falhou em 8 consulta(s): decoração casa p1: error [10000]: System Error
