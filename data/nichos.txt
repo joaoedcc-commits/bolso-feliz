@@ -1,69 +1,69 @@
 nichos: 14 | com produto aprovado: 13
-sem produto: organizacao
+sem produto: iluminacao
 
-presentes_natal: candidatos=67 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
-    - Kit 5 Organizadores Lápis 3D Lúdico Coloridos Formatura | R$ 37.9 | com 16% | nota 5 | 2257 vendas
-    - Capa Bolsa Para Árvore De Natal Impermeável Vermelha Or | R$ 57.99 | com 21% | nota 4.9 | 469 vendas
-    - Kit 20 Bolsa Sacola Transparente Fosca C/ Alça 14x16 15 | R$ 69.99 | com 11% | nota 5 | 721 vendas
-    foto: OK image/jpeg 57 KB
-natal: candidatos=141 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
+presentes_natal: candidatos=133 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
+    - 20 a 100 Unidades - Chaveiro Personalizado Acrílico Esp | R$ 29.99 | com 26% | nota 4.8 | 2249 vendas
+    - 15 Unidade Fio De Led Fio Fada Cordão De Luzes Natal E | R$ 25.99 | com 18% | nota 4.9 | 3443 vendas
+    - Sacola Papel Kraft Alça PP, P, M, G 50und lembrancinha  | R$ 43.99 | com 13% | nota 4.9 | 4828 vendas
+    foto: OK image/jpeg 826 KB
+natal: candidatos=87 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
     - Capas de Porta Natalinas Estampa de Papai Noel e Decora | R$ 34.49 | com 21% | nota 4.9 | 3172 vendas
-    - Luzes De Corda Led Solares 10m-50m Mangueira À Prova D' | R$ 47.99 | com 16% | nota 4.9 | 3240 vendas
     - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 5051 vendas
+    - Papai Noel Decorativo em Tecido 30cm Decoração de Natal | R$ 59.9 | com 16% | nota 4.9 | 2465 vendas
     foto: OK image/jpeg 1737 KB
-casa: candidatos=129 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
-    - 1/2/3 Peças Borrifador Azeite Pulverizador Premium Culi | R$ 10.37 | com 26% | nota 4.9 | 2960 vendas
-    - Mini Máquina De Costura Multifuncional Doméstica Compos | R$ 149.99 | com 11% | nota 4.9 | 1022 vendas
-    - Escova Limpador De Ventilador Espanador De Pó Flexível  | R$ 12 | com 16% | nota 4.8 | 6924 vendas
-    foto: OK image/jpeg 207 KB
-eletrodomesticos: candidatos=106 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 59.76 | com 21% | nota 4.9 | 321 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 107.34 | com 13% | nota 4.9 | 6946 vendas
-    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 1707 vendas
-    foto: OK image/jpeg 785 KB
-cozinha: candidatos=98 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+casa: candidatos=114 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - Jogo Kit De Tapetes Para Cozinha Antiderrapante Belga P | R$ 32.89 | com 23% | nota 4.9 | 4464 vendas
+    - Kit 2 Saco Lavar Tenis Sapato Maquina Lavar Roupas Prot | R$ 35.9 | com 16% | nota 4.9 | 5312 vendas
+    - Organizador de Maquiagem Giratório – Suporte Multiuso 2 | R$ 43.9 | com 16% | nota 4.9 | 4336 vendas
+    foto: OK image/jpeg 1165 KB
+eletrodomesticos: candidatos=70 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Descalcificante P/ Máquina de Café Pronto pra uso - Phi | R$ 29.8 | com 22% | nota 4.9 | 643 vendas
+    - 2 Cápsula Café Reutilizável Dolce Gusto Recarregável Re | R$ 11.99 | com 18% | nota 4.8 | 1222 vendas
+    - 2 Cápsula Café Reutilizável Dolce Gusto Preto/Transpare | R$ 13.59 | com 26% | nota 4.8 | 571 vendas
+    foto: OK image/jpeg 1127 KB
+cozinha: candidatos=94 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
     - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 3526 vendas
-    - Escorredor de louça inox para 16 pratos com porta talhe | R$ 92.98 | com 18% | nota 4.9 | 1223 vendas
     - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 107.34 | com 13% | nota 4.9 | 6946 vendas
+    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 40 | com 16% | nota 4.8 | 4499 vendas
     foto: OK image/jpeg 93 KB
-decoracao: candidatos=63 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+decoracao: candidatos=114 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - Kit Peseira para Cama com 2 Capas de Almofada Tricô Lux | R$ 69.89 | com 27% | nota 4.9 | 2059 vendas
     - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 668 vendas
-    - Quadro Decorativo Placa Decorativa 1 Peça 90x60Cm Perso | R$ 49.99 | com 21% | nota 4.8 | 1366 vendas
-    - Porta Chave Quadro Decorativo Modelo Deus abençoe este  | R$ 18.1 | com 26% | nota 4.9 | 2862 vendas
-    foto: OK image/jpeg 404 KB
-moveis: candidatos=113 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Manta Para Sofá 400x180 Mts Luxo Super King Gigante Tip | R$ 59.99 | com 16% | nota 4.8 | 4556 vendas
-    - kit com 2 Mesas de Cabeceira MAX com porta celular – Co | R$ 129.37 | com 11% | nota 4.9 | 3502 vendas
-    - Manta Para Sofá Super Gigante 300x180cm Tipo Capa de So | R$ 49.99 | com 16% | nota 4.8 | 7424 vendas
-    foto: OK image/jpeg 326 KB
-skincare: candidatos=147 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+    - Kit 4 Capas De Almofada Suede Drapeada 40x40 Decorativa | R$ 41.9 | com 16% | nota 4.9 | 2499 vendas
+    foto: OK image/jpeg 251 KB
+moveis: candidatos=61 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 79.9 | com 18% | nota 4.9 | 8534 vendas
+    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 79.99 | com 12% | nota 4.9 | 14102 vendas
+    - Kit Jogo Americano Redondo Sousplat 38cm Mesa Posta Coz | R$ 28.98 | com 16% | nota 4.9 | 3768 vendas
+    foto: OK image/jpeg 86 KB
+skincare: candidatos=100 aprovados=8 | busca: skincare, creme facial, produtos de beleza
     - Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidr | R$ 39.9 | com 26% | nota 4.8 | 4762 vendas
     - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 13160 vendas
     - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5811 vendas
     foto: OK image/jpeg 545 KB
-cama_mesa_banho: candidatos=106 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 54.9 | com 26% | nota 5 | 2841 vendas
-    - Cobertor de Microfibra Manta Casal Antialérgico Estampa | R$ 47.9 | com 21% | nota 4.9 | 1610 vendas
-    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 51.9 | com 22% | nota 4.9 | 2270 vendas
-    foto: OK image/jpeg 97 KB
-maquiagem: candidatos=80 aprovados=8 | busca: maquiagem, batom, paleta de sombras
-    - Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidrat | R$ 15.98 | com 24% | nota 4.9 | 1259 vendas
-    - BB Cream Foundation/Concealer with Mushroom-Shaped Spon | R$ 31.99 | com 15% | nota 4.9 | 9595 vendas
-    - Óleo Labial Rico SACE LADY Batom Ocheal Water-Light Dud | R$ 58.09 | com 11% | nota 4.8 | 3404 vendas
-    foto: OK image/jpeg 91 KB
-organizacao: ERRO busca falhou (organizador de armário p1: error [10000]: System Error)
-acessorios: candidatos=80 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - Óculos de sol feminino oval retrô, padrão tartaruga, es | R$ 17.99 | com 22% | nota 4.9 | 2255 vendas
-    - Óculos de Sol masculino e feminina3 | R$ 37.99 | com 17% | nota 4.9 | 1365 vendas
-    - Óculos de Sol Unissex com Nariz Removível Plaan Tariss  | R$ 32.76 | com 17% | nota 4.9 | 1226 vendas
-    foto: OK image/jpeg 75 KB
-iluminacao: candidatos=93 aprovados=8 | busca: luminária, lâmpada led, abajur
-    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 13038 vendas
-    - Lustre Semi-Embutido Moderno e Sofisticado em Ferro par | R$ 59.99 | com 16% | nota 4.9 | 464 vendas
-    - Lustre de Cristal 3 Cores, Lustre para Sala de Jantar e | R$ 148.99 | com 14% | nota 4.8 | 1277 vendas
-    foto: OK image/jpeg 375 KB
-jardim: candidatos=138 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+cama_mesa_banho: candidatos=48 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 69.9 | com 17% | nota 4.8 | 7548 vendas
+    - Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen,  | R$ 33.9 | com 16% | nota 4.9 | 4990 vendas
+    - Jogo de Lençol Casal Queen King Solteiro 200 Fios Algod | R$ 55.61 | com 16% | nota 4.8 | 2732 vendas
+    foto: OK image/jpeg 438 KB
+maquiagem: candidatos=54 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+    - Delineador Duplo Carimbo SACE LADY Olhos Esquerdo Direi | R$ 66.99 | com 16% | nota 4.8 | 1537 vendas
+    - Henna Para Sobrancelhas Makiaj Original Kit Completo Al | R$ 11.9 | com 14% | nota 4.9 | 4003 vendas
+    - Kit Máscara de Cílios Marrom + Delineador ChocoEyes 2 P | R$ 40.99 | com 26% | nota 4.8 | 871 vendas
+    foto: OK image/jpeg 343 KB
+organizacao: candidatos=56 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+    - Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M,  | R$ 19.9 | com 16% | nota 4.9 | 3516 vendas
+    - 1/2/3 Suporte De Shampoo Preto Organizador Alta qualida | R$ 15.8 | com 16% | nota 4.8 | 5532 vendas
+    - Rack para TV até 40 Polegadas Retrô Moderno para Sala e | R$ 92.9 | com 11% | nota 4.7 | 3359 vendas
+    foto: OK image/jpeg 868 KB
+acessorios: candidatos=66 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - TOMI MITO Bolsa Transversal Feminina Vintage Couro PU C | R$ 62.68 | com 13% | nota 4.9 | 401 vendas
+    - Bolsa feminina nylon impermeável vira mochila transvers | R$ 42.83 | com 11% | nota 4.9 | 2532 vendas
+    - Bolsa feminina nylon impermeável vira mochila transvers | R$ 42.83 | com 11% | nota 4.8 | 1757 vendas
+    foto: OK image/jpeg 278 KB
+iluminacao: ERRO busca falhou (luminária p1: error [10000]: System Error)
+jardim: candidatos=113 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 668 vendas
+    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 74.9 | com 16% | nota 4.9 | 4253 vendas
     - Kit Placas 40x60 Samambaia Grama Artificial Jardim Vert | R$ 72.7 | com 16% | nota 4.9 | 1059 vendas
-    - Kit Placas 40x60 Buchinhos Grama Artificial Jardim Vert | R$ 148.39 | com 16% | nota 4.9 | 712 vendas
-    - Kit Vasos de Parede para Jardim flor e flores Vertical  | R$ 20 | com 16% | nota 4.8 | 5863 vendas
-    foto: OK image/jpeg 1337 KB
+    foto: OK image/jpeg 404 KB
