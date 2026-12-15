@@ -180,6 +180,17 @@ def main():
     cfg = json.loads(cfg_path.read_text(encoding="utf-8-sig"))
     cfg["palavras_de_busca"] = NICHOS[proximo]
     cfg["nota_minima"] = max(float(cfg.get("nota_minima", 0)), NOTA_MINIMA)
+    # Ritmo e janela pedidos pelo dono (15/12/2026): 10 por hora ate 00:00.
+    # "24:00" e a meia-noite na conta de slots do schedule.py; gravar "00:00"
+    # daria um unico slot por dia. O valor mora em data/ritmo.json para poder
+    # ser revertido sem mexer no settings.json versionado: o plantao reescreve
+    # esse arquivo a cada ciclo e um commit nele causa conflito no pull.
+    try:
+        ritmo_cfg = json.loads((ROOT / "data" / "ritmo.json").read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        ritmo_cfg = {}
+    cfg["mensagens_por_hora"] = int(ritmo_cfg.get("mensagens_por_hora", 9))
+    cfg["janela_fim"] = ritmo_cfg.get("janela_fim", "22:00")
     cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=4), encoding="utf-8")
 
     estado.parent.mkdir(parents=True, exist_ok=True)
