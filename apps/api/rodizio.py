@@ -159,7 +159,12 @@ def _pesos() -> dict:
         rodadas = {}
     for nicho, qtd in rodadas.items():
         if nicho in pesos:
-            pesos[nicho] = max(1, min(8, int(qtd)))
+            try:
+                pesos[nicho] = max(1, min(8, int(qtd)))
+            except (TypeError, ValueError):
+                # Valor invalido: mantem o peso medido em vez de derrubar o
+                # rodizio em silencio e deixar o plantao com keyword velha.
+                pass
     return pesos
 
 
