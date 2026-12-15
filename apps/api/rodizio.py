@@ -149,6 +149,17 @@ def _pesos() -> dict:
     fracao = sorted(ORDEM, key=lambda n: -(bruto[n] - int(bruto[n])))
     for nicho in fracao[:max(0, sobra)]:
         pesos[nicho] = min(8, pesos[nicho] + 1)
+    # Rodadas fixas pedidas pelo dono (15/12/2026): cabelo sai exatamente 2
+    # vezes por volta, sem depender do arredondamento da sobra. Aplicado depois
+    # da distribuicao para nao alterar nenhum outro nicho. Leitura protegida
+    # para um ritmo.json ausente ou invalido nao derrubar o rodizio em silencio.
+    try:
+        rodadas = json.loads((ROOT / "data" / "ritmo.json").read_text(encoding="utf-8")).get("rodadas_fixas", {})
+    except (FileNotFoundError, ValueError):
+        rodadas = {}
+    for nicho, qtd in rodadas.items():
+        if nicho in pesos:
+            pesos[nicho] = max(1, min(8, int(qtd)))
     return pesos
 
 
