@@ -61,31 +61,57 @@ NICHOS = {
         "guirlanda de natal", "enfeite de natal", "luzes de natal",
         "papai noel", "presépio",
     ],
+    "presentes_natal": [
+        "presente de natal", "lembrancinha de natal", "cesta de natal",
+        "kit presente", "caixa de presente", "presente criativo",
+        "pelúcia de natal", "caneca de natal",
+    ],
+    "casa": [
+        "produtos para casa", "utilidades domésticas", "artigos para casa",
+        "utensílios domésticos", "acessórios para casa", "itens para casa",
+        "kit para casa", "organizador multiuso",
+    ],
 }
 
-# Nichos com prioridade aparecem duas vezes na fila (o dobro de chance).
-PRIORIDADE = ["eletrodomesticos", "natal", "cozinha", "decoracao"]
+# Rodadas de base de cada nicho, antes do multiplicador medido; quem nao
+# esta aqui entra com 1. Enfase pedida pelo dono (15/12/2026): presentes e
+# decoracao de natal e produtos para casa em geral saem mais vezes, sem tirar
+# nenhum dos nichos que ja existiam.
+BASE = {
+    "presentes_natal": 4,
+    "natal": 4,
+    "casa": 4,
+    "eletrodomesticos": 2,
+    "cozinha": 2,
+    "decoracao": 2,
+}
 
-# Nichos sem prioridade: entram entre os de prioridade, um a um.
+# Nichos sem base propria: entram entre os demais, um a um.
 OUTROS = [
     "moveis", "skincare", "cama_mesa_banho", "maquiagem",
     "organizacao", "acessorios", "iluminacao", "jardim",
 ]
 
 # Ordem unica (para relatorios e para saber quais nichos existem).
-ORDEM = PRIORIDADE + OUTROS
+ORDEM = list(BASE) + OUTROS
 
 
 PESO_ARQUIVO = "nichos_peso.json"
 
+# Nota minima pedida pelo dono (15/12/2026) para todos os nichos. O
+# settings.json do repositorio nao e editado: com o plantao rodando, um commit
+# nesse arquivo gera conflito no pull do bot. O rodizio reaplica o valor em
+# cada ciclo, antes de gravar o arquivo que o ciclo le em seguida.
+NOTA_MINIMA = 4.7
+
 
 def _pesos() -> dict:
-    """Rodadas de cada nicho = base (2 para prioridade) x multiplicador medido.
+    """Rodadas de cada nicho = base (BASE, 1 para os demais) x multiplicador medido.
 
     O multiplicador vem de data/nichos_peso.json, escrito pelo checar_visitas.py
     a partir dos cliques (ou, sem cliques recentes, das conversoes) da Shopee.
-    O multiplicador so soma rodadas: nicho prioritario nao perde a prioridade
-    por ter saido mais vezes.
+    O multiplicador so soma rodadas: a enfase de um nicho nao some por ter
+    saido mais vezes.
 
     Como cada rodada e um numero inteiro, a sobra do arredondamento vai para
     quem tem a maior fracao: um nicho com 1,47x nao perde o ganho por causa do
@@ -97,7 +123,7 @@ def _pesos() -> dict:
         extra = {}
     bruto = {}
     for nicho in ORDEM:
-        base = 2 if nicho in PRIORIDADE else 1
+        base = int(BASE.get(nicho, 1))
         try:
             mult = float(extra.get(nicho, 1))
         except (TypeError, ValueError):
@@ -153,6 +179,7 @@ def main():
     cfg_path = ROOT / "settings.json"
     cfg = json.loads(cfg_path.read_text(encoding="utf-8-sig"))
     cfg["palavras_de_busca"] = NICHOS[proximo]
+    cfg["nota_minima"] = max(float(cfg.get("nota_minima", 0)), NOTA_MINIMA)
     cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=4), encoding="utf-8")
 
     estado.parent.mkdir(parents=True, exist_ok=True)

@@ -24,6 +24,8 @@ import rodizio  # noqa: E402
 
 def main():
     cfg = load_settings()
+    # o rodizio reaplica esta nota a cada ciclo; a checagem usa o mesmo valor
+    cfg["nota_minima"] = max(float(cfg.get("nota_minima", 0)), rodizio.NOTA_MINIMA)
     shopee = ShopeeClient()
     cap = float(cfg.get("desconto_maximo", 60))
     linhas, vazios = [], []
