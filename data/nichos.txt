@@ -1,55 +1,69 @@
-nichos: 12 | com produto aprovado: 10
-sem produto: organizacao, acessorios
+nichos: 14 | com produto aprovado: 13
+sem produto: organizacao
 
-eletrodomesticos: candidatos=36 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 67.55 | com 21% | nota 4.9 | 503 vendas
-    - Chaleira Elétrica Jarra 1.8L Café Chá Inox 220v | R$ 45.9 | com 13% | nota 4.9 | 5046 vendas
-    - Chaleira Elétrica Inox 2 Litros Jarra Térmica Desligame | R$ 46.9 | com 16% | nota 4.9 | 938 vendas
+presentes_natal: candidatos=67 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
+    - Kit 5 Organizadores Lápis 3D Lúdico Coloridos Formatura | R$ 37.9 | com 16% | nota 5 | 2257 vendas
+    - Capa Bolsa Para Árvore De Natal Impermeável Vermelha Or | R$ 57.99 | com 21% | nota 4.9 | 469 vendas
+    - Kit 20 Bolsa Sacola Transparente Fosca C/ Alça 14x16 15 | R$ 69.99 | com 11% | nota 5 | 721 vendas
+    foto: OK image/jpeg 57 KB
+natal: candidatos=141 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
+    - Capas de Porta Natalinas Estampa de Papai Noel e Decora | R$ 34.49 | com 21% | nota 4.9 | 3172 vendas
+    - Luzes De Corda Led Solares 10m-50m Mangueira À Prova D' | R$ 47.99 | com 16% | nota 4.9 | 3240 vendas
+    - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 5051 vendas
+    foto: OK image/jpeg 1737 KB
+casa: candidatos=129 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - 1/2/3 Peças Borrifador Azeite Pulverizador Premium Culi | R$ 10.37 | com 26% | nota 4.9 | 2960 vendas
+    - Mini Máquina De Costura Multifuncional Doméstica Compos | R$ 149.99 | com 11% | nota 4.9 | 1022 vendas
+    - Escova Limpador De Ventilador Espanador De Pó Flexível  | R$ 12 | com 16% | nota 4.8 | 6924 vendas
+    foto: OK image/jpeg 207 KB
+eletrodomesticos: candidatos=106 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 59.76 | com 21% | nota 4.9 | 321 vendas
+    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 107.34 | com 13% | nota 4.9 | 6946 vendas
+    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 1707 vendas
     foto: OK image/jpeg 785 KB
-natal: candidatos=97 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
-    - Festão Aramado Natal Grosso 300 200 180 Galhos 2,7m Ver | R$ 59.9 | com 16% | nota 4.9 | 4190 vendas
-    - Festão Aramado Natal Grosso 2,7m 180/200/300 Galhos Ver | R$ 59.9 | com 16% | nota 4.9 | 5055 vendas
-    - Cascata Led Natal Pisca Pisca Com Estrelas Rena Pinheir | R$ 41.99 | com 19% | nota 4.9 | 5788 vendas
-    foto: OK image/jpeg 1295 KB
-cozinha: candidatos=66 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 4004 vendas
-    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 40 | com 16% | nota 4.8 | 4932 vendas
-    - Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozi | R$ 79.4 | com 10% | nota 4.9 | 6421 vendas
+cozinha: candidatos=98 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 3526 vendas
+    - Escorredor de louça inox para 16 pratos com porta talhe | R$ 92.98 | com 18% | nota 4.9 | 1223 vendas
+    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 107.34 | com 13% | nota 4.9 | 6946 vendas
     foto: OK image/jpeg 93 KB
-decoracao: candidatos=37 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0, | R$ 36.9 | com 16% | nota 4.8 | 7067 vendas
-    - Tapete Geométrico de Sala Tamanho Grande Vários Tamanho | R$ 59 | com 16% | nota 4.8 | 6615 vendas
-    - Tapete Para Sala Quarto Sala De Estar Jacquard Decoraçã | R$ 58.41 | com 16% | nota 4.9 | 1266 vendas
-    foto: OK image/jpeg 464 KB
-moveis: candidatos=65 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 76.34 | com 18% | nota 4.9 | 9864 vendas
-    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 78.49 | com 12% | nota 4.9 | 13721 vendas
-    - Varal De Chão Com Abas Dobrável Aço Secalux 12kg Varal  | R$ 59.9 | com 16% | nota 4.6 | 4937 vendas
-    foto: OK image/jpeg 86 KB
-skincare: candidatos=62 aprovados=8 | busca: skincare, creme facial, produtos de beleza
-    - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 71.16 | com 16% | nota 4.9 | 12086 vendas
-    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 14988 vendas
-    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5359 vendas
-    foto: OK image/jpeg 515 KB
-cama_mesa_banho: candidatos=67 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Jogo De Toalhas 4 Peças - Banho e Rosto Algodão Antipil | R$ 135.79 | com 16% | nota 4.9 | 3191 vendas
-    - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 69.9 | com 17% | nota 4.8 | 6641 vendas
-    - Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorçã | R$ 19.9 | com 21% | nota 4.8 | 6944 vendas
-    foto: OK image/jpeg 335 KB
-maquiagem: candidatos=36 aprovados=8 | busca: maquiagem, batom, paleta de sombras
-    - Paleta de Sombras Dear Diary linha Blow - Ruby Rose | R$ 54.99 | com 22% | nota 4.9 | 416 vendas
-    - Paleta de Maquiagem LOVÉ RAIN com Sombras Coloridas, To | R$ 47.99 | com 14% | nota 4.9 | 803 vendas
-    - Paleta Ruby Rose Honor Glass Glam Selection Blush Ilumi | R$ 20.69 | com 28% | nota 4.9 | 2316 vendas
-    foto: OK image/jpeg 126 KB
+decoracao: candidatos=63 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 668 vendas
+    - Quadro Decorativo Placa Decorativa 1 Peça 90x60Cm Perso | R$ 49.99 | com 21% | nota 4.8 | 1366 vendas
+    - Porta Chave Quadro Decorativo Modelo Deus abençoe este  | R$ 18.1 | com 26% | nota 4.9 | 2862 vendas
+    foto: OK image/jpeg 404 KB
+moveis: candidatos=113 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Manta Para Sofá 400x180 Mts Luxo Super King Gigante Tip | R$ 59.99 | com 16% | nota 4.8 | 4556 vendas
+    - kit com 2 Mesas de Cabeceira MAX com porta celular – Co | R$ 129.37 | com 11% | nota 4.9 | 3502 vendas
+    - Manta Para Sofá Super Gigante 300x180cm Tipo Capa de So | R$ 49.99 | com 16% | nota 4.8 | 7424 vendas
+    foto: OK image/jpeg 326 KB
+skincare: candidatos=147 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+    - Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidr | R$ 39.9 | com 26% | nota 4.8 | 4762 vendas
+    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 13160 vendas
+    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5811 vendas
+    foto: OK image/jpeg 545 KB
+cama_mesa_banho: candidatos=106 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 54.9 | com 26% | nota 5 | 2841 vendas
+    - Cobertor de Microfibra Manta Casal Antialérgico Estampa | R$ 47.9 | com 21% | nota 4.9 | 1610 vendas
+    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 51.9 | com 22% | nota 4.9 | 2270 vendas
+    foto: OK image/jpeg 97 KB
+maquiagem: candidatos=80 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+    - Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidrat | R$ 15.98 | com 24% | nota 4.9 | 1259 vendas
+    - BB Cream Foundation/Concealer with Mushroom-Shaped Spon | R$ 31.99 | com 15% | nota 4.9 | 9595 vendas
+    - Óleo Labial Rico SACE LADY Batom Ocheal Water-Light Dud | R$ 58.09 | com 11% | nota 4.8 | 3404 vendas
+    foto: OK image/jpeg 91 KB
 organizacao: ERRO busca falhou (organizador de armário p1: error [10000]: System Error)
-acessorios: ERRO busca falhou (produtos para mulheres p1: error [10000]: System Error)
-iluminacao: candidatos=33 aprovados=8 | busca: luminária, lâmpada led, abajur
-    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 14254 vendas
-    - Kit 5/6/10 Luminária Solar 100 Leds Sem Fio à Prova D'  | R$ 89.9 | com 18% | nota 4.8 | 2172 vendas
-    - 1/2/3 Unidades Luminárias Solares Impermeáveis Prova De | R$ 22.99 | com 26% | nota 4.8 | 5099 vendas
+acessorios: candidatos=80 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - Óculos de sol feminino oval retrô, padrão tartaruga, es | R$ 17.99 | com 22% | nota 4.9 | 2255 vendas
+    - Óculos de Sol masculino e feminina3 | R$ 37.99 | com 17% | nota 4.9 | 1365 vendas
+    - Óculos de Sol Unissex com Nariz Removível Plaan Tariss  | R$ 32.76 | com 17% | nota 4.9 | 1226 vendas
+    foto: OK image/jpeg 75 KB
+iluminacao: candidatos=93 aprovados=8 | busca: luminária, lâmpada led, abajur
+    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 13038 vendas
+    - Lustre Semi-Embutido Moderno e Sofisticado em Ferro par | R$ 59.99 | com 16% | nota 4.9 | 464 vendas
+    - Lustre de Cristal 3 Cores, Lustre para Sala de Jantar e | R$ 148.99 | com 14% | nota 4.8 | 1277 vendas
     foto: OK image/jpeg 375 KB
-jardim: candidatos=75 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Kit Praia Infantil 12 Peças Baldinho Caminhão Regador P | R$ 26.65 | com 18% | nota 4.7 | 641 vendas
-    - Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculen | R$ 28.9 | com 16% | nota 4.8 | 1975 vendas
-    - Suporte Com Rodinhas Para Vaso De Plantas, Botijão de G | R$ 24.9 | com 11% | nota 4.8 | 3266 vendas
-    foto: OK image/jpeg 338 KB
+jardim: candidatos=138 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit Placas 40x60 Samambaia Grama Artificial Jardim Vert | R$ 72.7 | com 16% | nota 4.9 | 1059 vendas
+    - Kit Placas 40x60 Buchinhos Grama Artificial Jardim Vert | R$ 148.39 | com 16% | nota 4.9 | 712 vendas
+    - Kit Vasos de Parede para Jardim flor e flores Vertical  | R$ 20 | com 16% | nota 4.8 | 5863 vendas
+    foto: OK image/jpeg 1337 KB
