@@ -126,6 +126,15 @@ def _pesos() -> dict:
         extra = json.loads((ROOT / "data" / PESO_ARQUIVO).read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
         extra = {}
+    # Pesos fixos pedidos pelo dono (15/12/2026): jardim 1,0 e cabelo 1,3.
+    # Vencem a medicion de data/nichos_peso.json, que o checar_visitas reescreve
+    # a cada 6h. Leitura protegida: um ritmo.json ausente ou invalido nao pode
+    # derrubar o rodizio em silencio.
+    try:
+        fixos = json.loads((ROOT / "data" / "ritmo.json").read_text(encoding="utf-8")).get("pesos_fixos", {})
+    except (FileNotFoundError, ValueError):
+        fixos = {}
+    extra.update(fixos)
     bruto = {}
     for nicho in ORDEM:
         base = int(BASE.get(nicho, 1))

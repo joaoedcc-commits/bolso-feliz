@@ -1,1 +1,1 @@
-{"mensagens_por_hora": 10, "janela_fim": "24:00"}
+{"mensagens_por_hora": 10, "janela_fim": "24:00", "pesos_fixos": {"jardim": 1.0, "cabelo": 1.3}}

@@ -293,6 +293,14 @@ def main():
         pesos = multiplicadores(com_nicho, envios, rodizio.ORDEM)
         fonte = "conversao por post"
 
+    # Mesmos pesos fixos aplicados pelo rodizio: o relatorio e o JSON gravado
+    # passam a mostrar o peso efetivo, nao so o medido bruto.
+    try:
+        fixos = json.loads((ROOT / "data" / "ritmo.json").read_text(encoding="utf-8")).get("pesos_fixos", {})
+    except (FileNotFoundError, ValueError):
+        fixos = {}
+    pesos.update(fixos)
+
     if pesos:
         linhas.append("")
         linhas.append(f"multiplicador do rodizio ({fonte}): " + ", ".join(
