@@ -66,6 +66,11 @@ NICHOS = {
         "kit presente", "caixa de presente", "presente criativo",
         "pelúcia de natal", "caneca de natal",
     ],
+    "cabelo": [
+        "produtos para cabelo", "shampoo para cabelo", "condicionador",
+        "máscara de cabelo", "óleo de cabelo", "tratamento capilar",
+        "shampoo anticaspa", "creme de cabelo",
+    ],
     "casa": [
         "produtos para casa", "utilidades domésticas", "artigos para casa",
         "utensílios domésticos", "acessórios para casa", "itens para casa",
@@ -89,7 +94,7 @@ BASE = {
 # Nichos sem base propria: entram entre os demais, um a um.
 OUTROS = [
     "moveis", "skincare", "cama_mesa_banho", "maquiagem",
-    "organizacao", "acessorios", "iluminacao", "jardim",
+    "organizacao", "acessorios", "iluminacao", "jardim", "cabelo",
 ]
 
 # Ordem unica (para relatorios e para saber quais nichos existem).
