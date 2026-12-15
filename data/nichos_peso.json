@@ -1,14 +1,16 @@
 {
+  "presentes_natal": 1.0,
+  "natal": 1.27,
+  "casa": 1.0,
   "eletrodomesticos": 0.9,
-  "natal": 1.25,
-  "cozinha": 1.27,
+  "cozinha": 1.29,
   "decoracao": 0.93,
   "moveis": 1.08,
   "skincare": 1.0,
   "cama_mesa_banho": 1.0,
   "maquiagem": 1.0,
   "organizacao": 0.96,
-  "acessorios": 1.29,
+  "acessorios": 1.27,
   "iluminacao": 0.96,
-  "jardim": 1.52
+  "jardim": 1.49
 }
