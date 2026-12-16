@@ -76,6 +76,14 @@ NICHOS = {
         "utensílios domésticos", "acessórios para casa", "itens para casa",
         "kit para casa", "organizador multiuso",
     ],
+    # Presentes uteis (16/12/2026): itens de uso diario que servem de presente
+    # sem precisar ter "presente" no nome. Termos escolhidos a partir de
+    # pesquisa de mercado e com pouca sobreposicao com os nichos acima.
+    "presentes_uteis": [
+        "air fryer", "liquidificador", "ferro de passar", "copo térmico",
+        "pipoqueira elétrica", "purificador de água", "aspirador robô",
+        "lixeira com sensor",
+    ],
 }
 
 # Rodadas de base de cada nicho, antes do multiplicador medido; quem nao
@@ -95,6 +103,7 @@ BASE = {
 OUTROS = [
     "moveis", "skincare", "cama_mesa_banho", "maquiagem",
     "organizacao", "acessorios", "iluminacao", "jardim", "cabelo",
+    "presentes_uteis",
 ]
 
 # Ordem unica (para relatorios e para saber quais nichos existem).
