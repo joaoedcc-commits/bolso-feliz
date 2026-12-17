@@ -25,3 +25,4 @@
 2026-12-17T09:49:08 | x2 desde 2026-12-16T15:28:02 | envio sem resposta no WhatsApp (cabelo): pode nao estar saindo
 2026-12-17T10:53:16 | x2 desde 2026-12-17T09:55:43 | envio sem resposta no WhatsApp (presentes_uteis): pode nao estar saindo
 2026-12-17T11:11:07 | x1 desde 2026-12-17T11:11:07 | envio sem resposta no WhatsApp (casa): pode nao estar saindo
+2026-12-17T15:05:42 | x1 desde 2026-12-17T15:05:42 | busca falhou em 8 consulta(s): utilidades cozinha p1: error [10000]: System Error
