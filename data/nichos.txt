@@ -1,78 +1,83 @@
-nichos: 16 | com produto aprovado: 15
-sem produto: cozinha
+nichos: 16 | com produto aprovado: 16
+todos os nichos com produto
 
-presentes_natal: candidatos=94 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
-    - 20 a 100 Unidades - Chaveiro Personalizado Acrílico Esp | R$ 29.99 | com 26% | nota 4.8 | 2291 vendas
-    - Sacola Papel Kraft Alça PP, P, M, G 50und lembrancinha  | R$ 43.99 | com 13% | nota 4.9 | 4830 vendas
-    - 15 Unidade Fio De Led Fio Fada Cordão De Luzes Natal E | R$ 25.99 | com 18% | nota 4.9 | 3127 vendas
-    foto: OK image/jpeg 826 KB
-natal: candidatos=94 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
-    - Cascata Led Natal Pisca Pisca Com Estrelas Rena Pinheir | R$ 41.99 | com 19% | nota 4.9 | 3989 vendas
-    - Cascata Led Pisca Pisca Cortina Luz RGB Amarela Decoraç | R$ 31.99 | com 18% | nota 4.8 | 11510 vendas
-    - Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho at | R$ 119.99 | com 10% | nota 5 | 6699 vendas
-    foto: OK image/jpeg 65 KB
-casa: candidatos=127 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
-    - Organizador de Maquiagem Giratório – Suporte Multiuso 2 | R$ 43.9 | com 16% | nota 4.9 | 4358 vendas
-    - Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | R$ 38.8 | com 16% | nota 4.9 | 2173 vendas
-    - Suporte Organizador Multiuso para Micro-ondas e Impress | R$ 27.9 | com 16% | nota 4.8 | 3170 vendas
-    foto: OK image/jpeg 153 KB
-eletrodomesticos: candidatos=70 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6932 vendas
-    - Liquidificador 3 velocidades 550W Power Turbo Power - L | R$ 121.42 | com 10% | nota 4.9 | 1971 vendas
-    - Escova de Limpeza Multifuncional Flexível Para Garrafas | R$ 11.9 | com 16% | nota 4.7 | 3766 vendas
-    foto: OK image/jpeg 307 KB
-cozinha: ERRO busca falhou (utilidades cozinha p1: error [10000]: System Error)
-decoracao: candidatos=124 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - Kit Peseira para Cama com 2 Capas de Almofada Tricô Lux | R$ 69.89 | com 27% | nota 4.9 | 2104 vendas
-    - Cortina Blackout premium de 6,00x2,80  Diversas Cores e | R$ 93.79 | com 12% | nota 4.9 | 4802 vendas
-    - Cascata Led Pisca Pisca Cortina Luz RGB Amarela Decoraç | R$ 31.99 | com 18% | nota 4.8 | 11510 vendas
-    foto: OK image/jpeg 251 KB
-moveis: candidatos=158 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 79.9 | com 18% | nota 4.9 | 8369 vendas
-    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 74.98 | com 12% | nota 4.9 | 13998 vendas
-    - Trocador Plastificado Impermeável Anatômico Americano d | R$ 52.37 | com 14% | nota 5 | 3712 vendas
-    foto: OK image/jpeg 86 KB
-skincare: candidatos=131 aprovados=8 | busca: skincare, creme facial, produtos de beleza
-    - Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidr | R$ 39.9 | com 26% | nota 4.8 | 4845 vendas
-    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 13733 vendas
-    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5866 vendas
-    foto: OK image/jpeg 545 KB
-cama_mesa_banho: candidatos=67 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Cobertor de Microfibra Manta Casal Antialérgico Estampa | R$ 47.9 | com 21% | nota 4.9 | 1536 vendas
-    - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 69.9 | com 17% | nota 4.8 | 7770 vendas
-    - Kit colcha cobre leito piquet queen Grande| 3 peças com | R$ 79.99 | com 16% | nota 4.8 | 1432 vendas
-    foto: OK image/jpeg 204 KB
-maquiagem: candidatos=81 aprovados=8 | busca: maquiagem, batom, paleta de sombras
-    - BB Cream Foundation/Concealer with Mushroom-Shaped Spon | R$ 31.99 | com 15% | nota 4.9 | 9517 vendas
-    - Bastão de sombra de olhos vibrante e de longa duração,  | R$ 15.53 | com 17% | nota 4.9 | 6732 vendas
-    -  Conjunto de 3 Batons de Longa Duração: Não Transfere,  | R$ 23.33 | com 26% | nota 4.8 | 1401 vendas
-    foto: OK image/jpeg 154 KB
-organizacao: candidatos=80 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
-    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1435 vendas
-    - Kit 2 Sacos e Caixas Organizadoras 94L Cinza Janela Tra | R$ 33.51 | com 18% | nota 4.9 | 4927 vendas
-    - Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | R$ 38.8 | com 16% | nota 4.9 | 2173 vendas
-    foto: OK image/jpeg 906 KB
-acessorios: candidatos=38 aprovados=2 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    -  Óculos quadrados de armação moderna anti luz azul, ade | R$ 19.62 | com 12% | nota 4.9 | 119 vendas
-    - Mimo p/ Mulher com creme hidratante para as mãos com Ur | R$ 27.87 | com 6% | nota 4.9 | 234 vendas
-    foto: OK image/jpeg 963 KB
-iluminacao: candidatos=119 aprovados=8 | busca: luminária, lâmpada led, abajur
-    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 12795 vendas
-    - Kit 2 Abajur Clássico de Cabeceira MDF Madeira Luminári | R$ 49.8 | com 25% | nota 4.8 | 1717 vendas
-    - Kit 2 unidades Abajur La Finesse Cupula - Luminária Par | R$ 56.8 | com 25% | nota 4.9 | 781 vendas
+presentes_natal: candidatos=137 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
+    - Sacola Papel Kraft Alça PP, P, M, G 50und lembrancinha  | R$ 43.99 | com 13% | nota 4.9 | 4900 vendas
+    - Caderno Scrapbook 15x21cm Preto Capa Dura Com Opção de  | R$ 29.9 | com 17% | nota 4.9 | 1949 vendas
+    - Caixa Rígida Cartonada Dobrável com Fecho Magnético e F | R$ 27.9 | com 16% | nota 4.9 | 1583 vendas
+    foto: OK image/jpeg 125 KB
+natal: candidatos=37 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
+    - Guirlanda de Natal MDF 25cm Placa Enfeite de Porta Deco | R$ 19.9 | com 26% | nota 4.9 | 1088 vendas
+    - Toalha de Mesa Natalina Oxford Estampada 4 6 8 Lugares  | R$ 44.99 | com 16% | nota 4.9 | 4490 vendas
+    - Casa Presépio de Natal para Decoração da Casa - Base 50 | R$ 46 | com 26% | nota 4.9 | 2066 vendas
+    foto: OK image/jpeg 1014 KB
+casa: candidatos=81 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - Jogo Kit De Tapetes Para Cozinha Antiderrapante Belga P | R$ 32.89 | com 23% | nota 4.9 | 4159 vendas
+    - Kit 2 Saco Lavar Tenis Sapato Maquina Lavar Roupas Prot | R$ 35.9 | com 16% | nota 4.9 | 5169 vendas
+    - Organizador de Maquiagem Giratório – Suporte Multiuso 2 | R$ 43.9 | com 16% | nota 4.9 | 4399 vendas
+    foto: OK image/jpeg 1165 KB
+eletrodomesticos: candidatos=39 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - 3L Picador De Alimentos Moedor De Carne Mixer Elétrica  | R$ 69 | com 11% | nota 4.8 | 4519 vendas
+    - 3L Picador De Alimentos COM ALÇA 110V/220V Moedor De Ca | R$ 69.98 | com 12% | nota 4.9 | 3343 vendas
+    - YESOP Torneira Cozinha Bancada Gourmet Extensível Monoc | R$ 149 | com 9% | nota 4.9 | 831 vendas
+    foto: OK image/jpeg 824 KB
+cozinha: candidatos=132 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 3294 vendas
+    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 69.53 | com 21% | nota 4.9 | 1450 vendas
+    - Escorredor de Louças em Aço Carbono para Cozinha Organi | R$ 91.9 | com 14% | nota 4.8 | 1697 vendas
+    foto: OK image/jpeg 93 KB
+decoracao: candidatos=70 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - Quadro Decorativo Placa Decorativa 1 Peça 90x60Cm Perso | R$ 49.99 | com 21% | nota 4.8 | 1315 vendas
+    - Porta Chave Quadro Decorativo Modelo Deus abençoe este  | R$ 19.49 | com 26% | nota 4.9 | 2910 vendas
+    - Quadro Decorativo Trio Flores Minamislista Clean Dourad | R$ 34.9 | com 16% | nota 4.7 | 2329 vendas
+    foto: OK image/jpeg 275 KB
+moveis: candidatos=70 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Kit Jogo Americano Redondo Sousplat 38cm Mesa Posta Coz | R$ 28.98 | com 16% | nota 4.9 | 4105 vendas
+    - Kit 3 Nichos Prateleira Borboleta Para Bebê Infantil Qu | R$ 37.94 | com 15% | nota 4.9 | 746 vendas
+    - Kit 4/8/12 Guardanapos De Natal Tecido Oxford  35x35cm  | R$ 24.87 | com 18% | nota 4.8 | 594 vendas
+    foto: OK image/jpeg 149 KB
+skincare: candidatos=69 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5943 vendas
+    - Principia Kit Protetor Solar PS-01 FPS 60 + PS-05 FPS 7 | R$ 75.59 | com 20% | nota 4.9 | 4988 vendas
+    - Protetor Solar Facial L'Oréal Paris Solar Expertise Efe | R$ 48.9 | com 24% | nota 4.9 | 12516 vendas
+    foto: OK image/jpeg 465 KB
+cama_mesa_banho: candidatos=99 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 2755 vendas
+    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 50.9 | com 22% | nota 4.9 | 1952 vendas
+    - Jogo de Lençol 400 Fios Casal Queen King Solteiro Borda | R$ 79.89 | com 16% | nota 4.9 | 1513 vendas
+    foto: OK image/jpeg 97 KB
+maquiagem: candidatos=54 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+    - Delineador Duplo Carimbo SACE LADY Olhos Esquerdo Direi | R$ 66.99 | com 16% | nota 4.8 | 1549 vendas
+    - Henna Para Sobrancelhas Makiaj Original Kit Completo Al | R$ 11.99 | com 14% | nota 4.9 | 4172 vendas
+    - Kit Máscara de Cílios Marrom + Delineador ChocoEyes 2 P | R$ 40.99 | com 26% | nota 4.8 | 850 vendas
+    foto: OK image/jpeg 343 KB
+organizacao: candidatos=110 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+    - Kit 16/25 Organizador Acrílico Gaveta Geladeira Porta M | R$ 67.65 | com 19% | nota 4.9 | 2565 vendas
+    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1424 vendas
+    - Kit 2 Sacos e Caixas Organizadoras 94L Cinza Janela Tra | R$ 33.51 | com 18% | nota 4.9 | 4867 vendas
+    foto: OK image/jpeg 663 KB
+acessorios: candidatos=172 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 12717 vendas
+    - Inova Bateria Portátil Power Bank 20.000mah/10.000mah U | R$ 119.99 | com 16% | nota 4.9 | 2649 vendas
+    - Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Femini | R$ 38.69 | com 26% | nota 4.8 | 2943 vendas
+    foto: OK image/jpeg 462 KB
+iluminacao: candidatos=29 aprovados=8 | busca: luminária, lâmpada led, abajur
+    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 18% | nota 4.8 | 12676 vendas
+    - Kit com 2/5/10/20 Fio de Fada 2 Metros Led Para Decoraç | R$ 15.99 | com 16% | nota 4.9 | 12490 vendas
+    - Kit C  5/10/20 Unidades Fio Fada Cordão Luz Leds 2 Metr | R$ 17.49 | com 18% | nota 4.9 | 1580 vendas
     foto: OK image/jpeg 375 KB
-jardim: candidatos=90 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.9 | com 21% | nota 4.9 | 650 vendas
-    - Kit Placas 40x60 Samambaia Grama Artificial Jardim Vert | R$ 72.7 | com 16% | nota 4.9 | 1065 vendas
-    - Kit Placas 40x60 Buchinhos Grama Artificial Jardim Vert | R$ 148.39 | com 16% | nota 4.9 | 710 vendas
+jardim: candidatos=153 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 655 vendas
+    - Kit Placas 40x60 Samambaia Grama Artificial Jardim Vert | R$ 72.7 | com 16% | nota 4.9 | 1049 vendas
+    - Kit Placas 40x60 Buchinhos Grama Artificial Jardim Vert | R$ 148.39 | com 16% | nota 4.9 | 696 vendas
     foto: OK image/jpeg 404 KB
-cabelo: candidatos=38 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
-    - MEGA HIDRATAÇÃO OURO MARROQUINO EFEITO TEIA | ANTIFRIZZ | R$ 39.9 | com 25% | nota 4.9 | 29354 vendas
-    - Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profun | R$ 69.9 | com 26% | nota 5 | 37563 vendas
-    - ULTRA HIDRATAÇÃO EFEITO TEIA COM ÓLEOS MARROQUINOS - OU | R$ 39.97 | com 20% | nota 4.9 | 24672 vendas
-    foto: OK image/jpeg 287 KB
-presentes_uteis: candidatos=139 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
-    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 69.53 | com 21% | nota 4.9 | 1490 vendas
-    - Lixeira com Sensor Automático Inteligente Abre Fácil em | R$ 74.99 | com 19% | nota 4.9 | 285 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6932 vendas
-    foto: OK image/jpeg 760 KB
+cabelo: candidatos=37 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
+    - Mascara Teia Hidratação Ouro Marroquino 500g | Efeito T | R$ 38.97 | com 20% | nota 4.9 | 11325 vendas
+    - Hidratação Intensa Mascara Teia Ouro Marroquino 500g |  | R$ 38.97 | com 20% | nota 4.9 | 7221 vendas
+    - Mascara Hidratação Ouro Marroquino Fina Maria 500g | Hi | R$ 39.97 | com 16% | nota 4.9 | 11438 vendas
+    foto: OK image/jpeg 857 KB
+presentes_uteis: candidatos=132 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
+    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 107.34 | com 13% | nota 4.9 | 6942 vendas
+    - Lixeira com Sensor Automático Inteligente Abre Fácil em | R$ 74.99 | com 19% | nota 4.9 | 281 vendas
+    - Torneira de cozinha purificadora, água fria, bica móvel | R$ 59.99 | com 14% | nota 4.9 | 1608 vendas
+    foto: OK image/jpeg 307 KB
