@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from modules.config import load_env  # noqa: E402
 
 load_env()
-from modules.pipeline.pipeline import _filters, collect_candidates  # noqa: E402
+from modules.pipeline.pipeline import _filters, collect_candidates, _fora_do_perfil  # noqa: E402
 from modules.scoring.scorer import rank  # noqa: E402
 from modules.settings import load_settings  # noqa: E402
 from modules.shopee.client import ShopeeClient  # noqa: E402
@@ -45,6 +45,7 @@ def main():
             vazios.append(nome)
             continue
         cands = [p for p in cands if float(p.get("priceDiscountRate") or 0) <= cap]
+        cands = [p for p in cands if not _fora_do_perfil(p)]
         aprovados = rank(cands, _filters(cfg), cfg.get("pesos"), top=8)
         if not aprovados:
             vazios.append(nome)

@@ -16,7 +16,7 @@ NICHOS = {
     ],
     "eletrodomesticos": [
         "air fryer", "fritadeira elétrica", "liquidificador",
-        "cafeteira", "sanduicheira", "mixer",
+        "cafeteira", "sanduicheira", "mixer de cozinha",
         "batedeira", "chaleira elétrica",
     ],
     "decoracao": [
@@ -35,6 +35,7 @@ NICHOS = {
     "cama_mesa_banho": [
         "jogo de lençol", "edredom", "toalha de banho",
         "jogo de cama", "travesseiro", "manta",
+        "jogo de lençol casal 400 fios", "lençol 400 fios", "jogo de lençol 400 fios",
     ],
     "maquiagem": [
         "maquiagem", "batom", "paleta de sombras",
@@ -47,6 +48,7 @@ NICHOS = {
     "acessorios": [
         "produtos para mulheres", "bolsa feminina", "perfume feminino",
         "relógio feminino", "óculos de sol", "brinco",
+        "capa de celular", "película de celular", "carregador de celular",
     ],
     "iluminacao": [
         "luminária", "lâmpada led", "abajur",
