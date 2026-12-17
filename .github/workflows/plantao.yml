@@ -102,6 +102,7 @@ jobs:
             pip install -q -r apps/api/requirements.txt || echo "pip falhou, seguindo"
             python apps/api/rodizio.py || echo "rodizio falhou, seguindo"
             python apps/api/bolsofeliz.py ciclo || echo "ciclo falhou, seguindo"
+            python apps/api/bolsofeliz.py lista || echo "lista falhou, seguindo"
             git add -f data/bolsofeliz.db 2>/dev/null || true
             git add -f data/last_keyword.txt 2>/dev/null || true
             git add -f data/posicao_rodizio.txt 2>/dev/null || true
