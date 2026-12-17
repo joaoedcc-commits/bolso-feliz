@@ -22,4 +22,4 @@
 2026-12-15T13:02:34 | x1 desde 2026-12-15T13:02:34 | busca falhou em 8 consulta(s): decoração de natal p1: error [10000]: System Error
 2026-12-15T15:32:27 | x1 desde 2026-12-15T15:32:27 | envio sem resposta no WhatsApp (presentes_natal): pode nao estar saindo
 2026-12-15T18:12:17 | x1 desde 2026-12-15T18:12:17 | busca falhou em 8 consulta(s): produtos para cabelo p1: error [10000]: System Error
-2026-12-16T15:28:02 | x1 desde 2026-12-16T15:28:02 | envio sem resposta no WhatsApp (cabelo): pode nao estar saindo
+2026-12-17T09:49:08 | x2 desde 2026-12-16T15:28:02 | envio sem resposta no WhatsApp (cabelo): pode nao estar saindo
