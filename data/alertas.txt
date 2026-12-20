@@ -24,7 +24,7 @@
 2026-12-18T20:05:24 | x2 desde 2026-12-15T18:12:17 | busca falhou em 8 consulta(s): produtos para cabelo p1: error [10000]: System Error
 2026-12-19T23:11:34 | x5 desde 2026-12-16T15:28:02 | envio sem resposta no WhatsApp (cabelo): pode nao estar saindo
 2026-12-20T15:22:43 | x6 desde 2026-12-17T09:55:43 | envio sem resposta no WhatsApp (presentes_uteis): pode nao estar saindo
-2026-12-19T16:49:38 | x5 desde 2026-12-17T11:11:07 | envio sem resposta no WhatsApp (casa): pode nao estar saindo
+2026-12-20T15:40:33 | x6 desde 2026-12-17T11:11:07 | envio sem resposta no WhatsApp (casa): pode nao estar saindo
 2026-12-17T20:13:15 | x2 desde 2026-12-17T15:05:42 | busca falhou em 8 consulta(s): utilidades cozinha p1: error [10000]: System Error
 2026-12-20T13:57:06 | x2 desde 2026-12-17T17:44:16 | busca falhou em 8 consulta(s): produtos para casa p1: error [10000]: System Error
 2026-12-19T13:06:17 | x2 desde 2026-12-18T12:26:38 | busca falhou em 8 consulta(s): presente de natal p1: error [10000]: System Error
