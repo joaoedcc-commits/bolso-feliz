@@ -114,6 +114,13 @@ ORDEM = list(BASE) + OUTROS
 
 PESO_ARQUIVO = "nichos_peso.json"
 
+# Enfase em produtos para casa (pedido do dono em 21/12/2026): rodadas por
+# volta que vencem o peso medido e o ritmo.json. O maximo por nicho e 8.
+CASA_RODADAS = {
+    "casa": 8, "cozinha": 6, "decoracao": 5, "organizacao": 4,
+    "cama_mesa_banho": 4, "moveis": 2,
+}
+
 # Nota minima pedida pelo dono (15/12/2026) para todos os nichos. O
 # settings.json do repositorio nao e editado: com o plantao rodando, um commit
 # nesse arquivo gera conflito no pull do bot. O rodizio reaplica o valor em
@@ -176,27 +183,36 @@ def _pesos() -> dict:
                 # Valor invalido: mantem o peso medido em vez de derrubar o
                 # rodizio em silencio e deixar o plantao com keyword velha.
                 pass
+    for nicho, qtd in CASA_RODADAS.items():
+        pesos[nicho] = max(1, min(8, int(qtd)))
     return pesos
 
 
 def _sequencia(pesos: dict) -> list:
-    """Distribui as rodadas sem dois nichos iguais seguidos.
+    """Distribui as rodadas espalhadas, sem dois nichos iguais seguidos.
 
-    Entre nichos com a mesma contagem, entra primeiro o que ficou mais tempo
-    sem sair: assim as duas rodadas de um nicho nao caem lado a lado no fim.
+    Round-robin ponderado suave: cada nicho acumula seu peso a cada passo e o
+    maior saldo sai, pagando o total. Nichos pesados ficam bem espalhados, sem
+    sobrar um bloco repetido no fim da volta.
     """
-    fila = []
-    for nicho, peso in pesos.items():
-        fila += [nicho] * int(peso)
-    saida, anterior, ultimo = [], None, {}
-    while fila:
-        # mais pesado primeiro; no empate, quem saiu ha mais tempo
-        fila.sort(key=lambda n: (-fila.count(n), ultimo.get(n, -1)))
-        escolha = next((n for n in fila if n != anterior), fila[0])
+    total = sum(int(v) for v in pesos.values())
+    saldo = {n: 0 for n in pesos}
+    saida = []
+    for _ in range(total):
+        for n, v in pesos.items():
+            saldo[n] += int(v)
+        escolha = max((n for n in pesos if int(pesos[n]) > 0 and n != (saida[-1] if saida else None)),
+                      key=lambda n: saldo[n])
+        saldo[escolha] -= total
         saida.append(escolha)
-        fila.remove(escolha)
-        anterior = escolha
-        ultimo[escolha] = len(saida)
+    # Fim da volta emenda com o inicio da proxima: troca o ultimo por um
+    # item do meio que nao repita vizinho, se os dois pontas forem iguais.
+    if len(saida) > 3 and saida[0] == saida[-1]:
+        for k in range(len(saida) // 2, len(saida) - 2):
+            a, b = saida[k - 1], saida[k + 1]
+            if saida[-1] not in (a, b) and saida[k] not in (saida[-2], saida[0]):
+                saida[k], saida[-1] = saida[-1], saida[k]
+                break
     return saida
 
 
