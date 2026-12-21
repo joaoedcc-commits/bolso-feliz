@@ -1,79 +1,83 @@
-nichos: 16 | com produto aprovado: 15
-sem produto: organizacao
+nichos: 16 | com produto aprovado: 16
+todos os nichos com produto
 
-presentes_natal: candidatos=55 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
+presentes_natal: candidatos=115 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
     - Kit 5 Organizadores Lápis 3D Lúdico Coloridos Formatura | R$ 37.9 | com 16% | nota 5 | 2037 vendas
-    - Decorações De Natal Para Casa Papai Noel Boneca De Pelú | R$ 60 | com 16% | nota 4.8 | 382 vendas
-    - kit 10/20/50/100 Unid Saco Saquinho Organza 7x9 9x12 10 | R$ 24.9 | com 15% | nota 5 | 2817 vendas
+    - Capa Bolsa Para Árvore De Natal Impermeável Vermelha Or | R$ 58 | com 21% | nota 4.9 | 550 vendas
+    - 15 Unidade Fio De Led Fio Fada Cordão De Luzes Natal E | R$ 25.99 | com 18% | nota 4.9 | 1527 vendas
     foto: OK image/jpeg 57 KB
-natal: candidatos=64 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca natal
-    - Capas de Porta Natalinas Estampa de Papai Noel e Decora | R$ 34.49 | com 21% | nota 4.9 | 2987 vendas
-    - kit 8 peças de cortador e marcador/carimbo, molde de na | R$ 22.9 | com 26% | nota 4.9 | 4287 vendas
+natal: candidatos=110 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca natal
+    - Luzes De Corda Led Solares 10m-50m Mangueira À Prova D' | R$ 47.99 | com 16% | nota 4.9 | 2482 vendas
     - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 3703 vendas
-    foto: OK image/jpeg 1737 KB
-casa: candidatos=126 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
-    - 1/2/3 Peças Borrifador Azeite Pulverizador Premium Culi | R$ 12.99 | com 26% | nota 4.9 | 2388 vendas
-    - Escova Limpador De Ventilador Espanador De Pó Flexível  | R$ 12 | com 16% | nota 4.8 | 8766 vendas
-    - Escova de Silicone 2 em 1 para Vaso Sanitário - Base de | R$ 14.99 | com 16% | nota 4.8 | 6045 vendas
-    foto: OK image/jpeg 207 KB
-eletrodomesticos: candidatos=33 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6532 vendas
-    - Escova de Limpeza Multifuncional Flexível Para Garrafas | R$ 11.9 | com 16% | nota 4.7 | 5381 vendas
-    - Liquidificador 3 velocidades 550W Turbo Power - L-99-FB | R$ 129.9 | com 10% | nota 4.9 | 3103 vendas
-    foto: OK image/jpeg 307 KB
-cozinha: candidatos=138 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Cascata Led Natal Pisca Pisca Com Estrelas Rena Pinheir | R$ 41.99 | com 19% | nota 4.9 | 2799 vendas
+    foto: OK image/jpeg 236 KB
+casa: candidatos=62 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - Mini Máquina De Costura Multifuncional Doméstica Compos | R$ 149.99 | com 11% | nota 4.9 | 975 vendas
+    - Kits Espátula mais Colher de Silicone Antiaderente Util | R$ 29.97 | com 20% | nota 4.9 | 128 vendas
+    - 24/48 peças Jogo Talheres Inox  Slim faqueiro Em Aço pa | R$ 45.99 | com 11% | nota 4.9 | 663 vendas
+    foto: OK image/jpeg 638 KB
+eletrodomesticos: candidatos=162 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Sanduicheira Elétrica e Grill Família 2 em 1 - Inox ant | R$ 67.7 | com 14% | nota 4.9 | 1576 vendas
+    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 59.76 | com 21% | nota 4.9 | 243 vendas
+    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 1364 vendas
+    foto: OK image/jpeg 439 KB
+cozinha: candidatos=121 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
     - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.54 | com 21% | nota 4.9 | 2713 vendas
     - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 69.53 | com 21% | nota 4.9 | 1208 vendas
-    - Porta Temperos Profissional Giratório 360° 9 Potes Vidr | R$ 44.49 | com 15% | nota 4.9 | 4932 vendas
+    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6532 vendas
     foto: OK image/jpeg 93 KB
-decoracao: candidatos=113 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - Kit Peseira para Cama com 2 Capas de Almofada Tricô Lux | R$ 69.9 | com 27% | nota 4.9 | 2345 vendas
-    - Cortina Blackout premium de 6,00x2,80  Diversas Cores e | R$ 93.99 | com 12% | nota 4.9 | 4349 vendas
+decoracao: candidatos=64 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 69 | com 14% | nota 4.9 | 2732 vendas
+    - Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestime | R$ 74.8 | com 13% | nota 4.9 | 2400 vendas
     - Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0, | R$ 36.9 | com 16% | nota 4.8 | 6910 vendas
-    foto: OK image/jpeg 251 KB
-moveis: candidatos=93 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 79.9 | com 18% | nota 4.9 | 7539 vendas
-    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 76.9 | com 12% | nota 4.9 | 12873 vendas
-    - Capas De Cadeira Jantar em Malha Com Elástico 6 lugares | R$ 48.75 | com 19% | nota 4.8 | 1494 vendas
-    foto: OK image/jpeg 86 KB
-skincare: candidatos=31 aprovados=8 | busca: skincare, creme facial, produtos de beleza
-    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 13611 vendas
-    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5874 vendas
-    - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 79.9 | com 16% | nota 4.9 | 12339 vendas
-    foto: OK image/jpeg 72 KB
-cama_mesa_banho: candidatos=32 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen,  | R$ 33.9 | com 16% | nota 4.9 | 5203 vendas
-    - Kit 4 Fronhas 400 Fios Ponto Palito Capa Para Travessei | R$ 29.9 | com 16% | nota 4.9 | 3768 vendas
-    - Kit 3 Lençol Berço Americano Percal 400 Fios Macio com  | R$ 32.94 | com 19% | nota 4.9 | 1981 vendas
-    foto: OK image/jpeg 353 KB
-maquiagem: candidatos=53 aprovados=8 | busca: maquiagem, batom, paleta de sombras
-    - Delineador Duplo Carimbo SACE LADY Olhos Esquerdo Direi | R$ 66.99 | com 16% | nota 4.8 | 1549 vendas
+    foto: OK image/jpeg 670 KB
+moveis: candidatos=109 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - kit com 2 Mesas de Cabeceira MAX com porta celular – Co | R$ 128.99 | com 11% | nota 4.9 | 4083 vendas
+    - Penteadeira Suspensa com Gaveta Multifuncional Organiza | R$ 63.9 | com 14% | nota 4.7 | 2932 vendas
+    - Conjunto de Mesinha Lateral Redonda Sala Pe Madeira Ret | R$ 61.9 | com 14% | nota 4.8 | 1919 vendas
+    foto: OK image/jpeg 425 KB
+skincare: candidatos=35 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+    - Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidr | R$ 39.9 | com 26% | nota 4.8 | 5011 vendas
+    - Principia Kit Completo Peles Sensíveis c/ Gel de Limpez | R$ 94.9 | com 35% | nota 4.9 | 4402 vendas
+    - Principia Kit Peles Sensíveis c/ Gel de Limpeza Gl-02 + | R$ 95.35 | com 20% | nota 5 | 2309 vendas
+    foto: OK image/jpeg 545 KB
+cama_mesa_banho: candidatos=56 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 74.9 | com 17% | nota 4.8 | 8754 vendas
+    - Jogo de Lençol 400 Fios Casal Queen King Solteiro Borda | R$ 59.9 | com 16% | nota 4.9 | 1409 vendas
+    - Lençol Casal Queen Solteiro King 400 Fios Jogo Bordado  | R$ 54.9 | com 16% | nota 4.8 | 1630 vendas
+    foto: OK image/jpeg 438 KB
+maquiagem: candidatos=28 aprovados=8 | busca: maquiagem, batom, paleta de sombras
     - Kit 800 Tufos de Cílios 30D 40D 50D 60D Curvatura D 9-1 | R$ 29.8 | com 15% | nota 4.9 | 1786 vendas
     - Henna Para Sobrancelhas Makiaj Original Kit Completo Al | R$ 11.9 | com 14% | nota 4.9 | 4544 vendas
-    foto: OK image/jpeg 343 KB
-organizacao: ERRO busca falhou (organizador de armário p1: error [10000]: System Error)
-acessorios: candidatos=86 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - Inova Bateria Portátil Power Bank 20.000mah/10.000mah U | R$ 101.92 | com 16% | nota 4.9 | 2157 vendas
-    - Capa Magnética MagSafe Laranja para iPhone 13 14 15 16  | R$ 23.89 | com 21% | nota 4.9 | 2826 vendas
-    - Carregador Lightning Turbo Para 11 12 13 14 Pro X XR 20 | R$ 39.9 | com 18% | nota 4.8 | 3401 vendas
-    foto: OK image/jpeg 492 KB
-iluminacao: candidatos=34 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
-    - Lustre Semi-Embutido Moderno e Sofisticado em Ferro par | R$ 59.99 | com 16% | nota 4.9 | 303 vendas
-    - Lampada Led Halopin G9 3W 5W e 7W Bivolt para Lustre e  | R$ 16.86 | com 36% | nota 4.9 | 270 vendas
-    - Kit 3 Pendente Luminária Modelo Vegas Lustre em Alumíni | R$ 54.78 | com 16% | nota 4.9 | 620 vendas
-    foto: OK image/jpeg 643 KB
-jardim: candidatos=62 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Tintura Sobrancelha Cílios Barba Beautify Kit Tinta par | R$ 33.9 | com 17% | nota 4.9 | 2462 vendas
+    foto: OK image/jpeg 543 KB
+organizacao: candidatos=23 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+    - Kit 2 Sacos e Caixas Organizadoras 94L Cinza Janela Tra | R$ 33.51 | com 18% | nota 4.9 | 4647 vendas
+    - Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | R$ 42.8 | com 16% | nota 4.9 | 2014 vendas
+    - Sacos e Caixas Organizadoras 94L Cinza Janela Transpare | R$ 22.47 | com 18% | nota 4.8 | 2039 vendas
+    foto: OK image/jpeg 362 KB
+acessorios: candidatos=34 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - Película iPhone Privacidade Premium 9H Com Guia Aplicad | R$ 23.1 | com 16% | nota 4.8 | 5034 vendas
+    - Película 9D Cerâmica para iPhone 11 12 13 14 15 16 17 1 | R$ 12.11 | com 16% | nota 4.9 | 6756 vendas
+    - Película Cerâmica 9D Flexível com Borda Preta para iPho | R$ 11.89 | com 16% | nota 4.9 | 3409 vendas
+    foto: OK image/jpeg 251 KB
+iluminacao: candidatos=54 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
+    - Fita Neon LED RGB HiGooGoo Com APP Controle Remoto Sinc | R$ 79.99 | com 14% | nota 4.9 | 323 vendas
+    - Lanterna Refletor De Led 2 Em 1 A Pilha Luminária De Mã | R$ 28.8 | com 21% | nota 4.9 | 345 vendas
+    - Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Q | R$ 48 | com 14% | nota 4.8 | 1030 vendas
+    foto: OK image/jpeg 898 KB
+jardim: candidatos=56 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
     - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 66.89 | com 16% | nota 4.9 | 3425 vendas
     - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 595 vendas
     - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.89 | com 16% | nota 4.9 | 4143 vendas
     foto: OK image/jpeg 456 KB
-cabelo: candidatos=37 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
-    - MEGA HIDRATAÇÃO OURO MARROQUINO EFEITO TEIA | ANTIFRIZZ | R$ 39.9 | com 25% | nota 4.9 | 27199 vendas
-    - ULTRA HIDRATAÇÃO EFEITO TEIA COM ÓLEOS MARROQUINOS - OU | R$ 39.97 | com 20% | nota 4.9 | 23100 vendas
-    - CRONOGRAMA CAPILAR 5 EM 1 TEIA PASSO ÚNICO - H.N.R.R.P  | R$ 39.9 | com 20% | nota 4.9 | 12935 vendas
-    foto: OK image/jpeg 287 KB
-presentes_uteis: candidatos=136 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
-    - Torneira de cozinha purificadora, água fria, bica móvel | R$ 59.99 | com 14% | nota 4.9 | 1708 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6532 vendas
+cabelo: candidatos=95 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
+    - Kit S.O.S Hidratação Óleo de Rícino Shampoo e Condicion | R$ 47.99 | com 21% | nota 4.9 | 5193 vendas
+    - Combo Cachos dos Sonhos 5 em 1 Shampoo Ativador de Cach | R$ 49.9 | com 20% | nota 4.8 | 1095 vendas
+    - Kit Profissional 2 Itens Capilar Liso Obrigatório 1 Lit | R$ 39.9 | com 22% | nota 4.9 | 2457 vendas
+    foto: OK image/jpeg 328 KB
+presentes_uteis: candidatos=134 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
     - Lixeira com Sensor Automático Inteligente Abre Fácil em | R$ 74.99 | com 19% | nota 4.9 | 239 vendas
-    foto: OK image/jpeg 483 KB
+    - Kit 50 a 300 Formas Descartável Para Airfryer Antiadere | R$ 11.99 | com 16% | nota 4.8 | 9953 vendas
+    - Lixeira Sensor Automática 16L Inteligente Recarregável  | R$ 67.99 | com 11% | nota 4.9 | 2539 vendas
+    foto: OK image/jpeg 224 KB
