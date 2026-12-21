@@ -1,75 +1,79 @@
-nichos: 16 | com produto aprovado: 14
-sem produto: maquiagem, organizacao
+nichos: 16 | com produto aprovado: 15
+sem produto: organizacao
 
-presentes_natal: candidatos=150 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
-    - 20 a 100 Unidades - Chaveiro Personalizado Acrílico Esp | R$ 29.99 | com 26% | nota 4.8 | 2355 vendas
-    - Caderno Scrapbook 15x21cm Preto Capa Dura Com Opção de  | R$ 29.9 | com 17% | nota 4.9 | 1930 vendas
-    - 15 Unidade Fio De Led Fio Fada Cordão De Luzes Natal E | R$ 25.99 | com 18% | nota 4.9 | 2475 vendas
-    foto: OK image/jpeg 826 KB
-natal: candidatos=79 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca led
-    - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.97 | com 13% | nota 4.9 | 4594 vendas
-    - Luzes De Corda Led Solares 10m-50m Mangueira À Prova D' | R$ 47.99 | com 16% | nota 4.9 | 2856 vendas
-    - Cascata Led Natal Pisca Pisca Com Estrelas Rena Pinheir | R$ 41.99 | com 19% | nota 4.9 | 3473 vendas
-    foto: OK image/jpeg 1579 KB
-casa: candidatos=67 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
-    - Jogo Kit De Tapetes Para Cozinha Antiderrapante Belga P | R$ 32.89 | com 23% | nota 4.9 | 3987 vendas
-    - Kit 2 Saco Lavar Tenis Sapato Maquina Lavar Roupas Prot | R$ 35.9 | com 16% | nota 4.9 | 5049 vendas
-    - Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32c | R$ 15.9 | com 22% | nota 4.7 | 10299 vendas
-    foto: OK image/jpeg 1165 KB
-eletrodomesticos: candidatos=135 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Sanduicheira Elétrica e Grill Família 2 em 1 - Inox ant | R$ 69.89 | com 14% | nota 4.9 | 1491 vendas
-    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 1550 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6867 vendas
-    foto: OK image/jpeg 439 KB
-cozinha: candidatos=149 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.87 | com 21% | nota 4.9 | 3163 vendas
-    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 40 | com 16% | nota 4.8 | 4281 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6867 vendas
-    foto: OK image/jpeg 93 KB
-decoracao: candidatos=122 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - Kit Peseira para Cama com 2 Capas de Almofada Tricô Lux | R$ 69.9 | com 27% | nota 4.9 | 2169 vendas
-    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 79 | com 14% | nota 4.9 | 2729 vendas
-    - Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0, | R$ 36.9 | com 16% | nota 4.8 | 6972 vendas
-    foto: OK image/jpeg 251 KB
-moveis: candidatos=33 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Kit 3 Nichos Prateleira Borboleta Para Bebê Infantil Qu | R$ 37.94 | com 15% | nota 4.9 | 735 vendas
-    - Rack para TV até 40 Polegadas Retrô Moderno para Sala e | R$ 92.9 | com 11% | nota 4.7 | 3453 vendas
-    - Kit 02 Prateleiras Para Livro Sala Quarto Escritório | R$ 37.99 | com 13% | nota 4.8 | 1345 vendas
+presentes_natal: candidatos=55 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
+    - Kit 5 Organizadores Lápis 3D Lúdico Coloridos Formatura | R$ 37.9 | com 16% | nota 5 | 2037 vendas
+    - Decorações De Natal Para Casa Papai Noel Boneca De Pelú | R$ 60 | com 16% | nota 4.8 | 382 vendas
+    - kit 10/20/50/100 Unid Saco Saquinho Organza 7x9 9x12 10 | R$ 24.9 | com 15% | nota 5 | 2817 vendas
     foto: OK image/jpeg 57 KB
-skincare: candidatos=92 aprovados=8 | busca: skincare, creme facial, produtos de beleza
-    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 14019 vendas
-    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5897 vendas
-    - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 79.9 | com 16% | nota 4.9 | 12273 vendas
+natal: candidatos=64 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca natal
+    - Capas de Porta Natalinas Estampa de Papai Noel e Decora | R$ 34.49 | com 21% | nota 4.9 | 2987 vendas
+    - kit 8 peças de cortador e marcador/carimbo, molde de na | R$ 22.9 | com 26% | nota 4.9 | 4287 vendas
+    - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 3703 vendas
+    foto: OK image/jpeg 1737 KB
+casa: candidatos=126 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - 1/2/3 Peças Borrifador Azeite Pulverizador Premium Culi | R$ 12.99 | com 26% | nota 4.9 | 2388 vendas
+    - Escova Limpador De Ventilador Espanador De Pó Flexível  | R$ 12 | com 16% | nota 4.8 | 8766 vendas
+    - Escova de Silicone 2 em 1 para Vaso Sanitário - Base de | R$ 14.99 | com 16% | nota 4.8 | 6045 vendas
+    foto: OK image/jpeg 207 KB
+eletrodomesticos: candidatos=33 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6532 vendas
+    - Escova de Limpeza Multifuncional Flexível Para Garrafas | R$ 11.9 | com 16% | nota 4.7 | 5381 vendas
+    - Liquidificador 3 velocidades 550W Turbo Power - L-99-FB | R$ 129.9 | com 10% | nota 4.9 | 3103 vendas
+    foto: OK image/jpeg 307 KB
+cozinha: candidatos=138 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.54 | com 21% | nota 4.9 | 2713 vendas
+    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 69.53 | com 21% | nota 4.9 | 1208 vendas
+    - Porta Temperos Profissional Giratório 360° 9 Potes Vidr | R$ 44.49 | com 15% | nota 4.9 | 4932 vendas
+    foto: OK image/jpeg 93 KB
+decoracao: candidatos=113 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - Kit Peseira para Cama com 2 Capas de Almofada Tricô Lux | R$ 69.9 | com 27% | nota 4.9 | 2345 vendas
+    - Cortina Blackout premium de 6,00x2,80  Diversas Cores e | R$ 93.99 | com 12% | nota 4.9 | 4349 vendas
+    - Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0, | R$ 36.9 | com 16% | nota 4.8 | 6910 vendas
+    foto: OK image/jpeg 251 KB
+moveis: candidatos=93 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 79.9 | com 18% | nota 4.9 | 7539 vendas
+    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 76.9 | com 12% | nota 4.9 | 12873 vendas
+    - Capas De Cadeira Jantar em Malha Com Elástico 6 lugares | R$ 48.75 | com 19% | nota 4.8 | 1494 vendas
+    foto: OK image/jpeg 86 KB
+skincare: candidatos=31 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 13611 vendas
+    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5874 vendas
+    - Kit Hidrabene Clareador Skincare Clareador Facial: Sabo | R$ 79.9 | com 16% | nota 4.9 | 12339 vendas
     foto: OK image/jpeg 72 KB
 cama_mesa_banho: candidatos=32 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen,  | R$ 33.9 | com 16% | nota 4.9 | 5140 vendas
-    - Jogo de Lençol Casal Queen King Solteiro 200 Fios Algod | R$ 52.99 | com 16% | nota 4.8 | 2599 vendas
-    - Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King d | R$ 32.9 | com 16% | nota 4.9 | 6667 vendas
+    - Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen,  | R$ 33.9 | com 16% | nota 4.9 | 5203 vendas
+    - Kit 4 Fronhas 400 Fios Ponto Palito Capa Para Travessei | R$ 29.9 | com 16% | nota 4.9 | 3768 vendas
+    - Kit 3 Lençol Berço Americano Percal 400 Fios Macio com  | R$ 32.94 | com 19% | nota 4.9 | 1981 vendas
     foto: OK image/jpeg 353 KB
-maquiagem: ERRO busca falhou (maquiagem p1: error [10000]: System Error)
+maquiagem: candidatos=53 aprovados=8 | busca: maquiagem, batom, paleta de sombras
+    - Delineador Duplo Carimbo SACE LADY Olhos Esquerdo Direi | R$ 66.99 | com 16% | nota 4.8 | 1549 vendas
+    - Kit 800 Tufos de Cílios 30D 40D 50D 60D Curvatura D 9-1 | R$ 29.8 | com 15% | nota 4.9 | 1786 vendas
+    - Henna Para Sobrancelhas Makiaj Original Kit Completo Al | R$ 11.9 | com 14% | nota 4.9 | 4544 vendas
+    foto: OK image/jpeg 343 KB
 organizacao: ERRO busca falhou (organizador de armário p1: error [10000]: System Error)
-acessorios: candidatos=72 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - Capa Magnética MagSafe Laranja para iPhone 13 14 15 16  | R$ 23.89 | com 21% | nota 4.9 | 2789 vendas
-    - 2/5/10 Pcs Capa Celular Bolsa Case A Prova D'água Trans | R$ 15.99 | com 26% | nota 4.9 | 5419 vendas
-    - Kit 2 Capinha Para Iphone Anti Impacto Transparente Tpu | R$ 12.99 | com 19% | nota 4.9 | 3220 vendas
-    foto: OK image/jpeg 870 KB
-iluminacao: candidatos=86 aprovados=8 | busca: luminária, lâmpada led, abajur
-    - Lustre Semi-Embutido Moderno e Sofisticado em Ferro par | R$ 59.99 | com 16% | nota 4.9 | 397 vendas
-    - Lustre de Cristal 3 Cores, Lustre para Sala de Jantar e | R$ 148.99 | com 14% | nota 4.8 | 1182 vendas
-    - Refletor LED 600W Holofote Super Potente à Prova d'Água | R$ 61.99 | com 16% | nota 4.8 | 610 vendas
+acessorios: candidatos=86 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - Inova Bateria Portátil Power Bank 20.000mah/10.000mah U | R$ 101.92 | com 16% | nota 4.9 | 2157 vendas
+    - Capa Magnética MagSafe Laranja para iPhone 13 14 15 16  | R$ 23.89 | com 21% | nota 4.9 | 2826 vendas
+    - Carregador Lightning Turbo Para 11 12 13 14 Pro X XR 20 | R$ 39.9 | com 18% | nota 4.8 | 3401 vendas
+    foto: OK image/jpeg 492 KB
+iluminacao: candidatos=34 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
+    - Lustre Semi-Embutido Moderno e Sofisticado em Ferro par | R$ 59.99 | com 16% | nota 4.9 | 303 vendas
+    - Lampada Led Halopin G9 3W 5W e 7W Bivolt para Lustre e  | R$ 16.86 | com 36% | nota 4.9 | 270 vendas
+    - Kit 3 Pendente Luminária Modelo Vegas Lustre em Alumíni | R$ 54.78 | com 16% | nota 4.9 | 620 vendas
     foto: OK image/jpeg 643 KB
-jardim: candidatos=34 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 66.89 | com 16% | nota 4.9 | 3578 vendas
-    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 653 vendas
-    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.89 | com 16% | nota 4.9 | 4239 vendas
+jardim: candidatos=62 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 66.89 | com 16% | nota 4.9 | 3425 vendas
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 595 vendas
+    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.89 | com 16% | nota 4.9 | 4143 vendas
     foto: OK image/jpeg 456 KB
-cabelo: candidatos=140 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
-    - MEGA HIDRATAÇÃO OURO MARROQUINO EFEITO TEIA | ANTIFRIZZ | R$ 39.9 | com 25% | nota 4.9 | 28489 vendas
-    - Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profun | R$ 69.9 | com 26% | nota 5 | 33452 vendas
-    - Óleo Finalizador Óleo Extraordinário, Anti Frizz, Prote | R$ 36.9 | com 26% | nota 5 | 36035 vendas
+cabelo: candidatos=37 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
+    - MEGA HIDRATAÇÃO OURO MARROQUINO EFEITO TEIA | ANTIFRIZZ | R$ 39.9 | com 25% | nota 4.9 | 27199 vendas
+    - ULTRA HIDRATAÇÃO EFEITO TEIA COM ÓLEOS MARROQUINOS - OU | R$ 39.97 | com 20% | nota 4.9 | 23100 vendas
+    - CRONOGRAMA CAPILAR 5 EM 1 TEIA PASSO ÚNICO - H.N.R.R.P  | R$ 39.9 | com 20% | nota 4.9 | 12935 vendas
     foto: OK image/jpeg 287 KB
-presentes_uteis: candidatos=68 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
-    - Lixeira com Sensor Automático Inteligente Abre Fácil em | R$ 74.99 | com 19% | nota 4.9 | 276 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6867 vendas
-    - Lixeira Sensor Automática 16L Inteligente Recarregável  | R$ 67.99 | com 11% | nota 4.9 | 2720 vendas
-    foto: OK image/jpeg 224 KB
+presentes_uteis: candidatos=136 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
+    - Torneira de cozinha purificadora, água fria, bica móvel | R$ 59.99 | com 14% | nota 4.9 | 1708 vendas
+    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6532 vendas
+    - Lixeira com Sensor Automático Inteligente Abre Fácil em | R$ 74.99 | com 19% | nota 4.9 | 239 vendas
+    foto: OK image/jpeg 483 KB
