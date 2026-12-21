@@ -51,15 +51,15 @@ NICHOS = {
         "capa de celular", "película de celular", "carregador de celular",
     ],
     "iluminacao": [
-        "luminária", "lâmpada led", "abajur",
-        "fita led", "lustre", "refletor led",
+        "luminária", "lâmpada decorativa", "abajur",
+        "fita led quarto", "lustre", "luminária de mesa",
     ],
     "jardim": [
         "vaso de planta", "jardim vertical", "mangueira de jardim",
         "ferramentas de jardim", "suporte de plantas", "regador",
     ],
     "natal": [
-        "decoração de natal", "árvore de natal", "pisca pisca led",
+        "decoração de natal", "árvore de natal", "pisca pisca natal",
         "guirlanda de natal", "enfeite de natal", "luzes de natal",
         "papai noel", "presépio",
     ],
