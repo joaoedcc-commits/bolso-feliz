@@ -1,83 +1,75 @@
-nichos: 16 | com produto aprovado: 16
-todos os nichos com produto
+nichos: 16 | com produto aprovado: 14
+sem produto: skincare, maquiagem
 
-presentes_natal: candidatos=115 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
-    - Kit 5 Organizadores Lápis 3D Lúdico Coloridos Formatura | R$ 37.9 | com 16% | nota 5 | 2037 vendas
-    - Capa Bolsa Para Árvore De Natal Impermeável Vermelha Or | R$ 58 | com 21% | nota 4.9 | 550 vendas
-    - 15 Unidade Fio De Led Fio Fada Cordão De Luzes Natal E | R$ 25.99 | com 18% | nota 4.9 | 1527 vendas
-    foto: OK image/jpeg 57 KB
-natal: candidatos=110 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca natal
-    - Luzes De Corda Led Solares 10m-50m Mangueira À Prova D' | R$ 47.99 | com 16% | nota 4.9 | 2482 vendas
-    - 10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v | R$ 62.99 | com 13% | nota 4.9 | 3703 vendas
-    - Cascata Led Natal Pisca Pisca Com Estrelas Rena Pinheir | R$ 41.99 | com 19% | nota 4.9 | 2799 vendas
-    foto: OK image/jpeg 236 KB
-casa: candidatos=62 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
-    - Mini Máquina De Costura Multifuncional Doméstica Compos | R$ 149.99 | com 11% | nota 4.9 | 975 vendas
-    - Kits Espátula mais Colher de Silicone Antiaderente Util | R$ 29.97 | com 20% | nota 4.9 | 128 vendas
-    - 24/48 peças Jogo Talheres Inox  Slim faqueiro Em Aço pa | R$ 45.99 | com 11% | nota 4.9 | 663 vendas
-    foto: OK image/jpeg 638 KB
-eletrodomesticos: candidatos=162 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Sanduicheira Elétrica e Grill Família 2 em 1 - Inox ant | R$ 67.7 | com 14% | nota 4.9 | 1576 vendas
-    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 59.76 | com 21% | nota 4.9 | 243 vendas
-    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 1364 vendas
-    foto: OK image/jpeg 439 KB
-cozinha: candidatos=121 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.54 | com 21% | nota 4.9 | 2713 vendas
-    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 69.53 | com 21% | nota 4.9 | 1208 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6532 vendas
+presentes_natal: candidatos=107 aprovados=8 | busca: presente de natal, lembrancinha de natal, cesta de natal
+    - 20 a 100 Unidades - Chaveiro Personalizado Acrílico Esp | R$ 29.99 | com 26% | nota 4.8 | 2489 vendas
+    - Capa Bolsa Para Árvore De Natal Impermeável Vermelha Or | R$ 58 | com 21% | nota 4.9 | 580 vendas
+    - Balas MIX Boas Festas e Feliz Natal Mimo Doce Lembranci | R$ 18.18 | com 16% | nota 4.9 | 1510 vendas
+    foto: OK image/jpeg 826 KB
+natal: candidatos=31 aprovados=8 | busca: decoração de natal, árvore de natal, pisca pisca natal
+    - Cortina de LED Fada Cordão de Luz Janela Estrelas Guirl | R$ 26.9 | com 13% | nota 4.8 | 3449 vendas
+    - Bola 10cm 12cm 15cm Decoração Natal Arvore Colorida Lux | R$ 22.8 | com 18% | nota 4.8 | 660 vendas
+    - Decoração de Natal Rena Ornamental para Árvore de Natal | R$ 23.73 | com 21% | nota 4.8 | 1633 vendas
+    foto: OK image/jpeg 247 KB
+casa: candidatos=25 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1349 vendas
+    - Organizador de Maquiagem Giratório – Suporte Multiuso 2 | R$ 43.9 | com 16% | nota 4.9 | 4705 vendas
+    - Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | R$ 42.8 | com 16% | nota 4.9 | 1948 vendas
+    foto: OK image/jpeg 906 KB
+eletrodomesticos: candidatos=89 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Descalcificante P/ Máquina de Café Pronto pra uso - Phi | R$ 29.8 | com 22% | nota 4.9 | 507 vendas
+    - Kit 50 a 300 Formas Descartável Para Airfryer Antiadere | R$ 11.99 | com 16% | nota 4.8 | 9867 vendas
+    - KIT Forma De Silicone Para Air Fryer Forno Microondas F | R$ 10.5 | com 17% | nota 4.7 | 4797 vendas
+    foto: OK image/jpeg 1127 KB
+cozinha: candidatos=170 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.54 | com 21% | nota 4.9 | 2431 vendas
+    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 67.14 | com 21% | nota 4.9 | 1154 vendas
+    - Escorredor de Louças em Aço Carbono para Cozinha Organi | R$ 91.9 | com 14% | nota 4.8 | 1720 vendas
     foto: OK image/jpeg 93 KB
-decoracao: candidatos=64 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 69 | com 14% | nota 4.9 | 2732 vendas
-    - Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestime | R$ 74.8 | com 13% | nota 4.9 | 2400 vendas
-    - Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0, | R$ 36.9 | com 16% | nota 4.8 | 6910 vendas
-    foto: OK image/jpeg 670 KB
-moveis: candidatos=109 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - kit com 2 Mesas de Cabeceira MAX com porta celular – Co | R$ 128.99 | com 11% | nota 4.9 | 4083 vendas
-    - Penteadeira Suspensa com Gaveta Multifuncional Organiza | R$ 63.9 | com 14% | nota 4.7 | 2932 vendas
-    - Conjunto de Mesinha Lateral Redonda Sala Pe Madeira Ret | R$ 61.9 | com 14% | nota 4.8 | 1919 vendas
-    foto: OK image/jpeg 425 KB
-skincare: candidatos=35 aprovados=8 | busca: skincare, creme facial, produtos de beleza
-    - Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidr | R$ 39.9 | com 26% | nota 4.8 | 5011 vendas
-    - Principia Kit Completo Peles Sensíveis c/ Gel de Limpez | R$ 94.9 | com 35% | nota 4.9 | 4402 vendas
-    - Principia Kit Peles Sensíveis c/ Gel de Limpeza Gl-02 + | R$ 95.35 | com 20% | nota 5 | 2309 vendas
-    foto: OK image/jpeg 545 KB
-cama_mesa_banho: candidatos=56 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 74.9 | com 17% | nota 4.8 | 8754 vendas
-    - Jogo de Lençol 400 Fios Casal Queen King Solteiro Borda | R$ 59.9 | com 16% | nota 4.9 | 1409 vendas
-    - Lençol Casal Queen Solteiro King 400 Fios Jogo Bordado  | R$ 54.9 | com 16% | nota 4.8 | 1630 vendas
-    foto: OK image/jpeg 438 KB
-maquiagem: candidatos=28 aprovados=8 | busca: maquiagem, batom, paleta de sombras
-    - Kit 800 Tufos de Cílios 30D 40D 50D 60D Curvatura D 9-1 | R$ 29.8 | com 15% | nota 4.9 | 1786 vendas
-    - Henna Para Sobrancelhas Makiaj Original Kit Completo Al | R$ 11.9 | com 14% | nota 4.9 | 4544 vendas
-    - Tintura Sobrancelha Cílios Barba Beautify Kit Tinta par | R$ 33.9 | com 17% | nota 4.9 | 2462 vendas
-    foto: OK image/jpeg 543 KB
-organizacao: candidatos=23 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
-    - Kit 2 Sacos e Caixas Organizadoras 94L Cinza Janela Tra | R$ 33.51 | com 18% | nota 4.9 | 4647 vendas
-    - Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | R$ 42.8 | com 16% | nota 4.9 | 2014 vendas
-    - Sacos e Caixas Organizadoras 94L Cinza Janela Transpare | R$ 22.47 | com 18% | nota 4.8 | 2039 vendas
-    foto: OK image/jpeg 362 KB
-acessorios: candidatos=34 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - Película iPhone Privacidade Premium 9H Com Guia Aplicad | R$ 23.1 | com 16% | nota 4.8 | 5034 vendas
-    - Película 9D Cerâmica para iPhone 11 12 13 14 15 16 17 1 | R$ 12.11 | com 16% | nota 4.9 | 6756 vendas
-    - Película Cerâmica 9D Flexível com Borda Preta para iPho | R$ 11.89 | com 16% | nota 4.9 | 3409 vendas
-    foto: OK image/jpeg 251 KB
-iluminacao: candidatos=54 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
-    - Fita Neon LED RGB HiGooGoo Com APP Controle Remoto Sinc | R$ 79.99 | com 14% | nota 4.9 | 323 vendas
-    - Lanterna Refletor De Led 2 Em 1 A Pilha Luminária De Mã | R$ 28.8 | com 21% | nota 4.9 | 345 vendas
-    - Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Q | R$ 48 | com 14% | nota 4.8 | 1030 vendas
-    foto: OK image/jpeg 898 KB
-jardim: candidatos=56 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 66.89 | com 16% | nota 4.9 | 3425 vendas
-    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 595 vendas
-    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.89 | com 16% | nota 4.9 | 4143 vendas
-    foto: OK image/jpeg 456 KB
-cabelo: candidatos=95 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
-    - Kit S.O.S Hidratação Óleo de Rícino Shampoo e Condicion | R$ 47.99 | com 21% | nota 4.9 | 5193 vendas
-    - Combo Cachos dos Sonhos 5 em 1 Shampoo Ativador de Cach | R$ 49.9 | com 20% | nota 4.8 | 1095 vendas
-    - Kit Profissional 2 Itens Capilar Liso Obrigatório 1 Lit | R$ 39.9 | com 22% | nota 4.9 | 2457 vendas
-    foto: OK image/jpeg 328 KB
-presentes_uteis: candidatos=134 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
-    - Lixeira com Sensor Automático Inteligente Abre Fácil em | R$ 74.99 | com 19% | nota 4.9 | 239 vendas
-    - Kit 50 a 300 Formas Descartável Para Airfryer Antiadere | R$ 11.99 | com 16% | nota 4.8 | 9953 vendas
-    - Lixeira Sensor Automática 16L Inteligente Recarregável  | R$ 67.99 | com 11% | nota 4.9 | 2539 vendas
+decoracao: candidatos=75 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 572 vendas
+    - Kit 3 Quadros Sala E Quarto Moderno Vasos Com Flores Do | R$ 28.9 | com 17% | nota 4.7 | 2698 vendas
+    - Planta Decorativa: Vasos Trançado Marrom + Pendentes Ar | R$ 20.89 | com 16% | nota 4.9 | 2423 vendas
+    foto: OK image/jpeg 404 KB
+moveis: candidatos=101 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Manta Para Sofá 400x180 Mts Luxo Super King Gigante Tip | R$ 59.99 | com 16% | nota 4.8 | 4583 vendas
+    - kit com 2 Mesas de Cabeceira MAX com porta celular – Co | R$ 128.99 | com 11% | nota 4.9 | 4183 vendas
+    - Manta Para Sofá Super Gigante 300x180cm Tipo Capa de So | R$ 49.99 | com 16% | nota 4.8 | 7750 vendas
+    foto: OK image/jpeg 326 KB
+skincare: ERRO busca falhou (skincare p1: error [10000]: System Error)
+cama_mesa_banho: candidatos=69 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 2481 vendas
+    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 50.9 | com 22% | nota 4.9 | 1272 vendas
+    - Manta Para Sofá 400x180 Mts Luxo Super King Gigante Tip | R$ 59.99 | com 16% | nota 4.8 | 4583 vendas
+    foto: OK image/jpeg 97 KB
+maquiagem: ERRO busca falhou (maquiagem p1: error [10000]: System Error)
+organizacao: candidatos=55 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1349 vendas
+    - Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M,  | R$ 24.89 | com 16% | nota 4.9 | 3330 vendas
+    - Prateleira Sapateira 9 Andares De Metal E Plastico Orga | R$ 39.99 | com 7% | nota 4.9 | 8779 vendas
+    foto: OK image/jpeg 906 KB
+acessorios: candidatos=53 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - Mochila 2026 Bolsa Feminina GRANDE Escolar Trabalho Via | R$ 69.99 | com 13% | nota 4.9 | 441 vendas
+    - TOMI MITO Bolsa Transversal Feminina Vintage Couro PU C | R$ 62.68 | com 13% | nota 4.9 | 425 vendas
+    - Bolsa feminina nylon impermeável vira mochila transvers | R$ 42.83 | com 11% | nota 4.9 | 1873 vendas
+    foto: OK image/jpeg 913 KB
+iluminacao: candidatos=56 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
+    - Cascata 138 LEDs 110V 3,5m Cortina Decorativa Lua Estre | R$ 49.49 | com 14% | nota 4.8 | 975 vendas
+    - Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Q | R$ 48 | com 14% | nota 4.8 | 941 vendas
+    - Lanterna Refletor De Led 2 Em 1 A Pilha Luminária De Mã | R$ 28.8 | com 21% | nota 4.9 | 160 vendas
+    foto: OK image/jpeg 1146 KB
+jardim: candidatos=30 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit Pulverizador De Alta Pressão 2L Borrifador jardim R | R$ 30.99 | com 6% | nota 4.9 | 3657 vendas
+    - Regador Plástico Elefante 2 Litros Verde Regador De Jar | R$ 19.99 | com 11% | nota 4.9 | 558 vendas
+    - Regador Plástico Metasul 10 Litros Preto 13202002 | R$ 24.6 | com 19% | nota 4.8 | 131 vendas
+    foto: OK image/jpeg 681 KB
+cabelo: candidatos=68 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
+    - MEGA HIDRATAÇÃO OURO MARROQUINO EFEITO TEIA | ANTIFRIZZ | R$ 39.9 | com 25% | nota 4.9 | 25385 vendas
+    - Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profun | R$ 69.9 | com 26% | nota 5 | 23720 vendas
+    - ULTRA HIDRATAÇÃO EFEITO TEIA COM ÓLEOS MARROQUINOS - OU | R$ 39.97 | com 20% | nota 4.9 | 21901 vendas
+    foto: OK image/jpeg 287 KB
+presentes_uteis: candidatos=99 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
+    - Lixeira com Sensor Automático Inteligente Abre Fácil em | R$ 74.99 | com 19% | nota 4.9 | 223 vendas
+    - Kit 50 a 300 Formas Descartável Para Airfryer Antiadere | R$ 11.99 | com 16% | nota 4.8 | 9867 vendas
+    - Lixeira Sensor Automática 16L Inteligente Recarregável  | R$ 67.99 | com 11% | nota 4.9 | 2429 vendas
     foto: OK image/jpeg 224 KB
