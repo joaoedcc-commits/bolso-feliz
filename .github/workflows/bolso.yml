@@ -8,13 +8,14 @@ on:
   workflow_dispatch:
     inputs:
       comando:
-        description: "ciclo = publica se for a hora; testar = so monta e mostra; enviar-um = manda 1 agora"
+        description: "ciclo = publica se for a hora; testar = so monta e mostra; enviar-um = manda 1 agora; ml-testar = mostra 1 mensagem do Mercado Livre sem enviar"
         type: choice
         default: ciclo
         options:
           - ciclo
           - testar
           - enviar-um
+          - ml-testar
 
 permissions:
   contents: write
