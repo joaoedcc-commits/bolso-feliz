@@ -1,5 +1,5 @@
 {
-  "ativo": false,
+  "ativo": true,
   "a_cada": 7,
   "quantas": 3,
   "tolerancia_preco": 0.15,
