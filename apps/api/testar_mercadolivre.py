@@ -58,6 +58,7 @@ def main():
         else:
             print("   resposta:", json.dumps(res, ensure_ascii=False)[:300])
     extras(token)
+    detalhes(token)
 
 
 def extras(token):
@@ -74,6 +75,31 @@ def extras(token):
         st, res = chamar(BASE + caminho, token=token)
         resumo = json.dumps(res, ensure_ascii=False)[:160]
         print(f"3) {rotulo}: HTTP {st} | {resumo}")
+
+
+def detalhes(token):
+    """O catalogo traz preco, foto e link? Mostra so dados publicos de 3 produtos."""
+    st, res = chamar(BASE + "/products/search?status=active&site_id=MLB&q=panela%20antiaderente&limit=3", token=token)
+    ids = [r.get("id") for r in res.get("results", [])][:3] if st == 200 else []
+    for pid in ids:
+        st, prod = chamar(f"{BASE}/products/{pid}", token=token)
+        print(f"4) produto {pid}: HTTP {st}")
+        if st != 200:
+            print("   resposta:", json.dumps(prod, ensure_ascii=False)[:200])
+            continue
+        bb = prod.get("buy_box_winner") or {}
+        print("   chaves:", sorted(prod.keys())[:25])
+        print("   nome:", (prod.get("name") or "")[:70], "| fotos:", len(prod.get("pictures") or []),
+              "| link do catalogo:", prod.get("permalink"))
+        print("   buy_box:", json.dumps({k: bb.get(k) for k in ("item_id", "price", "original_price", "currency_id",
+              "seller_id", "condition", "shipping", "permalink", "sold_quantity", "available_quantity")},
+              ensure_ascii=False)[:400])
+        if bb.get("item_id"):
+            st2, it = chamar(f"{BASE}/items/{bb['item_id']}", token=token)
+            print(f"   item {bb['item_id']}: HTTP {st2}",
+                  json.dumps({k: it.get(k) for k in ("title", "price", "original_price", "permalink", "sold_quantity",
+                              "available_quantity", "status")}, ensure_ascii=False)[:400] if st2 == 200
+                  else json.dumps(it, ensure_ascii=False)[:200])
 
 
 if __name__ == "__main__":
