@@ -57,6 +57,23 @@ def main():
                 print("   -", (it.get("title") or "")[:60], "| R$", it.get("price"), "|", it.get("permalink"))
         else:
             print("   resposta:", json.dumps(res, ensure_ascii=False)[:300])
+    extras(token)
+
+
+def extras(token):
+    """Outros enderecos, para descobrir se o bloqueio e so da busca ou do app todo."""
+    testes = [
+        ("site MLB", "/sites/MLB"),
+        ("categorias", "/sites/MLB/categories"),
+        ("catalogo: busca de produtos", "/products/search?status=active&site_id=MLB&q=panela"),
+        ("mais vendidos (casa e jardim)", "/highlights/MLB/category/MLB1574"),
+        ("busca por categoria", "/sites/MLB/search?category=MLB1574&limit=3"),
+        ("meu usuario", "/users/me"),
+    ]
+    for rotulo, caminho in testes:
+        st, res = chamar(BASE + caminho, token=token)
+        resumo = json.dumps(res, ensure_ascii=False)[:160]
+        print(f"3) {rotulo}: HTTP {st} | {resumo}")
 
 
 if __name__ == "__main__":
