@@ -78,6 +78,8 @@ def extras(token):
 
 
 def detalhes(token):
+    st, it = chamar(BASE + "/items/MLB4067526325", token=token)
+    print("5) item avulso (id qualquer): HTTP", st, json.dumps(it, ensure_ascii=False)[:160])
     """O catalogo traz preco, foto e link? Mostra so dados publicos de 3 produtos."""
     st, res = chamar(BASE + "/products/search?status=active&site_id=MLB&q=panela%20antiaderente&limit=3", token=token)
     ids = [r.get("id") for r in res.get("results", [])][:3] if st == 200 else []
@@ -94,6 +96,8 @@ def detalhes(token):
         print("   buy_box:", json.dumps({k: bb.get(k) for k in ("item_id", "price", "original_price", "currency_id",
               "seller_id", "condition", "shipping", "permalink", "sold_quantity", "available_quantity")},
               ensure_ascii=False)[:400])
+        st3, of = chamar(f"{BASE}/products/{pid}/items?limit=2", token=token)
+        print(f"   ofertas do produto: HTTP {st3} |", json.dumps(of, ensure_ascii=False)[:500])
         if bb.get("item_id"):
             st2, it = chamar(f"{BASE}/items/{bb['item_id']}", token=token)
             print(f"   item {bb['item_id']}: HTTP {st2}",
