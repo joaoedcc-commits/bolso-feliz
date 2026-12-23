@@ -1,0 +1,21 @@
+name: Testar link do Mercado Livre
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Link do produto (meli.la ou mercadolivre.com.br)"
+        required: true
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ler o link
+        env:
+          ML_URL: ${{ github.event.inputs.url }}
+        run: python apps/api/testar_link_ml.py
