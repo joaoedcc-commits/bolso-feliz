@@ -14,10 +14,16 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
 
 
 def main():
-    url = os.environ.get("ML_URL", "").strip()
-    if not url.startswith("https://"):
+    urls = os.environ.get("ML_URL", "").split()
+    if not urls or not all(u.startswith("https://") for u in urls):
         print("ML_URL ausente ou invalida")
         sys.exit(1)
+    for u in urls:
+        print("=== link:", u)
+        ler(u)
+
+
+def ler(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9",
                                                "Accept": "text/html,application/xhtml+xml"})
     try:
@@ -26,7 +32,7 @@ def main():
     except urllib.error.HTTPError as e:
         print("HTTP", e.code, "ao abrir o link")
         print(e.read().decode("utf-8", "replace")[:300])
-        sys.exit(2)
+        return
     print("status:", status)
     print("url final:", final[:200])
     print("tamanho da pagina:", len(html))
