@@ -1,13 +1,13 @@
 periodo: ultimos 30 dias
 
-conversoes: 32
+conversoes: 34
 
-  sem_marca: 14 conversoes | R$ 115.65 de comissao
+  sem_marca: 14 conversoes | R$ 84.26 de comissao
+  cozinha: 3 conversoes | R$ 13.28 de comissao
   decoracao: 3 conversoes | R$ 19.80 de comissao | 1 deduzida(s) pelo nome do produto
   organizacao: 3 conversoes | R$ 20.23 de comissao | 2 deduzida(s) pelo nome do produto
-  cozinha: 2 conversoes | R$ 9.40 de comissao
+  eletrodomesticos: 2 conversoes | R$ 24.57 de comissao | 1 deduzida(s) pelo nome do produto
   moveis: 2 conversoes | R$ 39.48 de comissao | 2 deduzida(s) pelo nome do produto
-  eletrodomesticos: 1 conversoes | R$ 1.37 de comissao
   presentes_uteis: 1 conversoes | R$ 15.98 de comissao
   cabelo: 1 conversoes | R$ 9.98 de comissao
   casa: 1 conversoes | R$ 16.36 de comissao
@@ -18,7 +18,7 @@ conversoes: 32
 
   14 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 2124
+posts enviados no periodo: 2142
 
 cliques do painel (2026-11-19 a 2026-12-09, resumo de 2026-12-18T11:55): 389 no total, 29 com subId
   cozinha=7, natal=7, jardim=5, acessorios=3, moveis=2, eletrodomesticos=2, organizacao=1, decoracao=1, iluminacao=1
