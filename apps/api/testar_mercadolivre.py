@@ -1,0 +1,63 @@
+"""Teste da API do Mercado Livre: pede acesso e tenta buscar 3 produtos.
+
+Nao imprime chaves nem token. Mostra so status HTTP e dados publicos do produto.
+"""
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+BASE = "https://api.mercadolibre.com"
+
+
+def chamar(url, dados=None, token=None):
+    req = urllib.request.Request(url, data=dados, method="POST" if dados else "GET")
+    req.add_header("Accept", "application/json")
+    if dados:
+        req.add_header("Content-Type", "application/x-www-form-urlencoded")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status, json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        corpo = e.read().decode("utf-8", "replace")[:500]
+        try:
+            return e.code, json.loads(corpo)
+        except ValueError:
+            return e.code, {"corpo": corpo}
+
+
+def main():
+    cid, secret = os.environ.get("ML_CLIENT_ID", ""), os.environ.get("ML_CLIENT_SECRET", "")
+    faltando = [n for n, v in (("ML_CLIENT_ID", cid), ("ML_CLIENT_SECRET", secret)) if not v.strip()]
+    if faltando:
+        print("FALTANDO no GitHub Secrets:", ", ".join(faltando))
+        sys.exit(1)
+    print("Secrets encontrados: ML_CLIENT_ID, ML_CLIENT_SECRET")
+
+    corpo = urllib.parse.urlencode({"grant_type": "client_credentials",
+                                    "client_id": cid.strip(), "client_secret": secret.strip()}).encode()
+    st, tok = chamar(f"{BASE}/oauth/token", corpo)
+    print("1) pedir acesso (token): HTTP", st)
+    if st != 200:
+        print("   resposta:", {k: v for k, v in tok.items() if k != "access_token"})
+        sys.exit(2)
+    token = tok.get("access_token")
+    print("   token recebido; expira em", tok.get("expires_in"), "s")
+
+    q = urllib.parse.urlencode({"q": "panela antiaderente", "limit": 3})
+    for rotulo, t in (("com token", token), ("sem token", None)):
+        st, res = chamar(f"{BASE}/sites/MLB/search?{q}", token=t)
+        print(f"2) busca de produtos {rotulo}: HTTP", st)
+        if st == 200:
+            for it in res.get("results", [])[:3]:
+                print("   -", (it.get("title") or "")[:60], "| R$", it.get("price"), "|", it.get("permalink"))
+        else:
+            print("   resposta:", json.dumps(res, ensure_ascii=False)[:300])
+
+
+if __name__ == "__main__":
+    main()
