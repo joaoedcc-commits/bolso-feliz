@@ -4,7 +4,7 @@
 2026-12-22T21:25:40 | x7 desde 2026-12-05T20:45:14 | busca falhou em 6 consulta(s): vaso de planta p1: error [10000]: System Error
 2026-12-19T21:47:05 | x7 desde 2026-12-06T09:56:51 | envio sem resposta no WhatsApp (cama_mesa_banho): pode nao estar saindo
 2026-12-13T17:15:07 | x5 desde 2026-12-06T10:12:32 | busca falhou em 6 consulta(s): produtos para mulheres p1: error [10000]: System Error
-2026-12-21T12:29:31 | x13 desde 2026-12-06T13:47:05 | envio sem resposta no WhatsApp (decoracao): pode nao estar saindo
+2026-12-23T09:32:38 | x14 desde 2026-12-06T13:47:05 | envio sem resposta no WhatsApp (decoracao): pode nao estar saindo
 2026-12-19T10:07:03 | x5 desde 2026-12-06T14:36:32 | envio sem resposta no WhatsApp (iluminacao): pode nao estar saindo
 2026-12-22T20:15:52 | x10 desde 2026-12-06T18:27:55 | busca falhou em 5 consulta(s): skincare p1: error [10000]: System Error
 2026-12-22T16:34:18 | x9 desde 2026-12-06T19:30:30 | envio sem resposta no WhatsApp (cozinha): pode nao estar saindo
