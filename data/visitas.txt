@@ -14,12 +14,12 @@ conversoes: 33
   acessorios: 1 conversoes | R$ 18.05 de comissao
   iluminacao: 1 conversoes | R$ 4.09 de comissao
   skincare: 1 conversoes | R$ 15.12 de comissao | 1 deduzida(s) pelo nome do produto
-  maquiagem: 1 conversoes | R$ 2.37 de comissao | 1 deduzida(s) pelo nome do produto
+  jardim: 1 conversoes | R$ 2.37 de comissao | 1 deduzida(s) pelo nome do produto
   roupas_femininas: 1 conversoes | R$ 1.78 de comissao | 1 deduzida(s) pelo nome do produto
 
   12 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 2326
+posts enviados no periodo: 2327
 
 cliques do painel (2026-11-19 a 2026-12-09, resumo de 2026-12-18T11:55): 389 no total, 29 com subId
   cozinha=7, natal=7, jardim=5, acessorios=3, moveis=2, eletrodomesticos=2, organizacao=1, decoracao=1, iluminacao=1
