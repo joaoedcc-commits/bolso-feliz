@@ -58,15 +58,17 @@ NICHOS = {
         "vaso de planta", "jardim vertical", "mangueira de jardim",
         "ferramentas de jardim", "suporte de plantas", "regador",
     ],
-    "natal": [
-        "decoração de natal", "árvore de natal", "pisca pisca natal",
-        "guirlanda de natal", "enfeite de natal", "luzes de natal",
-        "papai noel", "presépio",
+    # Pedido do dono (24/12/2026): sai todo o nicho de Natal; entram roupas
+    # femininas e perfumes.
+    "roupas_femininas": [
+        "vestido feminino", "blusa feminina", "calça feminina",
+        "conjunto feminino", "saia feminina", "cropped feminino",
+        "pijama feminino", "moda feminina",
     ],
-    "presentes_natal": [
-        "presente de natal", "lembrancinha de natal", "cesta de natal",
-        "kit presente", "caixa de presente", "presente criativo",
-        "pelúcia de natal", "caneca de natal",
+    "perfumes": [
+        "perfume feminino", "perfume masculino", "perfume importado",
+        "body splash", "colônia", "kit perfume",
+        "perfume árabe", "perfume 100ml",
     ],
     "cabelo": [
         "produtos para cabelo", "shampoo para cabelo", "condicionador",
@@ -90,11 +92,11 @@ NICHOS = {
 
 # Rodadas de base de cada nicho, antes do multiplicador medido; quem nao
 # esta aqui entra com 1. Enfase pedida pelo dono (15/12/2026): presentes e
-# decoracao de natal e produtos para casa em geral saem mais vezes, sem tirar
+# produtos para casa em geral saem mais vezes, sem tirar
 # nenhum dos nichos que ja existiam.
 BASE = {
-    "presentes_natal": 4,
-    "natal": 4,
+    "roupas_femininas": 4,
+    "perfumes": 4,
     "casa": 4,
     "eletrodomesticos": 2,
     "cozinha": 2,
