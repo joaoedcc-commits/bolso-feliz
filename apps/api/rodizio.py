@@ -37,9 +37,12 @@ NICHOS = {
         "jogo de cama", "travesseiro", "manta",
         "jogo de lençol casal 400 fios", "lençol 400 fios", "jogo de lençol 400 fios",
     ],
+    # Maquiagem so das marcas pedidas pelo dono (24/12/2026): o pipeline
+    # descarta qualquer produto que nao seja delas (MARCAS_MAQUIAGEM).
     "maquiagem": [
-        "maquiagem", "batom", "paleta de sombras",
-        "delineador", "kit maquiagem",
+        "avon maquiagem", "batom o boticário", "make b boticário",
+        "eudora maquiagem", "bruna tavares", "vult maquiagem",
+        "boca rosa beauty", "quem disse berenice",
     ],
     "organizacao": [
         "organizador de armário", "caixa organizadora", "cabide",
