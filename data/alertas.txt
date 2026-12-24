@@ -19,7 +19,7 @@
 2026-12-23T15:40:12 | x7 desde 2026-12-11T14:23:05 | busca falhou em 6 consulta(s): organizador de armário p1: error [10000]: System Error
 2026-12-22T20:26:29 | x5 desde 2026-12-11T15:16:13 | busca falhou em 8 consulta(s): air fryer p1: error [10000]: System Error
 2026-12-16T21:10:21 | x3 desde 2026-12-13T15:17:09 | busca falhou em 6 consulta(s): jogo de lençol p1: error [10000]: System Error
-2026-12-19T11:31:07 | x2 desde 2026-12-15T13:02:34 | busca falhou em 8 consulta(s): decoração de natal p1: error [10000]: System Error
+2026-12-23T21:15:20 | x3 desde 2026-12-15T13:02:34 | busca falhou em 8 consulta(s): decoração de natal p1: error [10000]: System Error
 2026-12-23T11:17:18 | x7 desde 2026-12-15T15:32:27 | envio sem resposta no WhatsApp (presentes_natal): pode nao estar saindo
 2026-12-18T20:05:24 | x2 desde 2026-12-15T18:12:17 | busca falhou em 8 consulta(s): produtos para cabelo p1: error [10000]: System Error
 2026-12-21T13:22:09 | x7 desde 2026-12-16T15:28:02 | envio sem resposta no WhatsApp (cabelo): pode nao estar saindo
