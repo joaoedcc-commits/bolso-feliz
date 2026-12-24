@@ -1,10 +1,10 @@
 {
   "ativo": true,
-  "a_cada": 7,
+  "a_cada": 10,
   "quantas": 3,
   "tolerancia_preco": 0.15,
   "aviso_preco": true,
-  "observacao": "Lista de 24/12/2026: 30 eletrodomesticos (nota acima de 4, mais de 1000 vendidos, ate R$300). Os 24 de 23/12 foram removidos. 'ativo' liga o envio (3 de cada 7 mensagens). 'preco_lista' = preco do painel em 24/12; se a pagina variar mais que 'tolerancia_preco', o item e pulado.",
+  "observacao": "Lista de 24/12/2026: 30 eletrodomesticos (nota acima de 4, mais de 1000 vendidos, ate R$300). Os 24 de 23/12 foram removidos. 'ativo' liga o envio (3 do Mercado Livre para cada 7 da Shopee, ou seja 3 em cada 10). 'preco_lista' = preco do painel em 24/12; se a pagina variar mais que 'tolerancia_preco', o item e pulado.",
   "itens": [
     {
       "link": "https://meli.la/1n9Tyn6",
