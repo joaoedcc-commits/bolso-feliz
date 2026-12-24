@@ -4,7 +4,7 @@
   "quantas": 3,
   "tolerancia_preco": 0.15,
   "aviso_preco": true,
-  "observacao": "Lista de 24/12/2026: 30 eletrodomesticos (nota acima de 4, mais de 1000 vendidos, ate R$300). Os 24 de 23/12 foram removidos. 'ativo' liga o envio (3 do Mercado Livre para cada 7 da Shopee, ou seja 3 em cada 10). 'preco_lista' = preco do painel em 24/12; se a pagina variar mais que 'tolerancia_preco', o item e pulado.",
+  "observacao": "Lista de 24/12/2026: 30 eletrodomesticos (nota acima de 4, mais de 1000 vendidos, ate R$300). Os 24 de 23/12 foram removidos. 'ativo' liga o envio (3 do Mercado Livre para cada 7 da Shopee, ou seja 3 em cada 10). 'preco_lista' = preco do painel em 24/12; se a pagina variar mais que 'tolerancia_preco', o item e pulado. Em 24/12 foram somados mais 15 eletrodomesticos (nota acima de 4), com preco_lista lido na pagina.",
   "itens": [
     {
       "link": "https://meli.la/1n9Tyn6",
@@ -125,6 +125,66 @@
     {
       "link": "https://meli.la/1EKJUx2",
       "preco_lista": 63.99
+    },
+    {
+      "link": "https://meli.la/32yFJzv",
+      "preco_lista": 157.93
+    },
+    {
+      "link": "https://meli.la/2eUiU9y",
+      "preco_lista": 130.9
+    },
+    {
+      "link": "https://meli.la/28Qm4pv",
+      "preco_lista": 144.9
+    },
+    {
+      "link": "https://meli.la/1K4tMum",
+      "preco_lista": 195
+    },
+    {
+      "link": "https://meli.la/2CRuyu5",
+      "preco_lista": 95.04
+    },
+    {
+      "link": "https://meli.la/2KbbLwz",
+      "preco_lista": 76.05
+    },
+    {
+      "link": "https://meli.la/22frAKx",
+      "preco_lista": 78
+    },
+    {
+      "link": "https://meli.la/2UsAYxT",
+      "preco_lista": 137
+    },
+    {
+      "link": "https://meli.la/1toDzou",
+      "preco_lista": 275
+    },
+    {
+      "link": "https://meli.la/24jKnBa",
+      "preco_lista": 199
+    },
+    {
+      "link": "https://meli.la/1JzfStB",
+      "preco_lista": 157.9
+    },
+    {
+      "link": "https://meli.la/2Xgag5f",
+      "preco_lista": 221.15
+    },
+    {
+      "link": "https://meli.la/1YEJaWz",
+      "preco_lista": 161.4
+    },
+    {
+      "link": "https://meli.la/1J7NZK6",
+      "preco_lista": 108.61
+    },
+    {
+      "link": "https://meli.la/2FW7aen",
+      "preco_lista": 146.65
     }
   ]
 }
