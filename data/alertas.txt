@@ -16,7 +16,7 @@
 2026-12-24T15:00:11 | x4 desde 2026-12-09T15:22:40 | envio sem resposta no WhatsApp (acessorios): pode nao estar saindo
 2026-12-23T14:22:27 | x6 desde 2026-12-10T12:39:12 | envio sem resposta no WhatsApp (organizacao): pode nao estar saindo
 2026-12-14T12:32:03 | x2 desde 2026-12-11T09:03:26 | busca falhou em 8 consulta(s): decoração casa p1: error [10000]: System Error
-2026-12-23T15:40:12 | x7 desde 2026-12-11T14:23:05 | busca falhou em 6 consulta(s): organizador de armário p1: error [10000]: System Error
+2026-12-24T16:40:31 | x8 desde 2026-12-11T14:23:05 | busca falhou em 6 consulta(s): organizador de armário p1: error [10000]: System Error
 2026-12-22T20:26:29 | x5 desde 2026-12-11T15:16:13 | busca falhou em 8 consulta(s): air fryer p1: error [10000]: System Error
 2026-12-16T21:10:21 | x3 desde 2026-12-13T15:17:09 | busca falhou em 6 consulta(s): jogo de lençol p1: error [10000]: System Error
 2026-12-23T21:15:20 | x3 desde 2026-12-15T13:02:34 | busca falhou em 8 consulta(s): decoração de natal p1: error [10000]: System Error
