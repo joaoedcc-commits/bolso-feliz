@@ -4,7 +4,7 @@
   "quantas": 3,
   "tolerancia_preco": 0.15,
   "aviso_preco": true,
-  "observacao": "Lista de eletrodomesticos (nota acima de 4,5 no painel de afiliados, gerada em 23/12/2026). 'ativo' liga o envio: 3 de cada 7 mensagens. 'preco_lista' e o preco de 23/12; se a pagina variar mais que 'tolerancia_preco', o item e pulado.",
+  "observacao": "Lista de eletrodomesticos (nota acima de 4,5 no painel de afiliados, gerada em 23/12/2026). 'ativo' liga o envio: 3 de cada 7 mensagens. 'preco_lista' e o preco de 23/12; se a pagina variar mais que 'tolerancia_preco', o item e pulado. Em 24/12/2026 foram somados 30 eletrodomesticos (nota acima de 4); preco_lista desses = preco do painel nessa data.",
   "itens": [
     {
       "nome": "Ventilador de Mesa 30cm Super Power 60w",
@@ -125,6 +125,126 @@
       "nome": "Ferro de Passar Electrolux Efficient ESI11",
       "preco_lista": 109.9,
       "link": "https://meli.la/1auGsyN"
+    },
+    {
+      "link": "https://meli.la/1n9Tyn6",
+      "preco_lista": 299.9
+    },
+    {
+      "link": "https://meli.la/232t2sE",
+      "preco_lista": 20.99
+    },
+    {
+      "link": "https://meli.la/2A8ECZE",
+      "preco_lista": 49.9
+    },
+    {
+      "link": "https://meli.la/2q4tMa4",
+      "preco_lista": 238.9
+    },
+    {
+      "link": "https://meli.la/14hnQMa",
+      "preco_lista": 299.97
+    },
+    {
+      "link": "https://meli.la/1CZexpg",
+      "preco_lista": 118.2
+    },
+    {
+      "link": "https://meli.la/1d5n6bk",
+      "preco_lista": 294
+    },
+    {
+      "link": "https://meli.la/2x3u6d9",
+      "preco_lista": 69.9
+    },
+    {
+      "link": "https://meli.la/1NyFJRq",
+      "preco_lista": 78.97
+    },
+    {
+      "link": "https://meli.la/1JreceT",
+      "preco_lista": 71.99
+    },
+    {
+      "link": "https://meli.la/2V96tAn",
+      "preco_lista": 39.94
+    },
+    {
+      "link": "https://meli.la/2gv5dk6",
+      "preco_lista": 87
+    },
+    {
+      "link": "https://meli.la/2g9XYeJ",
+      "preco_lista": 125.77
+    },
+    {
+      "link": "https://meli.la/12paZoz",
+      "preco_lista": 43.61
+    },
+    {
+      "link": "https://meli.la/23BXuNt",
+      "preco_lista": 39.99
+    },
+    {
+      "link": "https://meli.la/2LFcev1",
+      "preco_lista": 85.73
+    },
+    {
+      "link": "https://meli.la/2gnwoU3",
+      "preco_lista": 21.99
+    },
+    {
+      "link": "https://meli.la/2EgFfHw",
+      "preco_lista": 129.47
+    },
+    {
+      "link": "https://meli.la/1YAFios",
+      "preco_lista": 168
+    },
+    {
+      "link": "https://meli.la/2LwcEK5",
+      "preco_lista": 159.9
+    },
+    {
+      "link": "https://meli.la/1xhXUHc",
+      "preco_lista": 44.9
+    },
+    {
+      "link": "https://meli.la/1K2da7f",
+      "preco_lista": 284.11
+    },
+    {
+      "link": "https://meli.la/2yyKj61",
+      "preco_lista": 119.9
+    },
+    {
+      "link": "https://meli.la/1CzEkWJ",
+      "preco_lista": 229
+    },
+    {
+      "link": "https://meli.la/1Tfehqs",
+      "preco_lista": 268.99
+    },
+    {
+      "link": "https://meli.la/2HURN9r",
+      "preco_lista": 78.99
+    },
+    {
+      "link": "https://meli.la/2NLdibu",
+      "preco_lista": 69.99
+    },
+    {
+      "link": "https://meli.la/1PeaunQ",
+      "preco_lista": 52.9
+    },
+    {
+      "link": "https://meli.la/2Zs6VRW",
+      "preco_lista": 89.9
+    },
+    {
+      "link": "https://meli.la/1EKJUx2",
+      "preco_lista": 63.99
     }
   ]
 }
