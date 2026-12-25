@@ -1,83 +1,83 @@
 nichos: 16 | com produto aprovado: 16
 todos os nichos com produto
 
-roupas_femininas: candidatos=35 aprovados=8 | busca: vestido feminino, blusa feminina, calça feminina
-    - Conjunto Blusa Regata e Short Saia com Cinto Plus Size  | R$ 58.9 | com 20% | nota 4.8 | 4240 vendas
-    - Conjunto Feminino Canelado Calça Wide Leg Pantalona com | R$ 62.55 | com 19% | nota 4.9 | 1309 vendas
-    - Kit Calça Wide Leg Pantalona Bolsos + Regata Plus Femin | R$ 55.56 | com 18% | nota 4.8 | 2015 vendas
-    foto: OK image/jpeg 1374 KB
-perfumes: candidatos=84 aprovados=8 | busca: perfume feminino, perfume masculino, perfume importado
+roupas_femininas: candidatos=90 aprovados=8 | busca: vestido feminino, blusa feminina, calça feminina
+    - Calça Jeans Feminina Wide Leg Cintura Alta Pantalona Te | R$ 69.9 | com 19% | nota 4.8 | 7512 vendas
+    - Calça Cintura média Versátil - Perfeita para Looks Casu | R$ 79.89 | com 19% | nota 4.9 | 3443 vendas
+    - Calça Jeans Feminina Cintura Alta Capri Tecido Leve | R$ 62.99 | com 19% | nota 4.8 | 4342 vendas
+    foto: OK image/jpeg 1085 KB
+perfumes: candidatos=100 aprovados=8 | busca: perfume feminino, perfume masculino, perfume importado
+    - Body Splash My Sweet Delight Barbour's Beauty 200ml Fra | R$ 50.93 | com 31% | nota 4.8 | 12352 vendas
     - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 12947 vendas
     - Kit 2 Body Splash Ameixa Negra, Maracujá, ou Uva Merlot | R$ 36.9 | com 22% | nota 4.8 | 1878 vendas
-    - BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACI | R$ 24.9 | com 31% | nota 4.7 | 7562 vendas
-    foto: OK image/jpeg 462 KB
-casa: candidatos=28 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
-    - 1/2/3 Peças Borrifador Azeite Pulverizador Premium Culi | R$ 12.99 | com 26% | nota 4.9 | 2133 vendas
-    - Escova Limpador De Ventilador Espanador De Pó Flexível  | R$ 12 | com 16% | nota 4.8 | 8917 vendas
-    - Escova de Silicone 2 em 1 para Vaso Sanitário - Base de | R$ 14.99 | com 16% | nota 4.8 | 6600 vendas
-    foto: OK image/jpeg 207 KB
-eletrodomesticos: candidatos=88 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6297 vendas
-    - Kit 50 a 300 Formas Descartável Para Airfryer Antiadere | R$ 11.99 | com 16% | nota 4.8 | 9881 vendas
-    - Kit 2 Formas de Silicone Quadrada 20x20cm Assadeira Air | R$ 29.9 | com 16% | nota 4.8 | 3018 vendas
-    foto: OK image/jpeg 307 KB
-cozinha: candidatos=61 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.54 | com 21% | nota 4.9 | 2250 vendas
-    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 69.53 | com 21% | nota 4.9 | 1094 vendas
-    - Panela de Pressão 4,5L Com Visor Fechamento Interno Ant | R$ 137.87 | com 12% | nota 4.9 | 2658 vendas
-    foto: OK image/jpeg 93 KB
-decoracao: candidatos=35 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banhei | R$ 11.29 | com 16% | nota 4.9 | 16845 vendas
+    foto: OK image/jpeg 300 KB
+casa: candidatos=99 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - Jogo Kit De Tapetes Para Cozinha Antiderrapante Belga P | R$ 32.9 | com 23% | nota 4.9 | 2780 vendas
+    - Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32c | R$ 15.9 | com 22% | nota 4.7 | 9267 vendas
+    - Kit 2 Saco Lavar Tenis Sapato Maquina Lavar Roupas Prot | R$ 33.9 | com 16% | nota 4.9 | 4243 vendas
+    foto: OK image/jpeg 1165 KB
+eletrodomesticos: candidatos=142 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Sanduicheira Elétrica e Grill Família 2 em 1 - Inox ant | R$ 69.89 | com 14% | nota 4.9 | 1598 vendas
+    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 1072 vendas
+    - Picador De Alimentos COM ALÇA 110V/220V Moedor De Carne | R$ 69.98 | com 12% | nota 4.9 | 3259 vendas
+    foto: OK image/jpeg 439 KB
+cozinha: candidatos=35 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Kits Espátula mais Colher de Silicone Antiaderente Util | R$ 29.97 | com 20% | nota 4.9 | 108 vendas
+    - Abridor de Vinho Elétrico Pilha Saca Rolha Automático P | R$ 49.9 | com 16% | nota 4.9 | 216 vendas
+    - Kit 200 Talheres Inox 100 Faca 100 Garfo  Cozinha Resta | R$ 57.98 | com 6% | nota 4.8 | 291 vendas
+    foto: OK image/jpeg 799 KB
+decoracao: candidatos=23 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
     - Cortina Tecido Textura Linho em Blackout 100% Contextur | R$ 76.9 | com 16% | nota 4.7 | 3201 vendas
-    - Jogo De Lençol Solteiro Casal Queen King 400 fios 2 e 3 | R$ 26.99 | com 12% | nota 4.9 | 6808 vendas
-    foto: OK image/jpeg 1081 KB
-moveis: candidatos=93 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Cortina PREMIUM 3,00x2,50 - Decoração Para Quarto, Sala | R$ 49.99 | com 16% | nota 4.7 | 10218 vendas
+    - Cortina de Luz LED Branco Quente 3x3 m ou 4x3 m USB com | R$ 25.59 | com 6% | nota 4.8 | 21268 vendas
+    foto: OK image/jpeg 974 KB
+moveis: candidatos=62 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
     - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 72.54 | com 18% | nota 4.9 | 6992 vendas
     - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 79.99 | com 12% | nota 4.9 | 11672 vendas
-    - Trocador Plastificado Impermeável Anatômico Americano d | R$ 52.37 | com 14% | nota 5 | 3391 vendas
+    - Varal de Chão Dobrável 3 Andares Com Rodinhas Para Apar | R$ 79.98 | com 13% | nota 4.7 | 1826 vendas
     foto: OK image/jpeg 86 KB
-skincare: candidatos=65 aprovados=8 | busca: skincare, creme facial, produtos de beleza
+skincare: candidatos=94 aprovados=8 | busca: skincare, creme facial, produtos de beleza
     - Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidr | R$ 39.9 | com 26% | nota 4.8 | 4866 vendas
-    - Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 4 | R$ 33.52 | com 27% | nota 4.9 | 9998 vendas
-    - Principia Kit Peles Sensíveis c/ Gel de Limpeza Gl-02 + | R$ 105.68 | com 20% | nota 5 | 2155 vendas
+    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 136.5 | com 29% | nota 5 | 15023 vendas
+    - Kit Clareador Facial Completo Hidrabene – Sabonete, Sér | R$ 99.9 | com 16% | nota 4.9 | 5902 vendas
     foto: OK image/jpeg 545 KB
-cama_mesa_banho: candidatos=82 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 2424 vendas
-    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 50.9 | com 22% | nota 4.9 | 1229 vendas
+cama_mesa_banho: candidatos=92 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
     - Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal  | R$ 74.9 | com 17% | nota 4.8 | 9203 vendas
-    foto: OK image/jpeg 97 KB
-maquiagem: candidatos=109 aprovados=8 | busca: avon maquiagem, batom o boticário, make b boticário
+    - Jogo Toalha de Banho 4 Peças 100% Algodão Grossa Felpud | R$ 74.9 | com 21% | nota 4.8 | 5117 vendas
+    - Jogo De Toalhas 4 Peças - Banho e Rosto Algodão Antipil | R$ 141.05 | com 16% | nota 4.9 | 2176 vendas
+    foto: OK image/jpeg 438 KB
+maquiagem: candidatos=188 aprovados=8 | busca: avon maquiagem, batom o boticário, make b boticário
     - Máscara Para Cílios Payot Boca Rosa #MeuVolumão | R$ 15.86 | com 11% | nota 4.9 | 1354 vendas
-    - Base Matte Payot Alta Cobertura 30ml Cherrie Nova Boca  | R$ 34.99 | com 6% | nota 4.9 | 5460 vendas
-    - Micropigmentação Labial Pigmento Mag Color 5ml Labios B | R$ 82.9 | com 16% | nota 4.9 | 146 vendas
+    - lápis Delineador de olhos retrátil Avon Color Trend pre | R$ 16.5 | com 14% | nota 4.9 | 426 vendas
+    - Pó Compacto Facial Matte Ultra Fino Médio Claro Make Vu | R$ 34.9 | com 18% | nota 5 | 359 vendas
     foto: OK image/jpeg 146 KB
-organizacao: candidatos=61 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+organizacao: candidatos=108 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
     - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1336 vendas
+    - Kit Acessórios Banheiro Cabide Toalheiros Papeleira 4 P | R$ 57.7 | com 16% | nota 4.9 | 1677 vendas
     - Penteadeira Suspensa com Gaveta Multifuncional Organiza | R$ 66.95 | com 14% | nota 4.7 | 3075 vendas
-    - Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M,  | R$ 19.9 | com 16% | nota 4.9 | 3320 vendas
     foto: OK image/jpeg 906 KB
-acessorios: candidatos=105 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 12947 vendas
-    - BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACI | R$ 24.9 | com 31% | nota 4.7 | 7562 vendas
-    - Capa Magnética MagSafe Laranja para iPhone 13 14 15 16  | R$ 23.89 | com 21% | nota 4.9 | 2807 vendas
-    foto: OK image/jpeg 462 KB
-iluminacao: candidatos=98 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
-    - Lustre Semi-Embutido Moderno e Sofisticado em Ferro par | R$ 59.99 | com 16% | nota 4.9 | 223 vendas
-    - Lampada Led Halopin G9 3W 5W e 7W Bivolt para Lustre e  | R$ 16.86 | com 36% | nota 4.9 | 258 vendas
-    - Kit 3 Pendente Luminária Modelo Vegas Lustre em Alumíni | R$ 45.39 | com 16% | nota 4.9 | 557 vendas
-    foto: OK image/jpeg 643 KB
-jardim: candidatos=35 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculen | R$ 23.9 | com 16% | nota 4.8 | 1806 vendas
-    - Vaso Decorativo com Tubo de Vidro | Suporte para Planta | R$ 29 | com 16% | nota 4.8 | 292 vendas
-    - Suporte Com Rodinhas Para Vaso De Plantas, Botijão de G | R$ 21.9 | com 11% | nota 4.8 | 3049 vendas
-    foto: OK image/jpeg 233 KB
-cabelo: candidatos=131 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
+acessorios: candidatos=90 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - Óculos de Sol Planta Conceito - Hastes de Sapo Desenho  | R$ 35.96 | com 18% | nota 4.9 | 1665 vendas
+    - Óculos de Sol masculino e feminina3 | R$ 37.99 | com 17% | nota 4.9 | 1268 vendas
+    - Óculos de sol feminino oval retrô, padrão tartaruga, es | R$ 17.99 | com 22% | nota 4.9 | 1353 vendas
+    foto: OK image/jpeg 137 KB
+iluminacao: candidatos=23 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
+    - Espelho Decorativo orgânico grande Madri Luz Led Quente | R$ 64.9 | com 16% | nota 4.8 | 143 vendas
+    - Luminária Mesa Bola de Cristal Catolica Base Madeira Bi | R$ 23.9 | com 18% | nota 4.9 | 456 vendas
+    - 10  Conjuntos Mini Cristal Transparente Velas Luz Led E | R$ 39.9 | com 14% | nota 4.8 | 343 vendas
+    foto: OK image/jpeg 741 KB
+jardim: candidatos=118 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 66.89 | com 16% | nota 4.9 | 3199 vendas
+    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 561 vendas
+    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.89 | com 16% | nota 4.9 | 3717 vendas
+    foto: OK image/jpeg 456 KB
+cabelo: candidatos=98 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
     - MEGA HIDRATAÇÃO OURO MARROQUINO EFEITO TEIA | ANTIFRIZZ | R$ 39.9 | com 25% | nota 4.9 | 23938 vendas
     - Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profun | R$ 69.9 | com 26% | nota 5 | 22407 vendas
-    - ULTRA HIDRATAÇÃO EFEITO TEIA COM ÓLEOS MARROQUINOS - OU | R$ 39.97 | com 20% | nota 4.9 | 20740 vendas
+    - Óleo Finalizador Óleo Extraordinário, Anti Frizz, Prote | R$ 36.9 | com 26% | nota 5 | 41043 vendas
     foto: OK image/jpeg 287 KB
-presentes_uteis: candidatos=160 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
-    - CIVAGO Copo Térmico 770ml Fashion Garrafa Térmica Aço I | R$ 79.99 | com 16% | nota 5 | 1082 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 6297 vendas
-    - ROMANTIC CROWN Kit 2 Copo Térmico Inox Portátil 1200ml/ | R$ 79.99 | com 11% | nota 5 | 1526 vendas
-    foto: OK image/jpeg 282 KB
+presentes_uteis: candidatos=99 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
+    - Kit 50 a 300 Formas Descartável Para Airfryer Antiadere | R$ 11.99 | com 16% | nota 4.8 | 9881 vendas
+    - Ferro A Vapor Portátil Pocket Gaabor 2 em 1 1200W Verde | R$ 129.99 | com 11% | nota 4.9 | 1734 vendas
+    - Kit 2 Formas de Silicone Quadrada 20x20cm Assadeira Air | R$ 29.9 | com 16% | nota 4.8 | 3018 vendas
+    foto: OK image/jpeg 192 KB
