@@ -29,3 +29,4 @@
 2026-12-23T16:30:06 | x3 desde 2026-12-17T17:44:16 | busca falhou em 8 consulta(s): produtos para casa p1: error [10000]: System Error
 2026-12-24T14:00:23 | x4 desde 2026-12-18T12:26:38 | busca falhou em 8 consulta(s): presente de natal p1: error [10000]: System Error
 2026-12-20T09:20:06 | x1 desde 2026-12-20T09:20:06 | busca falhou em 9 consulta(s): produtos para mulheres p1: error [10000]: System Error
+2026-12-25T20:03:22 | x1 desde 2026-12-25T20:03:22 | busca falhou em 8 consulta(s): rack para sala p1: error [10000]: System Error
