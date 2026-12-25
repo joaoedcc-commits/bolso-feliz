@@ -32,6 +32,7 @@ NICHOS = {
         "protetor solar principia", "principia protetor facial",
         "principia fps 50", "principia protetor solar corpo",
         "skincare", "creme facial", "sérum facial", "produtos de beleza",
+        "protetor solar",  # so por atribuicao de vendas; o filtro exige Principia
     ],
     "cama_mesa_banho": [
         "jogo de lençol", "edredom", "toalha de banho",
@@ -74,10 +75,12 @@ NICHOS = {
         "body splash", "colônia", "kit perfume",
         "perfume árabe", "perfume 100ml",
     ],
+    # Cabelo so das marcas pedidas pelo dono (25/12/2026): o pipeline descarta
+    # o que nao for delas (MARCAS_CABELO).
     "cabelo": [
-        "produtos para cabelo", "shampoo para cabelo", "condicionador",
-        "máscara de cabelo", "óleo de cabelo", "tratamento capilar",
-        "shampoo anticaspa", "creme de cabelo",
+        "shampoo l'oréal professionnel", "wella professionals",
+        "truss professional", "kérastase", "lola cosmetics",
+        "eudora siàge", "salon line", "máscara de cabelo truss",
     ],
     "casa": [
         "produtos para casa", "utilidades domésticas", "artigos para casa",
