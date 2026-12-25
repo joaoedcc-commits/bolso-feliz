@@ -1,71 +1,83 @@
-nichos: 16 | com produto aprovado: 13
-sem produto: roupas_femininas, eletrodomesticos, decoracao
+nichos: 16 | com produto aprovado: 16
+todos os nichos com produto
 
-roupas_femininas: ERRO busca falhou (vestido feminino p1: error [10000]: System Error)
-perfumes: candidatos=81 aprovados=8 | busca: perfume feminino, perfume masculino, perfume importado
+roupas_femininas: candidatos=90 aprovados=8 | busca: vestido feminino, blusa feminina, calça feminina
+    - Conjunto Blusa Regata e Short Saia com Cinto Plus Size  | R$ 58.9 | com 20% | nota 4.8 | 4350 vendas
+    - Vestido Feminino Midi Rodado Evangélico Detalhes de Bot | R$ 56.9 | com 16% | nota 4.9 | 5200 vendas
+    - Vestido Feminino Midi  Malha Suplex  Fenda Sem Bojo Alc | R$ 47.52 | com 19% | nota 4.8 | 3558 vendas
+    foto: OK image/jpeg 1374 KB
+perfumes: candidatos=65 aprovados=8 | busca: perfume feminino, perfume masculino, perfume importado
     - Body Splash My Sweet Delight Barbour's Beauty 200ml Fra | R$ 50.93 | com 31% | nota 4.8 | 11949 vendas
     - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 12886 vendas
-    - Kit 2 Body Splash Ameixa Negra, Maracujá, ou Uva Merlot | R$ 36.9 | com 22% | nota 4.8 | 1762 vendas
+    - BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACI | R$ 24.9 | com 31% | nota 4.7 | 7898 vendas
     foto: OK image/jpeg 300 KB
-casa: candidatos=27 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
-    - Mini Máquina De Costura Multifuncional Doméstica Compos | R$ 149.99 | com 11% | nota 4.9 | 929 vendas
-    - 24/48 peças Jogo Talheres Inox  Slim faqueiro Em Aço pa | R$ 42.99 | com 11% | nota 4.9 | 664 vendas
-    - Aplicafácil frasco aplicador de química tintura creme ó | R$ 11.9 | com 21% | nota 4.8 | 281 vendas
-    foto: OK image/jpeg 638 KB
-eletrodomesticos: ERRO busca falhou (air fryer p1: error [10000]: System Error)
-cozinha: candidatos=30 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Jogo De Talheres 24/48/72 Peças Aço Inox  Facas - Garfo | R$ 28.9 | com 11% | nota 4.8 | 1204 vendas
-    - Jogo de Talheres 24/48 Peças Faqueiro Aço Inox Faca Gar | R$ 28.99 | com 11% | nota 4.8 | 762 vendas
-    - Jogo De Facas Tramontina Plenus 4 Peças Aço Inox Preto | R$ 39.89 | com 6% | nota 5 | 1285 vendas
-    foto: OK image/jpeg 498 KB
-decoracao: ERRO busca falhou (decoração casa p1: error [10000]: System Error)
-moveis: candidatos=126 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 72.54 | com 18% | nota 4.9 | 6797 vendas
-    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 79.99 | com 12% | nota 4.9 | 11318 vendas
+casa: candidatos=162 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1304 vendas
+    - Jogo Kit De Tapetes Para Cozinha Antiderrapante Belga P | R$ 32.9 | com 23% | nota 4.9 | 2638 vendas
+    - Organizador de Maquiagem Giratório – Suporte Multiuso 2 | R$ 43.9 | com 16% | nota 4.9 | 4801 vendas
+    foto: OK image/jpeg 906 KB
+eletrodomesticos: candidatos=38 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Kit 2 Formas de Silicone Quadrada 20x20cm Assadeira Air | R$ 29.9 | com 16% | nota 4.8 | 3008 vendas
+    - Kit 2 Formas de Silicone Quadrada 20x20cm Assadeira Air | R$ 29.9 | com 16% | nota 4.8 | 1167 vendas
+    - Forma de Silicone Quadrada Antiaderente Air Fryer Forno | R$ 20.99 | com 15% | nota 4.9 | 565 vendas
+    foto: OK image/jpeg 751 KB
+cozinha: candidatos=65 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.54 | com 21% | nota 4.9 | 2132 vendas
+    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 67.14 | com 21% | nota 4.9 | 1066 vendas
+    - Porta Temperos Profissional Giratório 360° 9 Potes Vidr | R$ 44.49 | com 15% | nota 4.9 | 4893 vendas
+    foto: OK image/jpeg 93 KB
+decoracao: candidatos=73 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - Quadro Decorativo Placa Decorativa 1 Peça 90x60Cm Perso | R$ 49.99 | com 21% | nota 4.8 | 875 vendas
+    - Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banhei | R$ 11.29 | com 16% | nota 4.9 | 16574 vendas
+    - Porta Chave Quadro Decorativo Modelo Deus abençoe este  | R$ 19.49 | com 26% | nota 4.9 | 2901 vendas
+    foto: OK image/jpeg 275 KB
+moveis: candidatos=57 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Manta Para Sofá 400x180 Mts Luxo Super King Gigante Tip | R$ 59.99 | com 16% | nota 4.8 | 4824 vendas
     - Trocador Plastificado Impermeável Anatômico Americano d | R$ 52.37 | com 14% | nota 5 | 3339 vendas
-    foto: OK image/jpeg 86 KB
-skincare: candidatos=69 aprovados=8 | busca: protetor solar principia, principia protetor facial, protetor solar facial
+    - Manta Para Sofá Super Gigante 300x180cm Tipo Capa de So | R$ 49.99 | com 16% | nota 4.8 | 7680 vendas
+    foto: OK image/jpeg 326 KB
+skincare: candidatos=86 aprovados=8 | busca: protetor solar principia, principia protetor facial, principia fps 50
     - Principia Kit Peles Sensíveis c/ Gel de Limpeza Gl-02 + | R$ 105.68 | com 20% | nota 5 | 2110 vendas
     - Principia kit com 2 Protetores solares com cor PS-05-es | R$ 86.39 | com 20% | nota 4.9 | 5461 vendas
     - KIT CRONOGRAMA CAPILAR PROFISSIONAL - 5 PRODUTOS DE 500 | R$ 140.9 | com 20% | nota 4.9 | 573 vendas
     foto: OK image/jpeg 55 KB
-cama_mesa_banho: candidatos=37 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Jogo Toalha de Banho 4 Peças 100% Algodão Grossa Felpud | R$ 74.9 | com 21% | nota 4.8 | 5080 vendas
-    - Jogo De Toalhas 4 Peças - Banho e Rosto Algodão Antipil | R$ 141.05 | com 16% | nota 4.9 | 2032 vendas
-    - Jogo de Toalha 4 Peças Karsten 100% Algodão Felpuda Mac | R$ 135.53 | com 21% | nota 4.9 | 1738 vendas
-    foto: OK image/jpeg 282 KB
-maquiagem: candidatos=80 aprovados=8 | busca: avon maquiagem, batom o boticário, make b boticário
-    - Eudora Glam Metals Blush Bronzer Degradê 7g | R$ 52.9 | com 6% | nota 5 | 106 vendas
-    - Base Líquida Niina Secrets Hidra Glow 30ml - Eudora | R$ 65.99 | com 6% | nota 5 | 482 vendas
-    - Máscara de Cílios Bomb Volumaço Soul 10g Eudora - Volum | R$ 42.16 | com 13% | nota 4.9 | 182 vendas
-    foto: OK image/jpeg 70 KB
+cama_mesa_banho: candidatos=123 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 2389 vendas
+    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 50.9 | com 22% | nota 4.9 | 1204 vendas
+    - Manta Para Sofá 400x180 Mts Luxo Super King Gigante Tip | R$ 59.99 | com 16% | nota 4.8 | 4824 vendas
+    foto: OK image/jpeg 97 KB
+maquiagem: candidatos=174 aprovados=8 | busca: avon maquiagem, batom o boticário, make b boticário
+    - lápis Delineador de olhos retrátil Avon Color Trend pre | R$ 16.5 | com 14% | nota 4.9 | 440 vendas
+    - Pó Compacto Facial Matte Ultra Fino Médio Claro Make Vu | R$ 34.9 | com 18% | nota 5 | 345 vendas
+    - Base Líquida Vult Nano HD 26ml Alta Cobertura Matte Efe | R$ 31.9 | com 16% | nota 4.9 | 291 vendas
+    foto: OK image/jpeg 27 KB
 organizacao: candidatos=81 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
     - Kit Acessórios Banheiro Cabide Toalheiros Papeleira 4 P | R$ 57.7 | com 16% | nota 4.9 | 1631 vendas
     - 1/5/10 Gancho de Parede Cabide Auto Adesivo Multiuso Or | R$ 10.99 | com 26% | nota 4.8 | 2389 vendas
     - Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M,  | R$ 19.9 | com 16% | nota 4.9 | 3273 vendas
     foto: OK image/jpeg 444 KB
-acessorios: candidatos=107 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+acessorios: candidatos=100 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
     - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 12886 vendas
     - BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACI | R$ 24.9 | com 31% | nota 4.7 | 7898 vendas
-    - Inova Bateria Portátil Power Bank 20.000mah/10.000mah U | R$ 119.9 | com 16% | nota 4.9 | 1875 vendas
+    - BODY SPLASH FEMININO SUCCÈS VERT 200ML - PRIMACIAL PERF | R$ 45.9 | com 26% | nota 4.8 | 1439 vendas
     foto: OK image/jpeg 462 KB
-iluminacao: candidatos=80 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
-    - Lustre Semi-Embutido Moderno e Sofisticado em Ferro par | R$ 59.99 | com 16% | nota 4.9 | 203 vendas
-    - Lampada Led Halopin G9 3W 5W e 7W Bivolt para Lustre e  | R$ 16.86 | com 36% | nota 4.9 | 262 vendas
-    - Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Q | R$ 48 | com 14% | nota 4.8 | 805 vendas
-    foto: OK image/jpeg 643 KB
-jardim: candidatos=35 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 66.89 | com 16% | nota 4.9 | 3109 vendas
-    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 544 vendas
-    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.89 | com 16% | nota 4.9 | 3717 vendas
-    foto: OK image/jpeg 456 KB
-cabelo: candidatos=106 aprovados=8 | busca: produtos para cabelo, shampoo para cabelo, condicionador
-    - MEGA HIDRATAÇÃO OURO MARROQUINO EFEITO TEIA | ANTIFRIZZ | R$ 39.9 | com 25% | nota 4.9 | 23061 vendas
-    - Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profun | R$ 69.9 | com 26% | nota 5 | 21900 vendas
-    - Óleo Finalizador Óleo Extraordinário, Anti Frizz, Prote | R$ 36.9 | com 26% | nota 5 | 41066 vendas
-    foto: OK image/jpeg 287 KB
-presentes_uteis: candidatos=102 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
-    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 67.14 | com 21% | nota 4.9 | 1066 vendas
-    - CIVAGO Copo Térmico 770ml Fashion Garrafa Térmica Aço I | R$ 79 | com 16% | nota 5 | 1071 vendas
-    - ROMANTIC CROWN Kit 2 Copo Térmico Inox Portátil 1200ml/ | R$ 79.99 | com 11% | nota 5 | 1535 vendas
-    foto: OK image/jpeg 760 KB
+iluminacao: candidatos=50 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
+    - Fita Neon LED RGB HiGooGoo Com APP Controle Remoto Sinc | R$ 79.99 | com 14% | nota 4.9 | 280 vendas
+    - Espelho Decorativo orgânico grande Madri Luz Led Quente | R$ 64.9 | com 16% | nota 4.8 | 136 vendas
+    - Luminária Mesa Bola de Cristal Catolica Base Madeira Bi | R$ 23.9 | com 18% | nota 4.9 | 456 vendas
+    foto: OK image/jpeg 898 KB
+jardim: candidatos=90 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Kit Placas 40x60 Samambaia Grama Artificial Jardim Vert | R$ 72.7 | com 16% | nota 4.9 | 1004 vendas
+    - Kit Placas 40x60 Buchinhos Grama Artificial Jardim Vert | R$ 148.39 | com 16% | nota 4.9 | 532 vendas
+    - Kit Vasos de Parede para Jardim flor e flores Vertical  | R$ 20 | com 16% | nota 4.8 | 4997 vendas
+    foto: OK image/jpeg 1337 KB
+cabelo: candidatos=73 aprovados=5 | busca: shampoo l'oréal professionnel, wella professionals, truss professional
+    - Shampoo Wella Professionals Enrich 1L | R$ 144.98 | com 11% | nota 4.8 | 884 vendas
+    - Máscara Invigo Nutri-Enrich Wella Professionals - 150ml | R$ 137.47 | com 11% | nota 4.9 | 239 vendas
+    - Wella Professionals Invigo Nutri-Enrich - Máscara Capil | R$ 109.9 | com 6% | nota 4.9 | 1080 vendas
+    foto: OK image/jpeg 33 KB
+presentes_uteis: candidatos=34 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
+    - Torneira de cozinha purificadora, água fria, bica móvel | R$ 59.99 | com 14% | nota 4.9 | 1669 vendas
+    - Purificador De Água Portátil Ao Ar Livre , Acampamento  | R$ 41 | com 15% | nota 4.9 | 802 vendas
+    - Kit 2 Refil Filtro Purificador Compatível Electrolux PE | R$ 68.22 | com 16% | nota 4.9 | 1370 vendas
+    foto: OK image/jpeg 483 KB
