@@ -30,7 +30,7 @@ NICHOS = {
     ],
     "skincare": [
         "protetor solar principia", "principia protetor facial",
-        "protetor solar facial", "protetor solar",
+        "principia fps 50", "principia protetor solar corpo",
         "skincare", "creme facial", "sérum facial", "produtos de beleza",
     ],
     "cama_mesa_banho": [
