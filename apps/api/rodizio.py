@@ -253,6 +253,10 @@ def main():
         ritmo_cfg = {}
     cfg["mensagens_por_hora"] = int(ritmo_cfg.get("mensagens_por_hora", 9))
     cfg["janela_fim"] = ritmo_cfg.get("janela_fim", "22:00")
+    # Espacamento tambem vem do ritmo.json (settings.json nao recebe commits).
+    for chave in ("intervalo_minimo_minutos", "tolerancia_minutos", "variacao_minutos"):
+        if chave in ritmo_cfg:
+            cfg[chave] = int(ritmo_cfg[chave])
     cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=4), encoding="utf-8")
 
     estado.parent.mkdir(parents=True, exist_ok=True)
