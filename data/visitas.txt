@@ -18,7 +18,7 @@ conversoes: 31
 
   11 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 2395
+posts enviados no periodo: 2401
 
 cliques do painel (2026-11-19 a 2026-12-09, resumo de 2026-12-18T11:55): 389 no total, 29 com subId
   cozinha=7, natal=7, jardim=5, acessorios=3, moveis=2, eletrodomesticos=2, organizacao=1, decoracao=1, iluminacao=1
