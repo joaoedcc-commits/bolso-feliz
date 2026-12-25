@@ -29,8 +29,9 @@ NICHOS = {
         "estante", "cômoda", "escrivaninha", "guarda-roupa", "sofá",
     ],
     "skincare": [
-        "skincare", "creme facial", "produtos de beleza",
-        "sérum facial", "protetor solar",
+        "protetor solar principia", "principia protetor facial",
+        "protetor solar facial", "protetor solar",
+        "skincare", "creme facial", "sérum facial", "produtos de beleza",
     ],
     "cama_mesa_banho": [
         "jogo de lençol", "edredom", "toalha de banho",
@@ -123,7 +124,7 @@ PESO_ARQUIVO = "nichos_peso.json"
 # volta que vencem o peso medido e o ritmo.json. O maximo por nicho e 8.
 CASA_RODADAS = {
     "casa": 8, "cozinha": 6, "decoracao": 5, "organizacao": 4,
-    "cama_mesa_banho": 4, "moveis": 2,
+    "cama_mesa_banho": 1, "moveis": 2,
 }
 
 # Nota minima pedida pelo dono (15/12/2026) para todos os nichos. O
@@ -165,13 +166,13 @@ def _pesos() -> dict:
             mult = float(extra.get(nicho, 1))
         except (TypeError, ValueError):
             mult = 1
-        bruto[nicho] = min(8.0, base * max(1.0, mult))
+        bruto[nicho] = min(12.0, base * max(1.0, mult))
     pesos = {n: max(1, int(v)) for n, v in bruto.items()}
     alvo = max(len(ORDEM), round(sum(bruto.values())))
     sobra = alvo - sum(pesos.values())
     fracao = sorted(ORDEM, key=lambda n: -(bruto[n] - int(bruto[n])))
     for nicho in fracao[:max(0, sobra)]:
-        pesos[nicho] = min(8, pesos[nicho] + 1)
+        pesos[nicho] = min(12, pesos[nicho] + 1)
     # Rodadas fixas pedidas pelo dono (15/12/2026): cabelo sai exatamente 2
     # vezes por volta, sem depender do arredondamento da sobra. Aplicado depois
     # da distribuicao para nao alterar nenhum outro nicho. Leitura protegida
@@ -183,13 +184,13 @@ def _pesos() -> dict:
     for nicho, qtd in rodadas.items():
         if nicho in pesos:
             try:
-                pesos[nicho] = max(1, min(8, int(qtd)))
+                pesos[nicho] = max(1, min(12, int(qtd)))
             except (TypeError, ValueError):
                 # Valor invalido: mantem o peso medido em vez de derrubar o
                 # rodizio em silencio e deixar o plantao com keyword velha.
                 pass
     for nicho, qtd in CASA_RODADAS.items():
-        pesos[nicho] = max(1, min(8, int(qtd)))
+        pesos[nicho] = max(1, min(12, int(qtd)))
     return pesos
 
 
