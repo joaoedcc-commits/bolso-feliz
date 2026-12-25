@@ -2,7 +2,7 @@ periodo: ultimos 30 dias
 
 conversoes: 31
 
-  sem_marca: 11 conversoes | R$ 72.79 de comissao
+  sem_marca: 12 conversoes | R$ 87.91 de comissao
   cozinha: 3 conversoes | R$ 13.28 de comissao
   decoracao: 3 conversoes | R$ 19.80 de comissao | 1 deduzida(s) pelo nome do produto
   organizacao: 3 conversoes | R$ 20.23 de comissao | 2 deduzida(s) pelo nome do produto
@@ -12,11 +12,10 @@ conversoes: 31
   casa: 1 conversoes | R$ 16.36 de comissao
   acessorios: 1 conversoes | R$ 18.05 de comissao
   iluminacao: 1 conversoes | R$ 4.09 de comissao
-  skincare: 1 conversoes | R$ 15.12 de comissao | 1 deduzida(s) pelo nome do produto
   jardim: 1 conversoes | R$ 2.37 de comissao | 1 deduzida(s) pelo nome do produto
   roupas_femininas: 1 conversoes | R$ 1.78 de comissao | 1 deduzida(s) pelo nome do produto
 
-  11 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
+  12 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
 posts enviados no periodo: 2401
 
