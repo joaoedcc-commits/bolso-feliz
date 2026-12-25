@@ -77,10 +77,14 @@ NICHOS = {
     ],
     # Cabelo so das marcas pedidas pelo dono (25/12/2026): o pipeline descarta
     # o que nao for delas (MARCAS_CABELO).
+    # Cabelo so das marcas pedidas pelo dono (25/12/2026): o pipeline descarta
+    # o que nao for delas (MARCAS_CABELO). Shampoo e condicionador tem lista
+    # propria (MARCAS_SHAMPOO), valida em qualquer nicho.
     "cabelo": [
         "shampoo l'oréal professionnel", "wella professionals",
         "truss professional", "kérastase", "lola cosmetics",
-        "eudora siàge", "salon line", "máscara de cabelo truss",
+        "eudora siàge", "salon line", "redken", "joico",
+        "elseve", "pantene",
     ],
     "casa": [
         "produtos para casa", "utilidades domésticas", "artigos para casa",
