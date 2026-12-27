@@ -18,8 +18,8 @@ conversoes: 31
 
   11 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 2467
+posts enviados no periodo: 2494
 
-multiplicador do rodizio (conversao por post): organizacao=3.05, casa=2.0, eletrodomesticos=2.0, cama_mesa_banho=2.0, presentes_uteis=2.0, roupas_femininas=1.78, decoracao=1.76, iluminacao=1.42, cozinha=1.4, cabelo=1.3, skincare=1.21, acessorios=1.18, jardim=1.0, perfumes=0.87, moveis=0.6, maquiagem=0.6
+multiplicador do rodizio (conversao por post): organizacao=3.08, roupas_femininas=2.06, casa=2.0, eletrodomesticos=2.0, cama_mesa_banho=2.0, presentes_uteis=2.0, decoracao=1.77, iluminacao=1.43, cozinha=1.4, cabelo=1.3, skincare=1.21, acessorios=1.2, jardim=1.0, perfumes=0.84, moveis=0.6, maquiagem=0.6
 
 sem resumo de cliques recente (data/cliques.json ate 7 dias): o peso usa conversao por post
