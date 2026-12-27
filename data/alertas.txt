@@ -30,5 +30,5 @@
 2026-12-24T14:00:23 | x4 desde 2026-12-18T12:26:38 | busca falhou em 8 consulta(s): presente de natal p1: error [10000]: System Error
 2026-12-20T09:20:06 | x1 desde 2026-12-20T09:20:06 | busca falhou em 9 consulta(s): produtos para mulheres p1: error [10000]: System Error
 2026-12-25T20:03:22 | x1 desde 2026-12-25T20:03:22 | busca falhou em 8 consulta(s): rack para sala p1: error [10000]: System Error
-2026-12-25T20:19:46 | x1 desde 2026-12-25T20:19:46 | envio sem resposta no WhatsApp (skincare): pode nao estar saindo
+2026-12-27T15:53:08 | x2 desde 2026-12-25T20:19:46 | envio sem resposta no WhatsApp (skincare): pode nao estar saindo
 2026-12-27T09:21:28 | x1 desde 2026-12-27T09:21:28 | todos os candidatos descartados fora do perfil (decoracao)
