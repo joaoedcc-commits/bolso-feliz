@@ -1,25 +1,26 @@
 periodo: ultimos 30 dias
 
-conversoes: 31
+conversoes: 29
 
-  sem_marca: 11 conversoes | R$ 72.79 de comissao
+  sem_marca: 9 conversoes | R$ 72.79 de comissao
   cozinha: 3 conversoes | R$ 13.28 de comissao
   decoracao: 3 conversoes | R$ 19.80 de comissao | 1 deduzida(s) pelo nome do produto
-  organizacao: 3 conversoes | R$ 20.23 de comissao | 2 deduzida(s) pelo nome do produto
   cabelo: 2 conversoes | R$ 13.98 de comissao
   eletrodomesticos: 2 conversoes | R$ 24.57 de comissao | 1 deduzida(s) pelo nome do produto
+  organizacao: 2 conversoes | R$ 20.23 de comissao | 1 deduzida(s) pelo nome do produto
   presentes_uteis: 1 conversoes | R$ 15.98 de comissao
   casa: 1 conversoes | R$ 16.36 de comissao
   acessorios: 1 conversoes | R$ 18.05 de comissao
   iluminacao: 1 conversoes | R$ 4.09 de comissao
   skincare: 1 conversoes | R$ 15.12 de comissao | 1 deduzida(s) pelo nome do produto
   jardim: 1 conversoes | R$ 2.37 de comissao | 1 deduzida(s) pelo nome do produto
+  moveis: 1 conversoes | R$ 0.00 de comissao | 1 deduzida(s) pelo nome do produto
   roupas_femininas: 1 conversoes | R$ 1.78 de comissao | 1 deduzida(s) pelo nome do produto
 
-  11 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
+  9 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 2494
+posts enviados no periodo: 2501
 
-multiplicador do rodizio (conversao por post): organizacao=3.08, roupas_femininas=2.06, casa=2.0, eletrodomesticos=2.0, cama_mesa_banho=2.0, presentes_uteis=2.0, decoracao=1.77, iluminacao=1.43, cozinha=1.4, cabelo=1.3, skincare=1.21, acessorios=1.2, jardim=1.0, perfumes=0.84, moveis=0.6, maquiagem=0.6
+multiplicador do rodizio (conversao por post): roupas_femininas=2.12, organizacao=2.11, casa=2.0, eletrodomesticos=2.0, cama_mesa_banho=2.0, presentes_uteis=2.0, decoracao=1.77, moveis=1.42, iluminacao=1.42, cozinha=1.4, cabelo=1.3, skincare=1.21, acessorios=1.2, jardim=1.0, perfumes=0.84, maquiagem=0.59
 
 sem resumo de cliques recente (data/cliques.json ate 7 dias): o peso usa conversao por post
