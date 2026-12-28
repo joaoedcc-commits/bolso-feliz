@@ -22,11 +22,13 @@ NICHOS = {
     "decoracao": [
         "decoração casa", "decoração sala", "quadro decorativo",
         "luminária decorativa", "vaso decorativo", "almofada decorativa",
-        "tapete sala", "cortina",
+        "tapete sala", "cortina", "espelho decorativo", "espelho de parede",
+        "vaso pequeno decorativo", "vaso de cerâmica pequeno", "vaso de mesa",
     ],
     "moveis": [
         "rack para sala", "mesa de jantar", "cadeira de jantar",
         "estante", "cômoda", "escrivaninha", "guarda-roupa", "sofá",
+        "criado mudo", "mesa de cabeceira",
     ],
     "skincare": [
         "protetor solar principia", "principia protetor facial",
@@ -56,8 +58,9 @@ NICHOS = {
         "capa de celular", "película de celular", "carregador de celular",
     ],
     "iluminacao": [
-        "luminária", "lâmpada decorativa", "abajur",
-        "fita led quarto", "lustre", "luminária de mesa",
+        "luminária", "lâmpada decorativa", "abajur", "abajur de mesa",
+        "fita led quarto", "lustre", "luminária de mesa", "luminária pendente",
+        "luminária de parede",
     ],
     "jardim": [
         "vaso de planta", "jardim vertical", "mangueira de jardim",
@@ -130,8 +133,8 @@ PESO_ARQUIVO = "nichos_peso.json"
 # Enfase em produtos para casa (pedido do dono em 21/12/2026): rodadas por
 # volta que vencem o peso medido e o ritmo.json. O maximo por nicho e 8.
 CASA_RODADAS = {
-    "casa": 8, "cozinha": 6, "decoracao": 5, "organizacao": 4,
-    "cama_mesa_banho": 1, "moveis": 2,
+    "casa": 8, "cozinha": 6, "decoracao": 7, "organizacao": 4,
+    "cama_mesa_banho": 1, "moveis": 3, "iluminacao": 3,
 }
 
 # Nota minima pedida pelo dono (15/12/2026) para todos os nichos. O
