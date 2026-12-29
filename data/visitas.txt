@@ -1,12 +1,12 @@
 periodo: ultimos 30 dias
 
-conversoes: 29
+conversoes: 28
 
   sem_marca: 8 conversoes | R$ 65.43 de comissao
   cabelo: 3 conversoes | R$ 22.12 de comissao
   cozinha: 3 conversoes | R$ 13.28 de comissao
-  decoracao: 3 conversoes | R$ 19.80 de comissao | 1 deduzida(s) pelo nome do produto
   eletrodomesticos: 2 conversoes | R$ 24.57 de comissao | 1 deduzida(s) pelo nome do produto
+  decoracao: 2 conversoes | R$ 17.56 de comissao
   organizacao: 2 conversoes | R$ 20.23 de comissao | 1 deduzida(s) pelo nome do produto
   presentes_uteis: 1 conversoes | R$ 15.98 de comissao
   casa: 1 conversoes | R$ 16.36 de comissao
@@ -19,8 +19,8 @@ conversoes: 29
 
   8 conversoes vieram de link sem subId e produto nao reconhecido; nao entram no peso
 
-posts enviados no periodo: 2543
+posts enviados no periodo: 2570
 
-multiplicador do rodizio (conversao por post): roupas_femininas=2.46, organizacao=2.03, casa=2.0, eletrodomesticos=2.0, cama_mesa_banho=2.0, presentes_uteis=2.0, decoracao=1.7, iluminacao=1.37, moveis=1.36, cozinha=1.35, cabelo=1.3, acessorios=1.16, skincare=1.14, jardim=1.0, perfumes=0.81, maquiagem=0.59
+multiplicador do rodizio (conversao por post): roupas_femininas=2.72, organizacao=2.11, casa=2.0, eletrodomesticos=2.0, cama_mesa_banho=2.0, presentes_uteis=2.0, iluminacao=1.43, cozinha=1.42, moveis=1.41, cabelo=1.3, acessorios=1.22, decoracao=1.21, skincare=1.18, jardim=1.0, perfumes=0.79, maquiagem=0.59
 
 sem resumo de cliques recente (data/cliques.json ate 7 dias): o peso usa conversao por post
