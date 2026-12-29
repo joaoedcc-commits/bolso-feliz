@@ -1,83 +1,83 @@
 nichos: 16 | com produto aprovado: 16
 todos os nichos com produto
 
-roupas_femininas: candidatos=90 aprovados=8 | busca: vestido feminino, blusa feminina, calça feminina
-    - Vestido Feminino Midi  Malha Suplex  Fenda Sem Bojo Alc | R$ 47.52 | com 19% | nota 4.8 | 3427 vendas
-    - Vestido Feminino Midi Rodado Evangélico Detalhes de Bot | R$ 56.9 | com 16% | nota 4.9 | 4730 vendas
-    - Conjunto Feminino Canelado Calça Wide Leg Pantalona com | R$ 62.55 | com 19% | nota 4.9 | 1143 vendas
-    foto: OK image/jpeg 267 KB
-perfumes: candidatos=129 aprovados=8 | busca: perfume feminino, perfume masculino, perfume importado
-    - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 12038 vendas
-    - Kit 2 Body Splash Ameixa Negra, Maracujá, ou Uva Merlot | R$ 36.9 | com 22% | nota 4.8 | 1604 vendas
-    - BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACI | R$ 24.9 | com 31% | nota 4.7 | 8341 vendas
+roupas_femininas: candidatos=62 aprovados=8 | busca: vestido feminino, blusa feminina, calça feminina
+    - Calça Jeans Feminina Wide Leg Cintura Alta Pantalona Te | R$ 69.9 | com 19% | nota 4.8 | 7562 vendas
+    - Calça Jeans Feminina Cintura Alta Capri Tecido Leve | R$ 62.99 | com 19% | nota 4.8 | 4092 vendas
+    - Calça Mom Jeans Cintura Alta Feminina Levanta Bumbum | R$ 69.9 | com 16% | nota 4.8 | 5444 vendas
+    foto: OK image/jpeg 1085 KB
+perfumes: candidatos=62 aprovados=8 | busca: perfume feminino, perfume masculino, perfume importado
+    - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 11609 vendas
+    - BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACI | R$ 24.9 | com 31% | nota 4.7 | 8480 vendas
+    - Kit 4 Body Splash Árabe Importado Luxury Attaff Rose Ro | R$ 59.99 | com 17% | nota 4.7 | 2654 vendas
     foto: OK image/jpeg 462 KB
-casa: candidatos=172 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
-    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 23% | nota 4.7 | 1289 vendas
-    - Organizador de Maquiagem Giratório – Suporte Multiuso 2 | R$ 43.9 | com 16% | nota 4.9 | 4711 vendas
-    - Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | R$ 42.8 | com 16% | nota 4.9 | 1737 vendas
+casa: candidatos=71 aprovados=8 | busca: produtos para casa, utilidades domésticas, artigos para casa
+    - Jogo Kit De Tapetes Para Cozinha Antiderrapante Belga P | R$ 32.9 | com 20% | nota 4.9 | 2147 vendas
+    - Toalha de Geladeira com 3 -PVC - Kit - Lavável - 46x32c | R$ 15.9 | com 19% | nota 4.7 | 8566 vendas
+    - 1/2/3 Peças Borrifador Azeite Pulverizador Premium Culi | R$ 12.99 | com 23% | nota 4.9 | 1851 vendas
+    foto: OK image/jpeg 1165 KB
+eletrodomesticos: candidatos=110 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
+    - Chaleira eletrica vidro Epsilon Eps-2906 esquentar agua | R$ 59.75 | com 18% | nota 4.9 | 413 vendas
+    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 820 vendas
+    - Chaleira Elétrica Jarra 1.8L Café Chá Inox 220v | R$ 45.9 | com 13% | nota 4.9 | 3386 vendas
+    foto: OK image/jpeg 785 KB
+cozinha: candidatos=119 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
+    - Porta Temperos Profissional Giratório 360° 9 Potes Vidr | R$ 44.49 | com 12% | nota 4.9 | 4698 vendas
+    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 39.99 | com 13% | nota 4.8 | 3401 vendas
+    - Kit Potes Herméticos Organizador de Mantimentos Transpa | R$ 39.9 | com 13% | nota 4.9 | 1666 vendas
+    foto: OK image/jpeg 270 KB
+decoracao: candidatos=171 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
+    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 79 | com 11% | nota 4.9 | 2954 vendas
+    - Tapete Sala sem pelo geométrico pelo baixo 2,00x1,40 fa | R$ 69.9 | com 13% | nota 4.9 | 801 vendas
+    - Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0, | R$ 36.9 | com 13% | nota 4.8 | 6577 vendas
+    foto: OK image/jpeg 670 KB
+moveis: candidatos=105 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
+    - Trocador Plastificado Impermeável Anatômico Americano d | R$ 52.37 | com 11% | nota 5 | 3152 vendas
+    - Trocador Anatomico Para Comoda Diversas Cores - Trocado | R$ 52.37 | com 11% | nota 4.9 | 1315 vendas
+    - Trocador Anatômico Comoda Várias Cores Bebe Enxovais -  | R$ 52.37 | com 11% | nota 4.9 | 1021 vendas
+    foto: OK image/jpeg 216 KB
+skincare: candidatos=79 aprovados=8 | busca: protetor solar principia, principia protetor facial, principia fps 50
+    - Principia Kit Peles Sensíveis c/ Gel de Limpeza Gl-02 + | R$ 105.68 | com 17% | nota 5 | 2018 vendas
+    - Principia kit com 2 Protetores solares com cor PS-05-es | R$ 86.39 | com 17% | nota 4.9 | 5016 vendas
+    - Principia Protetor Solar PS-05 Cor 2.0 c/ 14,5% Mix de  | R$ 49.14 | com 20% | nota 4.9 | 2340 vendas
+    foto: OK image/jpeg 55 KB
+cama_mesa_banho: candidatos=31 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
+    - Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen,  | R$ 33.9 | com 13% | nota 4.9 | 4513 vendas
+    - Kit Lençol Casal 03 Peças Jogo de Cama Com Elastico Fro | R$ 30.9 | com 11% | nota 4.9 | 11541 vendas
+    - Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King d | R$ 32.89 | com 13% | nota 4.9 | 4874 vendas
+    foto: OK image/jpeg 353 KB
+maquiagem: candidatos=140 aprovados=8 | busca: avon maquiagem, batom o boticário, make b boticário
+    - Máscara Para Cílios Payot Boca Rosa #MeuVolumão | R$ 15.86 | com 8% | nota 4.9 | 1408 vendas
+    - Base Matte Payot Alta Cobertura 30ml Cherrie Nova Boca  | R$ 34.99 | com 6% | nota 4.9 | 5309 vendas
+    - Micropigmentação Labial Pigmento Mag Color 5ml Labios B | R$ 79.9 | com 13% | nota 4.9 | 128 vendas
+    foto: OK image/jpeg 146 KB
+organizacao: candidatos=77 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
+    - Torre Prateleira Estante Mdf 120 cm e 85 cm Multiuso Cl | R$ 46 | com 20% | nota 4.7 | 1250 vendas
+    - Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M,  | R$ 19.9 | com 13% | nota 4.9 | 3072 vendas
+    - Organizador de Cintos Gravata Relógios Perfumes 34 x10  | R$ 37.9 | com 10% | nota 4.9 | 1697 vendas
     foto: OK image/jpeg 906 KB
-eletrodomesticos: candidatos=189 aprovados=8 | busca: air fryer, fritadeira elétrica, liquidificador
-    - Sanduicheira Elétrica e Grill Família 2 em 1 - Inox ant | R$ 69.89 | com 14% | nota 4.9 | 1666 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 5903 vendas
-    - Sanduicheira Mondial S-20 Master Grill 750W Antiaderent | R$ 107.99 | com 13% | nota 4.9 | 888 vendas
-    foto: OK image/jpeg 439 KB
-cozinha: candidatos=207 aprovados=8 | busca: utilidades cozinha, organizador cozinha, panela
-    - Fabricante De Iogurte Compacto , Máquina De Fazer Grego | R$ 59.54 | com 21% | nota 4.9 | 1900 vendas
-    - Porta Temperos Profissional Giratório 360° 9 Potes Vidr | R$ 44.49 | com 15% | nota 4.9 | 4802 vendas
-    - Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FRE | R$ 40 | com 16% | nota 4.8 | 3511 vendas
-    foto: OK image/jpeg 93 KB
-decoracao: candidatos=270 aprovados=8 | busca: decoração casa, decoração sala, quadro decorativo
-    - Espelho Pinterest Orgânico Decorativo Grande 64x44cm Bo | R$ 57.99 | com 26% | nota 4.9 | 1637 vendas
-    - ESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO | R$ 79 | com 14% | nota 4.9 | 2918 vendas
-    - Espelho Decorativo Redondo para Escritório Sala Quarto  | R$ 49.9 | com 27% | nota 4.9 | 1286 vendas
-    foto: OK image/jpeg 98 KB
-moveis: candidatos=285 aprovados=8 | busca: rack para sala, mesa de jantar, cadeira de jantar
-    - Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável P | R$ 67.99 | com 18% | nota 4.9 | 6589 vendas
-    - Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade R | R$ 79.99 | com 12% | nota 4.9 | 10680 vendas
-    - Mesa Maleta Portátil Reforçada Alça Festa Trabalho Expo | R$ 139.99 | com 11% | nota 4.9 | 5704 vendas
-    foto: OK image/jpeg 86 KB
-skincare: candidatos=118 aprovados=8 | busca: protetor solar principia, principia protetor facial, principia fps 50
-    - Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidr | R$ 39.9 | com 26% | nota 4.8 | 4581 vendas
-    - Celimax The Vita A Retinal Shot Tightening Booster 15ml | R$ 134.64 | com 29% | nota 5 | 14960 vendas
-    - Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Ol | R$ 34.9 | com 29% | nota 4.9 | 7354 vendas
-    foto: OK image/jpeg 545 KB
-cama_mesa_banho: candidatos=139 aprovados=8 | busca: jogo de lençol, edredom, toalha de banho
-    - Manta Cobertor Microfibra Casal Queen Super Quentinha T | R$ 52.89 | com 26% | nota 5 | 2325 vendas
-    - Cobertor de Microfibra Manta Casal Antialérgico Estampa | R$ 47.9 | com 21% | nota 4.9 | 934 vendas
-    - Manta Microfibra Poá Casal Queen King Super Quentinha A | R$ 50.9 | com 22% | nota 4.9 | 1177 vendas
-    foto: OK image/jpeg 97 KB
-maquiagem: candidatos=201 aprovados=8 | busca: avon maquiagem, batom o boticário, make b boticário
-    - Base Líquida BT Skin Bruna Tavares Original Alta Cobert | R$ 47.9 | com 20% | nota 4.7 | 146 vendas
-    - Bruna Tavares BT Shimmer Blush Baked 8g (Blush de textu | R$ 61.9 | com 10% | nota 5 | 360 vendas
-    - Bruna Tavares BT Lips Batom Líquido Matte Alta Pigmenta | R$ 44.9 | com 10% | nota 4.9 | 355 vendas
+acessorios: candidatos=70 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
+    - Capa Magnética MagSafe Laranja para iPhone 13 14 15 16  | R$ 23.89 | com 18% | nota 4.9 | 2658 vendas
+    - 2/5/10 Pcs Capa Celular Bolsa Case A Prova D'água Trans | R$ 15.99 | com 23% | nota 4.9 | 3989 vendas
+    - Kit 2 Capinha Para Iphone Anti Impacto Transparente Tpu | R$ 12.99 | com 16% | nota 4.9 | 2109 vendas
+    foto: OK image/jpeg 870 KB
+iluminacao: candidatos=58 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
+    - Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Boc | R$ 43.99 | com 15% | nota 4.8 | 11334 vendas
+    - 1/2/3 Unidades Luminárias Solares Impermeáveis Prova De | R$ 22.99 | com 23% | nota 4.8 | 1779 vendas
+    - (110V-220V) 114W  Lustre Pendente Moderno Led Dourado 3 | R$ 139.99 | com 11% | nota 4.9 | 681 vendas
+    foto: OK image/jpeg 375 KB
+jardim: candidatos=61 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
+    - Muro Inglês Jardim Vertical Artificial 3x1 Painel Decor | R$ 57.35 | com 13% | nota 4.8 | 1794 vendas
+    - Kit Placas 40x60 Samambaia Grama Artificial Jardim Vert | R$ 72.7 | com 13% | nota 4.9 | 936 vendas
+    - Kit Placas 40x60 Buchinhos Grama Artificial Jardim Vert | R$ 148.39 | com 13% | nota 4.9 | 481 vendas
+    foto: OK image/jpeg 1230 KB
+cabelo: candidatos=182 aprovados=8 | busca: shampoo l'oréal professionnel, wella professionals, truss professional
+    - Kit com 3 Máscaras SOS Hidratação: Ultra Cachos + Turbi | R$ 58.7 | com 18% | nota 4.9 | 1499 vendas
+    - Joico Moisture Recovery Treatment Balm Smart Release -  | R$ 149.99 | com 21% | nota 5 | 218 vendas
+    - Cronograma Capilar Hidra Babosa, Original e Coco Salon  | R$ 45.05 | com 18% | nota 4.9 | 1111 vendas
+    foto: OK image/jpeg 292 KB
+presentes_uteis: candidatos=62 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
+    - CIVAGO Copo Térmico 770ml Fashion Garrafa Térmica Aço I | R$ 79.99 | com 13% | nota 5 | 1008 vendas
+    - Torneira de cozinha purificadora, água fria, bica móvel | R$ 59.99 | com 11% | nota 4.9 | 1556 vendas
+    - ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml  | R$ 39.98 | com 8% | nota 5 | 11231 vendas
     foto: OK image/jpeg 282 KB
-organizacao: candidatos=53 aprovados=8 | busca: organizador de armário, caixa organizadora, cabide
-    - Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M,  | R$ 19.9 | com 16% | nota 4.9 | 3111 vendas
-    - Kit Organizador de Maquiagem Gavetas Geladeiras em Acri | R$ 24.9 | com 18% | nota 4.9 | 1528 vendas
-    - Colmeia Organizadora Gavetas Divisórias Organizador de  | R$ 10.9 | com 16% | nota 4.9 | 1476 vendas
-    foto: OK image/jpeg 868 KB
-acessorios: candidatos=208 aprovados=8 | busca: produtos para mulheres, bolsa feminina, perfume feminino
-    - BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFU | R$ 25.9 | com 31% | nota 4.8 | 12038 vendas
-    - BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACI | R$ 24.9 | com 31% | nota 4.7 | 8341 vendas
-    - Capa Magnética MagSafe Laranja para iPhone 13 14 15 16  | R$ 23.89 | com 21% | nota 4.9 | 2704 vendas
-    foto: OK image/jpeg 462 KB
-iluminacao: candidatos=200 aprovados=8 | busca: luminária, lâmpada decorativa, abajur
-    - Luminária de Mesa para Quarto Lumix Modelo Pixar 25W E2 | R$ 46.89 | com 22% | nota 4.9 | 591 vendas
-    - Ventilador de Teto com Luminária Controle Remoto LED 6  | R$ 56.9 | com 15% | nota 4.8 | 2728 vendas
-    - 1/2/3 Unidades Luminárias Solares Impermeáveis Prova De | R$ 22.99 | com 26% | nota 4.8 | 1848 vendas
-    foto: OK image/jpeg 796 KB
-jardim: candidatos=137 aprovados=8 | busca: vaso de planta, jardim vertical, mangueira de jardim
-    - Vaso Polietileno + Planta Artificial Jiboia Follhas Gra | R$ 66.89 | com 16% | nota 4.9 | 2919 vendas
-    - Kit 6 vasos decorativos com plantas artificiais inclusa | R$ 42.5 | com 21% | nota 4.9 | 508 vendas
-    - Costela De Adão Artifical Vaso Polietileno Completo Cor | R$ 67.89 | com 16% | nota 4.9 | 3485 vendas
-    foto: OK image/jpeg 456 KB
-cabelo: candidatos=296 aprovados=8 | busca: shampoo l'oréal professionnel, wella professionals, truss professional
-    - Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profun | R$ 69.9 | com 26% | nota 5 | 21465 vendas
-    - Óleo Finalizador Óleo Extraordinário, Anti Frizz, Prote | R$ 36.9 | com 26% | nota 4.9 | 40824 vendas
-    - Leave-in Sérum Capilar Para Cabelos Finos Injeção de Ma | R$ 37.9 | com 22% | nota 5 | 17753 vendas
-    foto: OK image/jpeg 122 KB
-presentes_uteis: candidatos=266 aprovados=8 | busca: air fryer, liquidificador, ferro de passar
-    - Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca  | R$ 67.14 | com 21% | nota 4.9 | 1031 vendas
-    - CIVAGO Copo Térmico 770ml Fashion Garrafa Térmica Aço I | R$ 79.99 | com 16% | nota 5 | 1026 vendas
-    - Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades | R$ 112.99 | com 13% | nota 4.9 | 5903 vendas
-    foto: OK image/jpeg 760 KB
