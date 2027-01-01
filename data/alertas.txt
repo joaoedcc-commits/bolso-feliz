@@ -37,4 +37,4 @@
 2026-12-31T10:35:02 | x2 desde 2026-12-30T10:09:12 | busca falhou em 8 consulta(s): avon maquiagem p1: error [10000]: System Error
 2026-12-30T10:50:09 | x1 desde 2026-12-30T10:50:09 | mercado livre: item pulado apos 3 falhas (ml_2Xgag5f)
 2026-12-30T12:04:32 | x1 desde 2026-12-30T12:04:32 | busca falhou em 8 consulta(s): vestido feminino p1: error [10000]: System Error
-2027-01-01T15:33:17 | x2 desde 2026-12-30T19:38:53 | envio sem resposta no WhatsApp (roupas_femininas): pode nao estar saindo
+2027-01-01T16:51:42 | x3 desde 2026-12-30T19:38:53 | envio sem resposta no WhatsApp (roupas_femininas): pode nao estar saindo
