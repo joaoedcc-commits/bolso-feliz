@@ -262,6 +262,10 @@ def main():
         ritmo_cfg = json.loads((ROOT / "data" / "ritmo.json").read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
         ritmo_cfg = {}
+    # Comissao minima pedida pelo dono (01/01/2027): so acima de 10%. Vem do
+    # ritmo.json porque o settings.json e reescrito a cada ciclo.
+    if "comissao_minima" in ritmo_cfg:
+        cfg["comissao_minima"] = max(float(cfg.get("comissao_minima", 0)), float(ritmo_cfg["comissao_minima"]))
     cfg["mensagens_por_hora"] = int(ritmo_cfg.get("mensagens_por_hora", 9))
     cfg["janela_fim"] = ritmo_cfg.get("janela_fim", "22:00")
     # Espacamento tambem vem do ritmo.json (settings.json nao recebe commits).
