@@ -33,7 +33,7 @@
 2027-01-01T10:24:32 | x4 desde 2026-12-25T20:19:46 | envio sem resposta no WhatsApp (skincare): pode nao estar saindo
 2026-12-27T09:21:28 | x1 desde 2026-12-27T09:21:28 | todos os candidatos descartados fora do perfil (decoracao)
 2026-12-31T11:22:07 | x2 desde 2026-12-28T13:20:39 | busca falhou em 9 consulta(s): luminária p1: error [10000]: System Error
-2026-12-28T14:33:55 | x1 desde 2026-12-28T14:33:55 | envio sem resposta no WhatsApp (perfumes): pode nao estar saindo
+2027-01-01T11:37:58 | x2 desde 2026-12-28T14:33:55 | envio sem resposta no WhatsApp (perfumes): pode nao estar saindo
 2026-12-31T10:35:02 | x2 desde 2026-12-30T10:09:12 | busca falhou em 8 consulta(s): avon maquiagem p1: error [10000]: System Error
 2026-12-30T10:50:09 | x1 desde 2026-12-30T10:50:09 | mercado livre: item pulado apos 3 falhas (ml_2Xgag5f)
 2026-12-30T12:04:32 | x1 desde 2026-12-30T12:04:32 | busca falhou em 8 consulta(s): vestido feminino p1: error [10000]: System Error
